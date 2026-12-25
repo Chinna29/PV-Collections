@@ -2,7 +2,7 @@
   "meta": {
     "title": "PV Collection",
     "description": "A personal coin and currency collection spanning the world",
-    "lastUpdated": "2026-10-09",
+    "lastUpdated": "2026-12-25",
     "version": "1.0.0"
   },
   "items": [
@@ -7768,6 +7768,694 @@
       ],
       "thumbnail": "assets/images/currency/polymer_turkmenistan_2025_2.jpg",
       "addedOn": "2026-10-09"
+    },
+    {
+      "id": "note_bahrain_2016",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Bahrain ½ Dinar P-30(2)",
+      "country": "Bahrain",
+      "continent": "Asia",
+      "year": 2016,
+      "denomination": "½ Dinar",
+      "material": "Paper",
+      "description": "Bahrain (officially the Kingdom of Bahrain) is a small Persian Gulf island nation—and the smallest country in the Middle East—with its capital in Manama and a population of roughly 1.59 million (2024).",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "bahrain",
+        "asia",
+        "old-court-building-manama",
+        "bahrain-international-circuit-vip-tower"
+      ],
+      "theme": [
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_bahrain_2016.jpg",
+      "images": [
+        "assets/images/currency/note_bahrain_2016.jpg",
+        "assets/images/currency/note_bahrain_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_bahrain_2016.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_bahrain_2016_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Bahrain 1 Dinar P-31(2)",
+      "country": "Bahrain",
+      "continent": "Asia",
+      "year": 2016,
+      "denomination": "1 Dinar",
+      "material": "Paper",
+      "description": "Bahrain (officially the Kingdom of Bahrain) is a small Persian Gulf island nation—and the smallest country in the Middle East—with its capital in Manama and a population of roughly 1.59 million (2024).",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "building-theme",
+        "bahrain",
+        "asia",
+        "al-hedaya-al-khalifiya-school",
+        "sail-and-pearl-monument-(manama)",
+        "horses"
+      ],
+      "theme": [
+        "animal-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_bahrain_2016_2.jpg",
+      "images": [
+        "assets/images/currency/note_bahrain_2016_2.jpg",
+        "assets/images/currency/note_bahrain_2016_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_bahrain_2016_2.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_bahrain_2016_3",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Bahrain 1 Dinar P-31(2)",
+      "country": "Bahrain",
+      "continent": "Asia",
+      "year": 2016,
+      "denomination": "1 Dinar",
+      "material": "Paper",
+      "description": "Bahrain (officially the Kingdom of Bahrain) is a small Persian Gulf island nation—and the smallest country in the Middle East—with its capital in Manama and a population of roughly 1.59 million (2024).",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "building-theme",
+        "bahrain",
+        "asia",
+        "al-hedaya-al-khalifiya-school",
+        "sail-and-pearl-monument-(manama)",
+        "horses"
+      ],
+      "theme": [
+        "animal-theme",
+        "building-theme"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_afghanistan_2022",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Afghanistan 50 Afghanis P-69",
+      "country": "Afghanistan",
+      "continent": "Asia",
+      "year": 2022,
+      "denomination": "50 Afghanis",
+      "material": "Paper",
+      "description": "Afghanistan is a landlocked country at the crossroads of Central and South Asia, with its capital in Kabul and an estimated population in the mid-30s to low-40s of millions (around 37 million in 2026 estimates, with UN/other series ranging higher).",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "afghanistan",
+        "asia",
+        "shah-do-shamshira-mosque-kabul",
+        "road-to-the-salang-pass-hindukush"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_afghanistan_2022.jpg",
+      "images": [
+        "assets/images/currency/note_afghanistan_2022.jpg",
+        "assets/images/currency/note_afghanistan_2022_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_afghanistan_2022.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_afghanistan_1990",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Afghanistan 1000 Afghanis P-61b",
+      "country": "Afghanistan",
+      "continent": "Asia",
+      "year": 1990,
+      "denomination": "1000 Afghanis",
+      "material": "Paper",
+      "description": "Afghanistan is a landlocked country at the crossroads of Central and South Asia, with its capital in Kabul and an estimated population in the mid-30s to low-40s of millions (around 37 million in 2026 estimates, with UN/other series ranging higher).",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "afghanistan",
+        "asia",
+        "mosque-of-mazar-e-sharif-(the-noble-shrine)",
+        "royal-gardens-and-victory-arch-paghman"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_afghanistan_1990.jpg",
+      "images": [
+        "assets/images/currency/note_afghanistan_1990.jpg",
+        "assets/images/currency/note_afghanistan_1990_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_afghanistan_1990.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_pakistan_2002",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Pakistan 75 Rupees 2022 P-W56(2)",
+      "country": "Pakistan",
+      "continent": "Asia",
+      "year": 2002,
+      "denomination": "75 Rupee",
+      "material": "Paper",
+      "description": "Pakistan (officially the Islamic Republic of Pakistan) is a federal parliamentary republic in South Asia with a capital of Islamabad, a population of about 241.5 million (2023 census; estimated around 262 million in 2026), and Urdu and English as its official languages.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "person-theme",
+        "pakistan",
+        "asia",
+        "syed-ahmed-khan-mohtarma-fatima-jinnah-mohammed-ali-jinnah-allama-iqbal",
+        "markhor-(capra-falconeri)-screw-horned-goat;-mountains-and-deodar-trees"
+      ],
+      "theme": [
+        "animal-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_pakistan_2002.jpg",
+      "images": [
+        "assets/images/currency/note_pakistan_2002.jpg",
+        "assets/images/currency/note_pakistan_2002_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_pakistan_2002.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_pakistan_2023",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Pakistan 10 Rupees 2023 P-45",
+      "country": "Pakistan",
+      "continent": "Asia",
+      "year": 2023,
+      "denomination": "10 Rupee",
+      "material": "Paper",
+      "description": "Pakistan (officially the Islamic Republic of Pakistan) is a federal parliamentary republic in South Asia with a capital of Islamabad, a population of about 241.5 million (2023 census; estimated around 262 million in 2026), and Urdu and English as its official languages.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "person-theme",
+        "pakistan",
+        "asia",
+        "mohammed-ali-jinnah",
+        "khyber-pass"
+      ],
+      "theme": [
+        "building-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_pakistan_2023.jpg",
+      "images": [
+        "assets/images/currency/note_pakistan_2023.jpg",
+        "assets/images/currency/note_pakistan_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_pakistan_2023.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_pakistan_2004",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Pakistan 20 Rupees 2022 P-55 2022(2)",
+      "country": "Pakistan",
+      "continent": "Asia",
+      "year": 2004,
+      "denomination": "20 Rupee",
+      "material": "Paper",
+      "description": "Pakistan (officially the Islamic Republic of Pakistan) is a federal parliamentary republic in South Asia with a capital of Islamabad, a population of about 241.5 million (2023 census; estimated around 262 million in 2026), and Urdu and English as its official languages.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "person-theme",
+        "pakistan",
+        "asia",
+        "mohammed-ali-jinnah"
+      ],
+      "theme": [
+        "building-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_pakistan_2004.jpg",
+      "images": [
+        "assets/images/currency/note_pakistan_2004.jpg",
+        "assets/images/currency/note_pakistan_2004_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_pakistan_2004.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_russia_2022",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Russia 5 Rubley 2022 P-267(2)",
+      "country": "Russia",
+      "continent": "Asia",
+      "year": 2022,
+      "denomination": "5 Rubley",
+      "material": "Paper",
+      "description": "Russia (officially the Russian Federation) is the largest country in the world by land area—spanning roughly 17.1 million square kilometers (about 6.6 million square miles) across Eastern Europe and North Asia—with Moscow as its capital, Russian as its official language, and the ruble (RUB) as its currency.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "history-theme",
+        "russia",
+        "asia",
+        "monument-of-the-russian-millenium-and-st.-sophia-cathedral",
+        "town-wall-novgorod"
+      ],
+      "theme": [
+        "building-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_russia_2022.jpg",
+      "images": [
+        "assets/images/currency/note_russia_2022.jpg",
+        "assets/images/currency/note_russia_2022_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_russia_2022.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_russia_2018",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Russia 100 Rubley 2018 P-280x",
+      "country": "Russia",
+      "continent": "Asia",
+      "year": 2018,
+      "denomination": "100 Rubley",
+      "material": "Polymer",
+      "description": "Russia (officially the Russian Federation) is the largest country in the world by land area—spanning roughly 17.1 million square kilometers (about 6.6 million square miles) across Eastern Europe and North Asia—with Moscow as its capital, Russian as its official language, and the ruble (RUB) as its currency.",
+      "tags": [
+        "polymer-currency",
+        "sports-theme",
+        "russia",
+        "asia",
+        "oy-with-soccer-ball;-goalkeeper-(lev-yashin)-diving-for-soccer-ball"
+      ],
+      "theme": [
+        "sports-theme"
+      ],
+      "image": "assets/images/currency/polymer_russia_2018.jpg",
+      "images": [
+        "assets/images/currency/polymer_russia_2018.jpg",
+        "assets/images/currency/polymer_russia_2018_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_russia_2018.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_russia_2022_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Russia 100 Rubley 2022 P-WA276",
+      "country": "Russia",
+      "continent": "Asia",
+      "year": 2022,
+      "denomination": "100 Rubley",
+      "material": "Paper",
+      "description": "Russia (officially the Russian Federation) is the largest country in the world by land area—spanning roughly 17.1 million square kilometers (about 6.6 million square miles) across Eastern Europe and North Asia—with Moscow as its capital, Russian as its official language, and the ruble (RUB) as its currency.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "history-theme",
+        "russia",
+        "asia",
+        "lomonossov-university-building-spasskiy-tower-(kremlin)-zaryadye-concert-hall-ostankino-tv-tower",
+        "memorial-to-the-soviet-soldier-(rzhev)-aerial-view-of-landscape-and-map-of-central-russia-region"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_russia_2022_2.jpg",
+      "images": [
+        "assets/images/currency/note_russia_2022_2.jpg",
+        "assets/images/currency/note_russia_2022_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_russia_2022_2.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_sri-lanka_2005",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Sri Lanka 100 Rupees 2005 P-111d",
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "year": 2005,
+      "denomination": "100 Rupees",
+      "material": "Paper",
+      "description": "Sri Lanka (officially the Democratic Socialist Republic of Sri Lanka, formerly Ceylon) is an island nation in South Asia in the Indian Ocean, south of India, covering 65,610 sq km (25,332 sq mi) with roughly 22 million people.",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "nature-theme",
+        "history-theme",
+        "sri-lanka",
+        "asia",
+        "urn",
+        "sigiriya-rock-tea-harvest-rose-ringed-parakeets",
+        "parrot"
+      ],
+      "theme": [
+        "bird-theme",
+        "nature-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_sri-lanka_2005.jpg",
+      "images": [
+        "assets/images/currency/note_sri-lanka_2005.jpg",
+        "assets/images/currency/note_sri-lanka_2005_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_sri-lanka_2005.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_vanuatu_2017",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Vanuatu 500 Vatu 2017 P-W20 Commemorative",
+      "country": "Vanuatu",
+      "continent": "Oceania",
+      "year": 2017,
+      "denomination": "500 Vatu",
+      "material": "Polymer",
+      "description": "Vanuatu (officially the Republic of Vanuatu) is a South Pacific island nation in Melanesia made up of roughly 80 volcanic islands—about 65 of them inhabited—with Port Vila as its capital.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "history-theme",
+        "vanuatu",
+        "oceania",
+        "melanesian-chief",
+        "dancers"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/polymer_vanuatu_2017.jpg",
+      "images": [
+        "assets/images/currency/polymer_vanuatu_2017.jpg",
+        "assets/images/currency/polymer_vanuatu_2017_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_vanuatu_2017.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_rwanda_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Rwanda 1000 Francs 2019 P-W43",
+      "country": "Rwanda",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "1000 Francs",
+      "material": "Paper",
+      "description": "Rwanda is a small, landlocked country in east-central Africa—often called the \"land of a thousand hills\"—with Kigali as its capital, around 14.4 million people (2026 est.), and the Rwandan franc as its currency.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "history-theme",
+        "rwanda",
+        "africa",
+        "national-museum-of-rwanda-butare",
+        "golden-monkey",
+        "volcanoes-national-park"
+      ],
+      "theme": [
+        "animal-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_rwanda_2019.jpg",
+      "images": [
+        "assets/images/currency/note_rwanda_2019.jpg",
+        "assets/images/currency/note_rwanda_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_rwanda_2019.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_rwanda_2019_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Rwanda 500 Francs 2019 P-W42",
+      "country": "Rwanda",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "500 Francs",
+      "material": "Paper",
+      "description": "Rwanda is a small, landlocked country in east-central Africa—often called the \"land of a thousand hills\"—with Kigali as its capital, around 14.4 million people (2026 est.), and the Rwandan franc as its currency.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "history-theme",
+        "rwanda",
+        "africa",
+        "muregeya-suspension-footbridge",
+        "students"
+      ],
+      "theme": [
+        "animal-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_rwanda_2019_2.jpg",
+      "images": [
+        "assets/images/currency/note_rwanda_2019_2.jpg",
+        "assets/images/currency/note_rwanda_2019_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_rwanda_2019_2.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_rwanda_1989",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Rwanda 100 Francs 1989 P-19(1)",
+      "country": "Rwanda",
+      "continent": "Africa",
+      "year": 1989,
+      "denomination": "100 Francs",
+      "material": "Paper",
+      "description": "Rwanda is a small, landlocked country in east-central Africa—often called the \"land of a thousand hills\"—with Kigali as its capital, around 14.4 million people (2026 est.), and the Rwandan franc as its currency.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "person-theme",
+        "history-theme",
+        "rwanda",
+        "africa",
+        "zebras",
+        "woman-baby-karisimbi-and-visoke-volcanoes"
+      ],
+      "theme": [
+        "animal-theme",
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_rwanda_1989.jpg",
+      "images": [
+        "assets/images/currency/note_rwanda_1989.jpg",
+        "assets/images/currency/note_rwanda_1989_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_rwanda_1989.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_somaliland_2016",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Somaliland 1000 SL Shilin 2016 P-20",
+      "country": "Somaliland",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "1000 SL Shilin",
+      "material": "Paper",
+      "description": "Somaliland (officially the Republic of Somaliland) is a self-declared, de facto independent state in the Horn of Africa along the Gulf of Aden, with its capital at Hargeisa. It broke away from Somalia in 1991, runs its own government, military, and currency (the Somaliland shilling), and has limited diplomatic recognition—most notably becoming the first UN member state recognized by Israel in late 2025, though Somalia and most international bodies still dispute its independence.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "history-theme",
+        "somaliland",
+        "africa",
+        "\"baanka-somaliland\"-building-hargeysa",
+        "sheep-port-of-berbera"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_somaliland_2016.jpg",
+      "images": [
+        "assets/images/currency/note_somaliland_2016.jpg",
+        "assets/images/currency/note_somaliland_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_somaliland_2016.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_somaliland_2002",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Somaliland 50 Shillings 2002 P-7d",
+      "country": "Somaliland",
+      "continent": "Africa",
+      "year": 2002,
+      "denomination": "50 Shillings",
+      "material": "Paper",
+      "description": "Somaliland (officially the Republic of Somaliland) is a self-declared, de facto independent state in the Horn of Africa along the Gulf of Aden, with its capital at Hargeisa. It broke away from Somalia in 1991, runs its own government, military, and currency (the Somaliland shilling), and has limited diplomatic recognition—most notably becoming the first UN member state recognized by Israel in late 2025, though Somalia and most international bodies still dispute its independence.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "building-theme",
+        "nature-theme",
+        "history-theme",
+        "somaliland",
+        "africa",
+        "(parliament-later-supreme-court-building-hargeysa)-kudu",
+        "camel-caravan-naasa-hablood"
+      ],
+      "theme": [
+        "animal-theme",
+        "building-theme",
+        "nature-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_somaliland_2002.jpg",
+      "images": [
+        "assets/images/currency/note_somaliland_2002.jpg",
+        "assets/images/currency/note_somaliland_2002_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_somaliland_2002.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_malawi_2024",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Malawi 1000 Kwacha 2024 P-67",
+      "country": "Malawi",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "1000 Kwacha",
+      "material": "Paper",
+      "description": "Malawi is a narrow, landlocked country in southeastern Africa—nicknamed \"The Warm Heart of Africa\"—bordered by Zambia, Tanzania, and Mozambique, with Lilongwe as its capital.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "person-theme",
+        "malawi",
+        "africa",
+        "mzuzu-maize-silos",
+        "reserve-bank-of-malawi",
+        "dr.-hastings-kamuzu-banda"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_malawi_2024.jpg",
+      "images": [
+        "assets/images/currency/note_malawi_2024.jpg",
+        "assets/images/currency/note_malawi_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_malawi_2024.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_malawi_2016",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Malawi 50 Kwacha 2016 P-64c",
+      "country": "Malawi",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "50 Kwacha",
+      "material": "Paper",
+      "description": "Malawi is a narrow, landlocked country in southeastern Africa—nicknamed \"The Warm Heart of Africa\"—bordered by Zambia, Tanzania, and Mozambique, with Lilongwe as its capital.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "building-theme",
+        "nature-theme",
+        "person-theme",
+        "malawi",
+        "africa",
+        "reserve-bank-of-malawi",
+        "inkhosi-ya-makhosi-philip-gomani-ii",
+        "elephant",
+        "safari-jeep"
+      ],
+      "theme": [
+        "animal-theme",
+        "building-theme",
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_malawi_2016.jpg",
+      "images": [
+        "assets/images/currency/note_malawi_2016.jpg",
+        "assets/images/currency/note_malawi_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_malawi_2016.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_malawi_2016_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Malawi 20 Kwacha 2016 P-63c",
+      "country": "Malawi",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "20 Kwacha",
+      "material": "Paper",
+      "description": "Malawi is a narrow, landlocked country in southeastern Africa—nicknamed \"The Warm Heart of Africa\"—bordered by Zambia, Tanzania, and Mozambique, with Lilongwe as its capital.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "building-theme",
+        "nature-theme",
+        "person-theme",
+        "malawi",
+        "africa",
+        "reserve-bank-of-malawi",
+        "inkosi-ya-makhosi-m'mbelwa-ii",
+        "machinga-teachers-training-college"
+      ],
+      "theme": [
+        "animal-theme",
+        "building-theme",
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_malawi_2016_2.jpg",
+      "images": [
+        "assets/images/currency/note_malawi_2016_2.jpg",
+        "assets/images/currency/note_malawi_2016_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_malawi_2016_2.jpg",
+      "addedOn": "2026-12-25"
     }
   ]
 }
