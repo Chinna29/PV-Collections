@@ -8456,6 +8456,558 @@
       ],
       "thumbnail": "assets/images/currency/note_malawi_2016_2.jpg",
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_mozambique_2024",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Mozambique 20 Meticais 2024 P-W155",
+      "country": "Mozambique",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "20 Meticais",
+      "material": "Polymer",
+      "description": "Mozambique (officially the Republic of Mozambique) is a Southeast African country with its capital in Maputo, a population of roughly 34 million, and a long Indian Ocean coastline",
+      "tags": [
+        "polymer-currency",
+        "nature-theme",
+        "person-theme",
+        "mozambique",
+        "africa",
+        "samora-moíses-machel",
+        "trees",
+        "mountains"
+      ],
+      "theme": [
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/polymer_mozambique_2024.jpg",
+      "images": [
+        "assets/images/currency/polymer_mozambique_2024.jpg",
+        "assets/images/currency/polymer_mozambique_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_mozambique_2024.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_mozambique_2024_2",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Mozambique 50 Meticais 2024 P-W155",
+      "country": "Mozambique",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "50 Meticais",
+      "material": "Polymer",
+      "description": "Mozambique (officially the Republic of Mozambique) is a Southeast African country with its capital in Maputo, a population of roughly 34 million, and a long Indian Ocean coastline",
+      "tags": [
+        "polymer-currency",
+        "animal-theme",
+        "nature-theme",
+        "person-theme",
+        "mozambique",
+        "africa",
+        "samora-moíses-machel",
+        "kudu",
+        "antelopes"
+      ],
+      "theme": [
+        "animal-theme",
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/polymer_mozambique_2024_2.jpg",
+      "images": [
+        "assets/images/currency/polymer_mozambique_2024_2.jpg",
+        "assets/images/currency/polymer_mozambique_2024_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_mozambique_2024_2.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_mozambique_1993",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Mozambique 100000 Meticais 1993 P-W139",
+      "country": "Mozambique",
+      "continent": "Africa",
+      "year": 1993,
+      "denomination": "100000 Meticais",
+      "material": "Paper",
+      "description": "Mozambique (officially the Republic of Mozambique) is a Southeast African country with its capital in Maputo, a population of roughly 34 million, and a long Indian Ocean coastline",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "mozambique",
+        "africa",
+        "banco-de-moçambique-building",
+        "cabora-bassa-dam"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_mozambique_1993.jpg",
+      "images": [
+        "assets/images/currency/note_mozambique_1993.jpg",
+        "assets/images/currency/note_mozambique_1993_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_mozambique_1993.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_mozambique_1976",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Mozambique 100 Escudos 1976 P-W117",
+      "country": "Mozambique",
+      "continent": "Africa",
+      "year": 1976,
+      "denomination": "100 Escudos",
+      "material": "Paper",
+      "description": "Mozambique (officially the Republic of Mozambique) is a Southeast African country with its capital in Maputo, a population of roughly 34 million, and a long Indian Ocean coastline",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "mozambique",
+        "africa",
+        "aires-de-ornelas"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_mozambique_1976.jpg",
+      "images": [
+        "assets/images/currency/note_mozambique_1976.jpg",
+        "assets/images/currency/note_mozambique_1976_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_mozambique_1976.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_nigeria_2018",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Nigeria 5 Naira 2018 P-38",
+      "country": "Nigeria",
+      "continent": "Africa",
+      "year": 2018,
+      "denomination": "5 Naira",
+      "material": "Polymer",
+      "description": "Nigeria is a federal republic in West Africa—often called the \"Giant of Africa\"—with its capital in Abuja, Lagos as its largest city, and a population estimated at over 230 million people.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "history-theme",
+        "nigeria",
+        "africa",
+        "alhaji-sir-abubakar-tafawa-balewa",
+        "nkpokiti-drummers"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/polymer_nigeria_2018.jpg",
+      "images": [
+        "assets/images/currency/polymer_nigeria_2018.jpg",
+        "assets/images/currency/polymer_nigeria_2018_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_nigeria_2018.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_nigeria_2018_2",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Nigeria 10 Naira 2018 P-39(2018-2)",
+      "country": "Nigeria",
+      "continent": "Africa",
+      "year": 2018,
+      "denomination": "10 Naira",
+      "material": "Polymer",
+      "description": "Nigeria is a federal republic in West Africa—often called the \"Giant of Africa\"—with its capital in Abuja, Lagos as its largest city, and a population estimated at over 230 million people.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "history-theme",
+        "nigeria",
+        "africa",
+        "alvan-ikoku",
+        "women"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/polymer_nigeria_2018_2.jpg",
+      "images": [
+        "assets/images/currency/polymer_nigeria_2018_2.jpg",
+        "assets/images/currency/polymer_nigeria_2018_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_nigeria_2018_2.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_nigeria_2025_3",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Nigeria 50 Naira 2025 P-40(2025-2)",
+      "country": "Nigeria",
+      "continent": "Africa",
+      "year": 2025,
+      "denomination": "50 Naira",
+      "material": "Polymer",
+      "description": "Nigeria is a federal republic in West Africa—often called the \"Giant of Africa\"—with its capital in Abuja, Lagos as its largest city, and a population estimated at over 230 million people.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "history-theme",
+        "nigeria",
+        "africa",
+        "ethnic-groups-of-nigeria",
+        "fishermen"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/polymer_nigeria_2025_3.jpg",
+      "images": [
+        "assets/images/currency/polymer_nigeria_2025_3.jpg",
+        "assets/images/currency/polymer_nigeria_2025_3_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_nigeria_2025_3.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_nigeria_2021",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Nigeria 20 Naira 2021 P-34",
+      "country": "Nigeria",
+      "continent": "Africa",
+      "year": 2021,
+      "denomination": "20 Naira",
+      "material": "Polymer",
+      "description": "Nigeria is a federal republic in West Africa—often called the \"Giant of Africa\"—with its capital in Abuja, Lagos as its largest city, and a population estimated at over 230 million people.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "history-theme",
+        "nigeria",
+        "africa",
+        "general-murtala-ramad-muhammed",
+        "ladi-kwali"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/polymer_nigeria_2021.jpg",
+      "images": [
+        "assets/images/currency/polymer_nigeria_2021.jpg",
+        "assets/images/currency/polymer_nigeria_2021_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_nigeria_2021.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_nigeria_2026",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Nigeria 100 Naira 2026 P-28",
+      "country": "Nigeria",
+      "continent": "Africa",
+      "year": 2026,
+      "denomination": "100 Naira",
+      "material": "Polymer",
+      "description": "Nigeria is a federal republic in West Africa—often called the \"Giant of Africa\"—with its capital in Abuja, Lagos as its largest city, and a population estimated at over 230 million people.",
+      "tags": [
+        "polymer-currency",
+        "nature-theme",
+        "person-theme",
+        "nigeria",
+        "africa",
+        "chief-obafemi-awolowo",
+        "zuma-rock"
+      ],
+      "theme": [
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/polymer_nigeria_2026.jpg",
+      "images": [
+        "assets/images/currency/polymer_nigeria_2026.jpg",
+        "assets/images/currency/polymer_nigeria_2026_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_nigeria_2026.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_belize_2025",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Belize 5 Dollars 2025 P-W74",
+      "country": "Belize",
+      "continent": "North America",
+      "year": 2025,
+      "denomination": "5 Dollars",
+      "material": "Paper",
+      "description": "Belize is a small, English-speaking Central American country bordered by Mexico to the north, Guatemala to the west and south, and the Caribbean Sea to the east. Its capital is Belmopan, its largest city is Belize City, and it’s the only mainland country in Central America that is a Commonwealth realm.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "person-theme",
+        "belize",
+        "north-america",
+        "george-cadle-price-arms-national-assembly-building",
+        "belize-city-peninsula-and-haulover-creek-supreme-court-building"
+      ],
+      "theme": [
+        "building-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_belize_2025.jpg",
+      "images": [
+        "assets/images/currency/note_belize_2025.jpg",
+        "assets/images/currency/note_belize_2025_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_belize_2025.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_belize_2025_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Belize 2 Dollars 2025 P-W73",
+      "country": "Belize",
+      "continent": "North America",
+      "year": 2025,
+      "denomination": "2 Dollars",
+      "material": "Paper",
+      "description": "Belize is a small, English-speaking Central American country bordered by Mexico to the north, Guatemala to the west and south, and the Caribbean Sea to the east. Its capital is Belmopan, its largest city is Belize City, and it’s the only mainland country in Central America that is a Commonwealth realm.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "person-theme",
+        "belize",
+        "north-america",
+        "philip-goldson-arms-antelope-waterfall",
+        "sapodilla-waterfall"
+      ],
+      "theme": [
+        "nature-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_belize_2025_2.jpg",
+      "images": [
+        "assets/images/currency/note_belize_2025_2.jpg",
+        "assets/images/currency/note_belize_2025_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_belize_2025_2.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_brazil_1975",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Brazil 1 Cruzeiro 1975 P-191Ab",
+      "country": "Brazil",
+      "continent": "South America",
+      "year": 1975,
+      "denomination": "1",
+      "material": "Paper",
+      "description": "Brazil is the largest country in South America—covering roughly 8.5 million square kilometers (about fifth-largest in the world)—with Brasília as its capital and Portuguese as its official language.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "person-theme",
+        "brazil",
+        "south-america",
+        "república",
+        "banco-central-do-brasil-building"
+      ],
+      "theme": [
+        "building-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_brazil_1975.jpg",
+      "images": [
+        "assets/images/currency/note_brazil_1975.jpg",
+        "assets/images/currency/note_brazil_1975_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_brazil_1975.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_brazil_1982",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Brazil 100 Cruzeiro 1982 P-198a",
+      "country": "Brazil",
+      "continent": "South America",
+      "year": 1982,
+      "denomination": "100 Cruzeiro",
+      "material": "Paper",
+      "description": "Brazil is the largest country in South America—covering roughly 8.5 million square kilometers (about fifth-largest in the world)—with Brasília as its capital and Portuguese as its official language.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "history-theme",
+        "brazil",
+        "south-america",
+        "internal-pacification",
+        "duque-de-caxias",
+        "luiz-alves-de-lima-e-silva"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_brazil_1982.jpg",
+      "images": [
+        "assets/images/currency/note_brazil_1982.jpg",
+        "assets/images/currency/note_brazil_1982_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_brazil_1982.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "note_brazil_2010",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Brazil 2 Reais 2010 P-252f",
+      "country": "Brazil",
+      "continent": "South America",
+      "year": 2010,
+      "denomination": "2 Reais",
+      "material": "Paper",
+      "description": "Brazil is the largest country in South America—covering roughly 8.5 million square kilometers (about fifth-largest in the world)—with Brasília as its capital and Portuguese as its official language.",
+      "tags": [
+        "paper-currency",
+        "aquatic-theme",
+        "person-theme",
+        "brazil",
+        "south-america",
+        "república",
+        "sea-turtle",
+        "star-fish"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_brazil_2010.jpg",
+      "images": [
+        "assets/images/currency/note_brazil_2010.jpg",
+        "assets/images/currency/note_brazil_2010_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/note_brazil_2010.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "polymer_chile_2016",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Chile 2000 Pesos 2018 P-162f",
+      "country": "Chile",
+      "continent": "South America",
+      "year": 2016,
+      "denomination": "2000 Pesos",
+      "material": "Polymer",
+      "description": "Chile (officially the Republic of Chile) is a long, narrow country along the western edge of South America, stretching between the Pacific Ocean and the Andes Mountains with its capital in Santiago.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "chile",
+        "south-america",
+        "manuel-rodrigues-erdoyza",
+        "slender-built-parakeet"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/currency/polymer_chile_2016.jpg",
+      "images": [
+        "assets/images/currency/polymer_chile_2016.jpg",
+        "assets/images/currency/polymer_chile_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/currency/polymer_chile_2016.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "coin_egypt_1972",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Egypt 1 Millieme 1972 Federation of Republic Issue (Egypt,Libya,Syria)",
+      "country": "Egypt",
+      "continent": "Asia",
+      "year": 1972,
+      "denomination": "1 Millieme",
+      "material": "Nickel",
+      "tags": [
+        "coin",
+        "bird-theme",
+        "egypt",
+        "asia",
+        "hawk-of-quraish"
+      ],
+      "theme": [
+        "bird-theme"
+      ],
+      "image": "assets/images/coins/coin_egypt_1972.jpg",
+      "thumbnail": "assets/images/coins/coin_egypt_1972.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "coin_egypt_1984",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Egypt 1 Piastre 1984 Three Pyramids of Giza",
+      "country": "Egypt",
+      "continent": "Asia",
+      "year": 1984,
+      "denomination": "1 Millieme",
+      "material": "Aluminium-Brazz",
+      "description": "Three Pyramids of Giza",
+      "tags": [
+        "coin",
+        "history-theme",
+        "egypt",
+        "asia"
+      ],
+      "theme": [
+        "history-theme"
+      ],
+      "image": "assets/images/coins/coin_egypt_1984.jpg",
+      "thumbnail": "assets/images/coins/coin_egypt_1984.jpg",
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "coin_egypt_2026",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Egypt 1 Pound 2026",
+      "country": "Egypt",
+      "continent": "Asia",
+      "year": 2026,
+      "denomination": "1 Pound",
+      "material": "Aluminium-Brazz",
+      "tags": [
+        "coin",
+        "history-theme",
+        "egypt",
+        "asia"
+      ],
+      "theme": [
+        "history-theme"
+      ],
+      "image": "assets/images/coins/coin_egypt_2026.jpg",
+      "thumbnail": "assets/images/coins/coin_egypt_2026.jpg",
+      "addedOn": "2026-12-25"
     }
   ]
 }
