@@ -1,1226 +1,519 @@
-/* ============================================================
-   PV Collection — admin.js
-   Auth (SHA-256), dashboard stats, upload form, JSON generator,
-   collection table management
-   ============================================================ */
-
-(function() {
+/* PV Collection: adding, editing and checking entries. */
+(function (PVC) {
   'use strict';
-
-  const PVC = window.PVCollection;
-
-  // ── Session key ─────────────────────────────────────────────
-  const SESSION_KEY  = 'pvc_admin_auth';
-  const HASH_KEY     = 'pvc_admin_hash';
-
-  // Default password shipped with the app so the admin screen
-  // works out of the box without running the setup flow.
-  //   Default password: PVCadmin2026   (change via "Change Password")
-  // Only the SHA-256 hash is embedded. Once the user sets a new
-  // password via the UI, it replaces this in localStorage.
+  const $ = id => document.getElementById(id), esc = PVC.esc;
+  const SESSION = 'pvc_admin_auth', HASH = 'pvc_admin_hash';   // shared with the original app, so your password carries over
   const DEFAULT_HASH = '2bcf817b9eb43327412bcc48ca82a1fca0af8f2aedcd22b2838079a3b32ef0f5';
-
-  // ── State ───────────────────────────────────────────────────
-  let _collection  = [];   // loaded items
-  let _editingId   = null; // id of item being edited
-  let _tags        = [];   // current tag list in form
-  let _imageFiles  = [];   // uploaded File objects
-  let _existingImages = { image: '', images: [], thumbnail: '' }; // preserved during edit
-  let _adminSearch = '';   // search in table
-
-  // ============================================================
-  //  PROJECT FOLDER — Auto-save via File System Access API
-  //  Stores directory handle in IndexedDB so it persists across
-  //  sessions. Every add/edit/delete writes collection.json and
-  //  uploaded images directly to the project folder.
-  // ============================================================
-
-  const FS_DB_NAME = 'pvc-folder';
-  const FS_STORE   = 'handles';
-  const FS_KEY     = 'projectRoot';
-  let _rootHandle  = null;  // FileSystemDirectoryHandle or null
-
-  /** Does this browser support the File System Access API? */
-  function hasFSAccess() {
-    return typeof window.showDirectoryPicker === 'function';
-  }
-
-  /** Open a small IndexedDB to persist the directory handle */
-  function openFSDB() {
-    return new Promise((resolve, reject) => {
-      const req = indexedDB.open(FS_DB_NAME, 1);
-      req.onupgradeneeded = e => {
-        const db = e.target.result;
-        if (!db.objectStoreNames.contains(FS_STORE)) db.createObjectStore(FS_STORE);
-      };
-      req.onsuccess = e => resolve(e.target.result);
-      req.onerror   = e => reject(e.target.error);
-    });
-  }
-
-  /** Save the directory handle to IndexedDB */
-  async function saveDirHandle(handle) {
-    const db = await openFSDB();
-    return new Promise((resolve, reject) => {
-      const tx  = db.transaction(FS_STORE, 'readwrite');
-      const st  = tx.objectStore(FS_STORE);
-      st.put(handle, FS_KEY);
-      tx.oncomplete = () => resolve();
-      tx.onerror    = () => reject(tx.error);
-    });
-  }
-
-  /** Load the previously-saved directory handle from IndexedDB */
-  async function loadDirHandle() {
-    try {
-      const db = await openFSDB();
-      return new Promise((resolve, reject) => {
-        const tx  = db.transaction(FS_STORE, 'readonly');
-        const st  = tx.objectStore(FS_STORE);
-        const req = st.get(FS_KEY);
-        req.onsuccess = () => resolve(req.result || null);
-        req.onerror   = () => reject(req.error);
-      });
-    } catch { return null; }
-  }
-
-  /** Prompt user to pick the project folder */
-  async function connectProjectFolder() {
-    if (!hasFSAccess()) {
-      alert('Your browser does not support direct folder access.\n'
-          + 'Use Chrome or Edge for auto-save, or use the\n'
-          + '"Download collection.json" button instead.');
-      return false;
-    }
-    try {
-      _rootHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
-      await saveDirHandle(_rootHandle);
-      updateFolderUI(true);
-      // Immediately save current state to the folder
-      await autoSaveCollection();
-      return true;
-    } catch (err) {
-      if (err.name === 'AbortError') return false; // user cancelled
-      alert('Could not connect folder: ' + (err.message || err));
-      return false;
-    }
-  }
-
-  /** Try to reconnect a previously-saved handle (needs user gesture to re-verify permission) */
-  async function tryReconnectFolder() {
-    if (!hasFSAccess()) return;
-    const handle = await loadDirHandle();
-    if (!handle) return;
-    // queryPermission returns 'granted' if still allowed, 'prompt' if needs re-ask
-    try {
-      const perm = await handle.queryPermission({ mode: 'readwrite' });
-      if (perm === 'granted') {
-        _rootHandle = handle;
-        updateFolderUI(true);
-        return;
-      }
-      // Permission expired — try requesting on next user gesture
-      // Store the handle so the "Connect" click can re-request
-      _rootHandle = handle;
-      updateFolderUI(false, 'Click to reconnect');
-    } catch { /* ignore — stale handle */ }
-  }
-
-  /** Re-request permission on an existing handle (needs user gesture) */
-  async function reRequestPermission() {
-    if (!_rootHandle) return connectProjectFolder();
-    try {
-      const perm = await _rootHandle.requestPermission({ mode: 'readwrite' });
-      if (perm === 'granted') {
-        updateFolderUI(true);
-        await autoSaveCollection();
-        return true;
-      }
-    } catch { /* fall through */ }
-    // Permission denied — ask for a new folder
-    return connectProjectFolder();
-  }
-
-  /** Write collection.json to the project folder */
-  async function autoSaveCollection() {
-    if (!_rootHandle) return false;
-    try {
-      // Verify permission is still valid
-      const perm = await _rootHandle.queryPermission({ mode: 'readwrite' });
-      if (perm !== 'granted') {
-        updateFolderUI(false, 'Permission lost');
-        return false;
-      }
-
-      const payload = buildExportJSON();
-      const dataDir = await _rootHandle.getDirectoryHandle('data', { create: true });
-      const fileH   = await dataDir.getFileHandle('collection.json', { create: true });
-      const writer  = await fileH.createWritable();
-      await writer.write(JSON.stringify(payload, null, 2) + '\n');
-      await writer.close();
-
-      flashSaveStatus('✅ collection.json saved');
-      return true;
-    } catch (err) {
-      console.warn('[admin] autoSaveCollection failed:', err);
-      flashSaveStatus('❌ Save failed — ' + (err.message || err));
-      return false;
-    }
-  }
-
-  /** Write uploaded image files to the correct assets/images subfolder */
-  async function autoSaveImages(uploads) {
-    if (!_rootHandle || !uploads.length) return;
-    try {
-      const perm = await _rootHandle.queryPermission({ mode: 'readwrite' });
-      if (perm !== 'granted') return;
-
-      for (const u of uploads) {
-        const parts = u.path.split('/'); // e.g. ["assets","images","coins","file.jpg"]
-        let dir = _rootHandle;
-        for (let i = 0; i < parts.length - 1; i++) {
-          dir = await dir.getDirectoryHandle(parts[i], { create: true });
-        }
-        const fh     = await dir.getFileHandle(parts[parts.length - 1], { create: true });
-        const writer = await fh.createWritable();
-        await writer.write(u.file);
-        await writer.close();
-      }
-      flashSaveStatus(`✅ ${uploads.length} image(s) + collection.json saved`);
-    } catch (err) {
-      console.warn('[admin] autoSaveImages failed:', err);
-    }
-  }
-
-  /** Update the folder connection indicator in the header */
-  function updateFolderUI(connected, customText) {
-    const dot  = document.getElementById('folder-status-dot');
-    const text = document.getElementById('folder-status-text');
-    const wrap = document.getElementById('folder-status');
-    if (!dot || !text) return;
-
-    if (connected) {
-      dot.style.background  = '#28b06d';
-      text.style.color      = 'var(--green)';
-      text.textContent      = _rootHandle ? (_rootHandle.name + ' — auto-saving') : 'Connected';
-      if (wrap) wrap.title   = 'Project folder connected — changes auto-save to disk';
-    } else {
-      dot.style.background  = customText ? '#e8a827' : '#e05252';
-      text.style.color      = customText ? 'var(--gold)' : 'var(--text-muted)';
-      text.textContent      = customText || 'Not connected';
-      if (wrap) wrap.title   = 'Click to connect your project folder for auto-save';
-    }
-  }
-
-  /** Flash a brief save-status message */
-  function flashSaveStatus(msg) {
-    const el = document.getElementById('save-status-msg');
-    if (!el) return;
-    el.innerHTML = `<strong style="color:var(--green)">${msg}</strong>`;
-    clearTimeout(flashSaveStatus._t);
-    flashSaveStatus._t = setTimeout(() => {
-      el.innerHTML = _rootHandle
-        ? '<strong style="color:var(--green)">✅ Auto-save active</strong> — changes write directly to <code>collection.json</code>.'
-        : '<strong style="color:var(--gold)">📌 Tip:</strong> Connect your project folder (above) to auto-save, or download manually.';
-    }, 4000);
-  }
-
-  // ============================================================
-  //  AUTHENTICATION
-  // ============================================================
-
-  /** SHA-256 of a string via Web Crypto API */
-  async function sha256(str) {
-    const buf  = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,'0')).join('');
-  }
-
-  /** Current active hash — user-set (localStorage) or shipped default */
-  function activeHash() {
-    return localStorage.getItem(HASH_KEY) || DEFAULT_HASH;
-  }
-
-  /** Always true now — a default hash is always available */
-  function hasStoredHash() {
-    return true;
-  }
-
-  /** Verify entered password against active hash */
-  async function verifyPassword(password) {
-    const entered = await sha256(password);
-    return entered === activeHash();
-  }
-
-  /** Store a new password hash */
-  async function storePassword(password) {
-    const hash = await sha256(password);
-    localStorage.setItem(HASH_KEY, hash);
-  }
-
-  /** Check if current session is authenticated */
-  function isAuthenticated() {
-    return sessionStorage.getItem(SESSION_KEY) === '1';
-  }
-
-  /** Mark session as authenticated */
-  function setAuthenticated() {
-    sessionStorage.setItem(SESSION_KEY, '1');
-  }
-
-  /** Logout */
-  function logout() {
-    sessionStorage.removeItem(SESSION_KEY);
-    location.reload();
-  }
-
-  // ── Boot: show auth gate or dashboard ───────────────────────
-  async function boot() {
-    applyTheme();
-
-    if (isAuthenticated()) {
-      showDashboard();
-      return;
-    }
-
-    // Check if password has been set
-    if (!hasStoredHash()) {
-      showSetupForm();
-    } else {
-      showLoginForm();
-    }
-
-    bindAuthEvents();
-  }
-
-  function applyTheme() {
-    const saved = localStorage.getItem('pvc-theme') || 'dark';
-    document.documentElement.setAttribute('data-theme', saved);
-  }
-
-  function showLoginForm() {
-    const setupEl = document.getElementById('auth-setup');
-    if (setupEl) setupEl.style.display = 'none';
-  }
-
-  function showSetupForm() {
-    const setupEl = document.getElementById('auth-setup');
-    if (setupEl) setupEl.style.display = 'block';
-    const hint = document.getElementById('auth-error');
-    if (hint) {
-      hint.style.color = 'var(--gold)';
-      hint.textContent = '👋 First time here! Set a password below to get started.';
-    }
-  }
-
-  function bindAuthEvents() {
-    // Login form
-    const authForm = document.getElementById('auth-form');
-    if (authForm) {
-      authForm.addEventListener('submit', async e => {
-        e.preventDefault();
-        const pw    = document.getElementById('admin-password').value.trim();
-        const errEl = document.getElementById('auth-error');
-
-        if (!pw) {
-          showError(errEl, 'Please enter your password.');
-          return;
-        }
-
-        const ok = await verifyPassword(pw);
-        if (ok) {
-          setAuthenticated();
-          showDashboard();
-        } else {
-          showError(errEl, '❌ Incorrect password. Please try again.');
-          document.getElementById('admin-password').value = '';
-        }
-      });
-    }
-
-    // Setup form
-    const setupForm = document.getElementById('setup-form');
-    if (setupForm) {
-      setupForm.addEventListener('submit', async e => {
-        e.preventDefault();
-        const pw1   = document.getElementById('setup-password').value.trim();
-        const pw2   = document.getElementById('setup-confirm').value.trim();
-        const errEl = document.getElementById('auth-error');
-
-        if (!pw1 || pw1.length < 6) {
-          showError(errEl, 'Password must be at least 6 characters.'); return;
-        }
-        if (pw1 !== pw2) {
-          showError(errEl, 'Passwords do not match.'); return;
-        }
-
-        await storePassword(pw1);
-        errEl.style.color = 'var(--green)';
-        errEl.textContent = '✅ Password set! You can now log in.';
-        document.getElementById('auth-setup').style.display = 'none';
-
-        // Auto-login
-        setAuthenticated();
-        setTimeout(showDashboard, 800);
-      });
-    }
-
-    // Back link (already in HTML as <a>)
-  }
-
-  function showError(el, msg) {
-    if (!el) return;
-    el.style.color = 'var(--red)';
-    el.textContent = msg;
-    el.style.animation = 'none';
-    requestAnimationFrame(() => { el.style.animation = ''; });
-  }
-
-  // ============================================================
-  //  DASHBOARD
-  // ============================================================
-
-  async function showDashboard() {
-    const gate = document.getElementById('auth-gate');
-    const app  = document.getElementById('admin-app');
-    if (gate) gate.style.display = 'none';
-    if (app)  app.classList.remove('hidden');
-
-    const data   = await PVC.loadData();
-    _collection  = data.items || [];
-
-    renderAdminStats();
-    renderCollectionTable(_collection);
-    bindDashboardEvents();
-    populateCountryDatalist();
-
-    // Try to reconnect a previously-saved project folder handle
-    tryReconnectFolder();
-
-    // Hide folder-related UI if browser doesn't support File System Access
-    if (!hasFSAccess()) {
-      const folderStatus = document.getElementById('folder-status');
-      if (folderStatus) folderStatus.style.display = 'none';
-      const connectBtn = document.getElementById('btn-connect-folder');
-      if (connectBtn) {
-        connectBtn.textContent = '📂 Not supported in this browser';
-        connectBtn.disabled = true;
-        connectBtn.style.opacity = '0.5';
-      }
-    }
-  }
-
-  function renderAdminStats() {
-    const el = document.getElementById('admin-stats');
-    if (!el) return;
-
-    const coins     = _collection.filter(i => i.type === 'coin').length;
-    const paper     = _collection.filter(i => i.type === 'currency' && i.subtype === 'paper').length;
-    const polymer   = _collection.filter(i => i.type === 'currency' && i.subtype === 'polymer').length;
-    const countries = new Set(_collection.map(i => i.country).filter(Boolean)).size;
-    const themed    = _collection.filter(i => i.theme && i.theme.length > 0).length;
-
-    el.innerHTML = `
-      ${statCard('🪙', _collection.length, 'Total Items')}
-      ${statCard('🟡', coins, 'Coins')}
-      ${statCard('📄', paper, 'Paper Notes')}
-      ${statCard('🧪', polymer, 'Polymer Notes')}
-      ${statCard('🌍', countries, 'Countries')}
-      ${statCard('🦁', themed, 'Themed Items')}
-    `;
-
-    // Animate numbers
-    el.querySelectorAll('.admin-stat-card__number').forEach(n => {
-      const target = parseInt(n.dataset.target, 10);
-      PVC.animateCount(n, target, 700);
-    });
-  }
-
-  function statCard(icon, value, label) {
-    return `
-      <div class="admin-stat-card">
-        <div class="admin-stat-card__icon">${icon}</div>
-        <span class="admin-stat-card__number" data-target="${value}">0</span>
-        <span class="admin-stat-card__label">${label}</span>
-      </div>`;
-  }
-
-  // ── Collection table ────────────────────────────────────────
-  function renderCollectionTable(items) {
-    const tbody = document.getElementById('collection-tbody');
-    if (!tbody) return;
-
-    const filtered = _adminSearch
-      ? items.filter(i =>
-          (i.title   || '').toLowerCase().includes(_adminSearch) ||
-          (i.country || '').toLowerCase().includes(_adminSearch))
-      : items;
-
-    if (filtered.length === 0) {
-      tbody.innerHTML = `
-        <tr class="table-empty-row">
-          <td colspan="7">No items found${_adminSearch ? ' — try a different search' : ''}.</td>
-        </tr>`;
-      return;
-    }
-
-    tbody.innerHTML = filtered.map(item => {
-      const dtype   = PVC.getDisplayType(item);
-      const typeCfg = PVC.TYPE_CONFIG[dtype];
-      const flag    = PVC.getFlag(item.country);
-      // src is resolved asynchronously below so we can hit
-      // IndexedDB first (uploaded-not-yet-committed images).
-      // Guard: resolve primary image safely (may be array)
-      const imgSrc = Array.isArray(item.image) ? (item.image[0] || '') : (item.image || '');
-      const preview = imgSrc
-        ? `<img class="table-preview" data-src="${imgSrc}"
-                alt="${item.title}"
-                onerror="this.parentElement.innerHTML='<div class=\\'table-preview-placeholder\\'>${typeCfg.icon}</div>'">`
-        : `<div class="table-preview-placeholder">${typeCfg.icon}</div>`;
-
-      const themes = (item.theme || []).map(t => {
-        const tc = PVC.THEME_CONFIG[t];
-        return tc ? `<span class="badge ${tc.cls}" style="font-size:0.68rem">${tc.label}</span>` : '';
-      }).join('');
-
-      return `
-        <tr data-id="${item.id}">
-          <td>${preview}</td>
-          <td><div class="table-title" title="${item.title}">${item.title}</div></td>
-          <td><span class="badge ${typeCfg.cls}">${typeCfg.label}</span></td>
-          <td>${flag} ${item.country || '—'}</td>
-          <td>${item.year || '—'}</td>
-          <td style="display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-height:48px">${themes || '<span style="color:var(--text-dim);font-size:0.78rem">—</span>'}</td>
-          <td>
-            <div class="table-actions">
-              <button class="btn-action btn-action--edit" data-id="${item.id}">✏️ Edit</button>
-              <button class="btn-action btn-action--delete" data-id="${item.id}">🗑️ Delete</button>
-            </div>
-          </td>
-        </tr>`;
-    }).join('');
-
-    // Bind edit/delete
-    tbody.querySelectorAll('.btn-action--edit').forEach(btn => {
-      btn.addEventListener('click', () => loadItemIntoForm(btn.dataset.id));
-    });
-    tbody.querySelectorAll('.btn-action--delete').forEach(btn => {
-      btn.addEventListener('click', () => deleteItem(btn.dataset.id));
-    });
-
-    // Resolve table previews via IndexedDB store → falls through
-    // to the data-src path for the network if not uploaded.
-    tbody.querySelectorAll('.table-preview[data-src]').forEach(img => {
-      const src = img.getAttribute('data-src');
-      const resolver = PVC.resolveImageSrc ? PVC.resolveImageSrc(src) : Promise.resolve(src);
-      resolver.then(real => { img.src = real; });
-    });
-  }
-
-  // ── Delete item (with confirm) ──────────────────────────────
-  function deleteItem(id) {
-    const item = _collection.find(i => i.id === id);
-    if (!item) return;
-
-    const msg = _rootHandle
-      ? `Delete "${item.title}"?\n\nThis will auto-save the updated collection.json to your project folder.`
-      : `Delete "${item.title}"?\n\nRemember to download or export collection.json afterwards.`;
-    if (!confirm(msg)) return;
-
-    _collection = _collection.filter(i => i.id !== id);
-    saveCollectionToStorage();
-
-    // Auto-save to project folder if connected
-    if (_rootHandle) autoSaveCollection();
-
-    renderCollectionTable(_collection);
-    renderAdminStats();
-
-    // Show the JSON for the updated collection (if not auto-saving)
-    if (!_rootHandle) showDeletedJSON();
-  }
-
-  function showDeletedJSON() {
-    const out     = document.getElementById('output-section');
-    const jsonEl  = document.getElementById('output-json');
-    const formTitle = document.getElementById('form-section-title');
-
-    if (!out || !jsonEl) return;
-    if (formTitle) formTitle.textContent = '⚠️ Item Deleted — Commit Updated JSON';
-
-    const exportData = buildExportJSON();
-    jsonEl.textContent = JSON.stringify(exportData, null, 2);
-    out.classList.remove('hidden');
-    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-
-  // ============================================================
-  //  UPLOAD FORM
-  // ============================================================
-
-  function bindDashboardEvents() {
-    // Logout
-    document.getElementById('btn-logout')?.addEventListener('click', logout);
-
-    // Connect project folder — header status badge (click to connect/reconnect)
-    document.getElementById('folder-status')?.addEventListener('click', () => {
-      if (_rootHandle) {
-        reRequestPermission();
-      } else {
-        connectProjectFolder();
-      }
-    });
-
-    // Connect project folder — main button in export section
-    document.getElementById('btn-connect-folder')?.addEventListener('click', () => {
-      connectProjectFolder();
-    });
-
-    // Admin search
-    document.getElementById('admin-search')?.addEventListener('input', e => {
-      _adminSearch = e.target.value.toLowerCase().trim();
-      renderCollectionTable(_collection);
-    });
-
-    // Drag & drop zone
-    bindDropZone();
-
-    // File input change
-    document.getElementById('img-input')?.addEventListener('change', e => {
-      handleFiles(Array.from(e.target.files));
-    });
-
-    // Tag input
-    const tagInput = document.getElementById('f-tag-input');
-    if (tagInput) {
-      tagInput.addEventListener('keydown', e => {
-        if (e.key === 'Enter' || e.key === ',') {
-          e.preventDefault();
-          const val = tagInput.value.trim().replace(/,/g, '').replace(/\s+/g, '-').toLowerCase();
-          if (val) addTag(val);
-          tagInput.value = '';
-        }
-      });
-    }
-
-    // Form submit
-    document.getElementById('item-form')?.addEventListener('submit', e => {
+  const MAX_PHOTOS = 4;
+
+  let items = [];
+  let editing = null;             // the entry being edited (the object itself, not its id)
+  let photos = [];                // new File objects
+  let tags = [];
+  let themes = new Set();         // chosen themes
+  let auto = {};                  // field -> text this page filled in; a field you typed in is never overwritten
+  let asTyped = false;            // you chose to keep a spelling the list would correct
+  let settled = '';               // last country that was looked up
+
+  // ── Log in ──────────────────────────────────────────────────
+  const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
+  const isPassword = async s => await sha(s.trim()) === (localStorage.getItem(HASH) || DEFAULT_HASH);
+
+  document.addEventListener('DOMContentLoaded', () => {
+    if (sessionStorage.getItem(SESSION) === '1') return start();
+    $('login').addEventListener('submit', async e => {
       e.preventDefault();
-      generateEntry();
+      if (await isPassword($('pw').value)) { sessionStorage.setItem(SESSION, '1'); start(); }
+      else { $('login-error').textContent = 'That password is not right.'; $('pw').select(); }
     });
+  });
 
-    // Reset form
-    document.getElementById('btn-reset-form')?.addEventListener('click', resetForm);
-
-    // Copy JSON button
-    document.getElementById('btn-copy-json')?.addEventListener('click', copyJSON);
-
-    // Export full collection.json
-    document.getElementById('btn-export-json')?.addEventListener('click', () => {
-      const payload = buildExportJSON();
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-      const url  = URL.createObjectURL(blob);
-      const a    = document.createElement('a');
-      a.href     = url;
-      a.download = 'collection.json';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(() => URL.revokeObjectURL(url), 5000);
-    });
-
-    // Clear local changes
-    document.getElementById('btn-clear-local')?.addEventListener('click', async () => {
-      if (!confirm('Clear all locally-saved changes?\n\nThis will revert to the committed collection.json on next reload.')) return;
-      localStorage.removeItem(LOCAL_COLLECTION_KEY);
-      if (PVC.imageStore) {
-        try { await PVC.imageStore.clear(); } catch (e) { /* ignore */ }
-      }
-      location.reload();
-    });
-
-    // Country auto-fill continent
-    document.getElementById('f-country')?.addEventListener('input', e => {
-      const map = PVC.getCountryMap();
-      const cont = map[e.target.value];
-      if (cont) {
-        const sel = document.getElementById('f-continent');
-        if (sel) sel.value = cont;
-      }
-    });
+  async function start() {
+    $('gate').hidden = true; $('app').hidden = false;
+    items = (await PVC.loadData()).items;
+    await PVC.folder.restore();
+    PVC.bindTheme($('theme'));
+    $('continent').insertAdjacentHTML('beforeend', PVC.CONTINENTS.map(c => `<option>${c}</option>`).join(''));
+    // Go back to whichever design you came from.
+    try { const from = localStorage.getItem('pvc2_gallery'); if (from && !PVC.SINGLE) document.querySelectorAll('a[href="index.html"]').forEach(a => { a.href = from; }); } catch (e) { /* private mode */ }
+    bind(); clearForm(); refresh(); renderPalettes();
+    openTab(location.hash.slice(1) || 'add');
   }
 
-  // ── Drop zone ───────────────────────────────────────────────
-  function bindDropZone() {
-    const zone  = document.getElementById('drop-zone');
-    const input = document.getElementById('img-input');
-    const btn   = document.getElementById('btn-browse-files');
-    if (!zone || !input) return;
+  function openTab(name) {
+    if (!$('t-' + name)) name = 'add';
+    document.querySelectorAll('.page').forEach(p => { p.hidden = p.id !== 't-' + name; });
+    $('tabs').querySelectorAll('button').forEach(b => b.dataset.t === name ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+    history.replaceState(null, '', '#' + name);
+    scrollTo(0, 0);
+  }
 
-    // Clear .value before opening so picking the same file(s)
-    // twice still emits a `change` event (browsers suppress it
-    // if the value hasn't actually changed).
-    const openPicker = () => { input.value = ''; input.click(); };
+  // ── Saving ──────────────────────────────────────────────────
+  const payload = () => JSON.stringify({ meta: { title: 'PV Collection', description: 'A personal coin and currency collection spanning the world',
+    lastUpdated: new Date().toLocaleDateString('en-CA'), version: '1.0.0' }, items: PVC.getItems() }, (k, v) => k.startsWith('_') ? undefined : v, 2) + '\n';
 
-    // Drag events: preventDefault on both dragenter and dragover
-    // is required for the drop event to fire.
-    const onDragEnter = (e) => { e.preventDefault(); zone.classList.add('drag-over'); };
-    const onDragOver  = (e) => { e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; };
-    const onDragLeave = (e) => {
-      // Only clear state when leaving the zone (not a child).
-      if (e.target === zone) zone.classList.remove('drag-over');
+  /** Save everything. files = [{path, blob}]. Returns true if it reached the project folder. */
+  async function save(files = []) {
+    if (PVC.loadFailed) { toast('Not saved: the collection file did not load, and saving now would replace it.'); return false; }
+    // Keep a draft first, so nothing is lost if the folder write fails.
+    try { localStorage.setItem(PVC.DRAFT_KEY, payload()); PVC.hasDraft = true; }
+    catch (e) { console.warn('Draft not kept', e); }
+    for (const f of files) await PVC.imageStore.put(f.path, f.blob).catch(e => console.warn('Photo not kept', e));
+    const done = PVC.folder.ready() && await flush(true);
+    refresh();
+    return done;
+  }
+
+  const pending = () => PVC.hasDraft || PVC.palette.unsaved();
+
+  /** Write the colours, the draft and any waiting photos into the folder, then drop the browser copies. */
+  async function flush(collection = PVC.hasDraft) {
+    try {
+      if (PVC.palette.unsaved()) { await PVC.folder.write('data/settings.json', PVC.palette.json()); PVC.palette.saved(); }
+      if (!collection) return true;
+      for (const { path, blob } of await PVC.imageStore.all()) { await PVC.folder.write(path, blob); await PVC.imageStore.delete(path); }
+      await PVC.folder.write('data/collection.json', payload());
+      localStorage.removeItem(PVC.DRAFT_KEY); PVC.hasDraft = false;
+      return true;
+    } catch (e) { toast('Could not write to the folder: ' + e.message + '. Your changes are kept in this browser.'); return false; }
+  }
+
+  function renderSave() {
+    const f = PVC.folder, on = f.ready();
+    $('save').dataset.state = PVC.loadFailed ? 'bad' : on && !pending() ? 'ok' : pending() ? 'wait' : '';
+    $('save-text').textContent = PVC.loadFailed ? 'The collection did not load. Start the site with Run.bat and open http://localhost:8000/admin.html.'
+      : on && !pending() ? `Saving to the folder "${f.name()}".`
+      : pending() ? 'You have changes that are only in this browser. ' + (f.supported() ? 'Connect the project folder to save them.' : 'Download collection.json and put it in the data folder.')
+      : f.supported() ? 'Connect the project folder and every change saves itself.' : 'This browser cannot save to a folder. Use Chrome or Edge, or download collection.json after making changes.';
+    $('connect').hidden = !f.supported() || PVC.loadFailed || (on && !pending());
+    $('connect').textContent = on ? 'Try saving again' : f.waiting() ? `Reconnect "${f.name()}"` : 'Connect project folder';
+    $('download').hidden = PVC.loadFailed || on && !pending();
+    $('discard').hidden = !pending();
+  }
+
+  // ── Country, continent and everything they fill in ──────────
+  /** Fill a field only if it is empty or still holds what this page put there. */
+  function fill(id, text) {
+    const el = $(id);
+    if (el.value && el.value !== auto[id]) return false;
+    el.value = text; auto[id] = text;
+    return !!text;
+  }
+
+  function settleCountry(force) {
+    const typed = $('country').value.trim();
+    if (!force && typed === settled) return;
+    const r = asTyped ? { name: typed, how: 'existing' } : PVC.resolveCountry(typed);
+    const note = $('country-note');
+    note.innerHTML = '';
+    $('country').value = settled = r.name;
+    if (r.how === 'spelling' || (r.how === 'alias' && PVC.norm(typed) !== PVC.norm(r.name))) {
+      note.innerHTML = `Changed from “${esc(typed)}”. <button type="button" class="link" id="undo-country">Keep what I typed</button>`;
+      $('undo-country').addEventListener('click', () => { asTyped = true; $('country').value = typed; settleCountry(true); });
+    } else if (r.name && r.how === 'unknown') {
+      const near = PVC.suggestCountries(r.name.slice(0, 4), 3).map(c => c.name);
+      note.textContent = `Not in the country list.${near.length ? ` Did you mean ${near.join(' or ')}?` : ''} You can still use it: choose the continent once and it is remembered.`;
+    }
+    const c = r.name && (PVC.continentFor(r.name) || asTyped && PVC.continentFor(PVC.resolveCountry(typed).name));
+    if (r.name) { $('continent').value = c || ''; auto.continent = c || ''; }
+    const info = PVC.countryInfo(r.name);
+    $('continent-note').textContent = info && info.either ? 'Spans two continents. Your usual choice is filled in.' : '';
+    if (c) error('continent', '');
+    if (r.name) error('country', '');
+    fillFromCountry();
+  }
+
+  function fillFromCountry() {
+    const name = settled, mine = items.filter(i => i.country === name && i !== editing);
+    // Description
+    const all = name ? PVC.descriptionsFor(name, editing) : [];
+    const best = all[0] && all[0].general ? all[0].text : '';
+    // When editing, an existing entry is only filled once the country is changed or the box is empty.
+    fill('description', best);
+    const now = $('description').value;
+    $('desc-note').textContent = !name ? '' : now && now === auto.description ? `Filled from your earlier ${name} entries. Edit it freely.`
+      : !all.length ? `No earlier description for ${name}. What you write here fills in next time.`
+      : !best && !now ? `Earlier ${name} descriptions are about one particular coin or note, so none was filled in.` : '';
+    const others = all.filter(d => d.text !== now).slice(0, 4);
+    $('desc-picks').innerHTML = others.length ? '<p>Use another one you wrote:</p>' + others.map((d, n) => `<button type="button" data-n="${n}">${esc(d.text.slice(0, 130))}${d.text.length > 130 ? '…' : ''}</button>`).join('') : '';
+    $('desc-picks').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { $('description').value = auto.description = others[b.dataset.n].text; fillFromCountry(); }));
+    // Suggestions for the other boxes
+    $('denoms').innerHTML = [...new Set(mine.map(i => i.denomination).filter(d => /\D/.test(d || '')))].map(d => `<option value="${esc(d)}">`).join('');
+    // What you already have, to catch doubles
+    $('owned').innerHTML = !name ? '' : !mine.length ? `<p>Your first item from ${esc(name)}.</p>`
+      : `<p>You have ${PVC.plural(mine.length, 'item')} from ${esc(name)}</p><ul>${mine.slice().sort((a, b) => (b.year || 0) - (a.year || 0)).map(i => `<li><img alt=""><span>${esc(i.title)}</span></li>`).join('')}</ul>`;
+    $('owned').querySelectorAll('img').forEach((img, n) => { const i = mine.slice().sort((a, b) => (b.year || 0) - (a.year || 0))[n]; PVC.showImage(img, [i.thumbnail, PVC.primaryImage(i)], i); });
+    suggestTitle();
+  }
+
+  function suggestTitle() {
+    const parts = [settled, $('denomination').value.trim(), $('year').value];
+    fill('title', settled && parts[1] ? parts.filter(Boolean).join(' ') : '');
+    $('title-note').textContent = $('title').value && $('title').value === auto.title ? 'Suggested. Add the catalogue number if you have it.' : '';
+  }
+  function suggestMaterial() {
+    const t = type();
+    fill('material', t === 'paper' ? 'Paper' : t === 'polymer' ? 'Polymer' : '');
+    $('materials').innerHTML = [...new Set(items.filter(i => PVC.typeOf(i) === t).map(i => i.material).filter(Boolean))].sort().map(m => `<option value="${esc(m)}">`).join('');
+  }
+  const type = () => $('type').value;
+
+  function bindCountryBox() {
+    const box = $('country'), list = $('country-list');
+    let at = -1, names = [];
+    const close = () => { list.hidden = true; box.setAttribute('aria-expanded', 'false'); box.removeAttribute('aria-activedescendant'); at = -1; };
+    const open = () => {
+      names = PVC.suggestCountries(box.value, 8);
+      if (!names.length) return close();
+      list.innerHTML = names.map((c, n) => `<li role="option" id="co-${n}" aria-selected="false">${PVC.flag(c.name)}<span>${esc(c.name)}</span>${c.count ? `<em>${c.count} in collection</em>` : ''}</li>`).join('');
+      list.hidden = false; box.setAttribute('aria-expanded', 'true'); at = -1;
     };
-    zone.addEventListener('dragenter', onDragEnter);
-    zone.addEventListener('dragover',  onDragOver);
-    zone.addEventListener('dragleave', onDragLeave);
-
-    zone.addEventListener('drop', e => {
-      e.preventDefault();
-      zone.classList.remove('drag-over');
-
-      // Prefer the DataTransferItemList API so folder drops work too
-      // (WhatsApp export folder → iterate children).
-      const dt = e.dataTransfer;
-      if (dt.items && dt.items.length && dt.items[0].webkitGetAsEntry) {
-        collectFilesFromItems(dt.items).then(files => handleFiles(files));
-      } else {
-        handleFiles(Array.from(dt.files || []));
-      }
+    const mark = n => { at = (n + names.length) % names.length; [...list.children].forEach((li, k) => li.setAttribute('aria-selected', k === at)); list.children[at].scrollIntoView({ block: 'nearest' }); box.setAttribute('aria-activedescendant', 'co-' + at); };
+    const choose = n => { box.value = names[n].name; asTyped = false; close(); settleCountry(true); };
+    box.addEventListener('focus', () => box.select());
+    box.addEventListener('input', () => { asTyped = false; open(); });
+    box.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (list.hidden) open(); if (names.length && !list.hidden) mark(at + (e.key === 'ArrowDown' ? 1 : at < 0 ? 0 : -1)); }
+      else if (e.key === 'Enter') { e.preventDefault(); if (!list.hidden && at >= 0) choose(at); else { close(); settleCountry(); } }
+      else if (e.key === 'Escape') close();
     });
-
-    // Zone-level click — only opens picker when the click
-    // *originated* on the zone itself (not on the Browse button,
-    // which has its own handler). Without this guard, clicking
-    // the button triggers the picker twice.
-    zone.addEventListener('click', (e) => {
-      if (btn && (e.target === btn || btn.contains(e.target))) return;
-      openPicker();
-    });
-
-    // Dedicated Browse-Files handler, stops bubbling to the zone.
-    btn?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      openPicker();
-    });
-
-    // Keyboard accessibility (Enter / Space on the zone).
-    zone.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openPicker(); }
-    });
+    list.addEventListener('mousedown', e => { e.preventDefault(); const li = e.target.closest('li'); if (li) choose([...list.children].indexOf(li)); });
+    box.addEventListener('blur', () => { close(); settleCountry(); });
   }
 
-  // Recursively collect File objects from a DataTransferItemList.
-  // Supports dropping a folder (e.g. the whole WhatsApp export).
-  function collectFilesFromItems(items) {
+  // ── Photos ──────────────────────────────────────────────────
+  const isImage = f => (f.type || '').startsWith('image/') || /\.(jpe?g|png|webp|gif|bmp|avif|heic|heif|tiff?)$/i.test(f.name || '');
+  function addPhotos(files) {
+    const good = files.filter(isImage), room = MAX_PHOTOS - photos.length;
+    photos = [...photos, ...good.slice(0, room)];
+    const said = [];
+    if (good.length > room) said.push(`Only ${MAX_PHOTOS} photos fit, so ${PVC.plural(good.length - room, 'photo was', 'photos were')} left out.`);
+    if (files.length > good.length) said.push(`${PVC.plural(files.length - good.length, 'file is not an image', 'files are not images')}.`);
+    $('photo-note').textContent = said.join(' ');
+    renderPhotos();
+  }
+  function renderPhotos() {
+    const box = $('shots'); box.innerHTML = '';
+    const label = n => ['Front', 'Back'][n] || `View ${n + 1}`;
+    if (!photos.length && editing) {
+      PVC.photosOf(editing).forEach(p => { const f = document.createElement('figure'); f.innerHTML = `<img alt=""><figcaption>${esc(p.label)}</figcaption>`; PVC.showImage(f.querySelector('img'), [p.url], editing); box.append(f); });
+      if (box.children.length) box.insertAdjacentHTML('beforeend', '<p class="hint">New photos replace all of these.</p>');
+    }
+    photos.forEach((file, n) => {
+      const f = document.createElement('figure'), url = URL.createObjectURL(file);
+      f.innerHTML = `<img alt="" src="${url}"><figcaption>${label(n)}</figcaption><div>${n ? '<button type="button" class="link" data-do="up">Move first</button>' : ''}<button type="button" class="link" data-do="off">Remove</button></div>`;
+      f.querySelector('img').onload = () => URL.revokeObjectURL(url);
+      f.addEventListener('click', e => { const d = e.target.dataset.do; if (!d) return; const [p] = photos.splice(n, 1); if (d === 'up') photos.unshift(p); renderPhotos(); });
+      box.append(f);
+    });
+  }
+  async function filesFromDrop(dt) {
+    const entries = [...(dt.items || [])].map(i => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
+    if (!entries.length) return [...dt.files];
     const out = [];
-    const walk = (entry) => new Promise(resolve => {
-      if (!entry) return resolve();
-      if (entry.isFile) {
-        entry.file(f => { out.push(f); resolve(); }, () => resolve());
-      } else if (entry.isDirectory) {
-        const reader = entry.createReader();
-        reader.readEntries(entries => {
-          Promise.all(entries.map(walk)).then(() => resolve());
-        }, () => resolve());
-      } else {
-        resolve();
-      }
-    });
-
-    const entries = Array.from(items)
-      .map(it => it.webkitGetAsEntry && it.webkitGetAsEntry())
-      .filter(Boolean);
-    return Promise.all(entries.map(walk)).then(() => out);
+    const walk = en => new Promise(ok => en.isFile ? en.file(f => { out.push(f); ok(); }, ok)
+      : en.createReader().readEntries(es => Promise.all(es.map(walk)).then(ok), ok));
+    await Promise.all(entries.map(walk));
+    return out;
+  }
+  /** Small copy for the gallery. Returns null when the browser cannot read the format (HEIC, for one). */
+  async function shrink(file) {
+    shrink.tone = undefined;
+    try {
+      const bmp = await createImageBitmap(file), k = Math.min(1, 560 / Math.max(bmp.width, bmp.height));
+      const c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+      const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.imageSmoothingQuality = 'high'; g.drawImage(bmp, 0, 0, c.width, c.height);
+      shrink.tone = PVC.toneOf(c, c.width, c.height);
+      return await new Promise(ok => c.toBlob(ok, 'image/jpeg', .8));
+    } catch (e) { return null; }
   }
 
-  // Accept images by MIME *or* extension — WhatsApp exports and
-  // some Windows copies arrive with an empty/unknown MIME type,
-  // so relying solely on f.type silently drops them.
-  const IMG_EXT_RE = /\.(jpe?g|png|webp|gif|bmp|avif|heic|heif|tiff?)$/i;
+  // ── The form ────────────────────────────────────────────────
+  const FIELDS = ['country', 'continent', 'denomination', 'year', 'material', 'title', 'description'];
+  function error(id, text) { $('e-' + id).textContent = text; $(id)?.setAttribute('aria-invalid', !!text); }
+  function clearErrors() { ['type', 'country', 'continent', 'title', 'year'].forEach(k => error(k, '')); }
 
-  function isImageFile(f) {
-    if (f.type && f.type.startsWith('image/')) return true;
-    return IMG_EXT_RE.test(f.name || '');
+  function clearForm(keep) {
+    const kept = keep && { t: type(), c: settled, own: asTyped };
+    editing = null; photos = []; tags = []; themes = new Set(); auto = {}; asTyped = false; settled = '';
+    $('form').reset(); FIELDS.forEach(f => { $(f).value = ''; });
+    $('tag').value = ''; $('photo-note').textContent = ''; $('country-note').textContent = '';
+    $('form-title').textContent = 'Add an item'; $('submit').textContent = 'Add item'; $('clear').textContent = 'Clear form'; $('keep-wrap').hidden = false;
+    clearErrors(); renderTags(); renderThemes(); renderPhotos();
+    if (kept) {
+      $('type').value = kept.t;
+      $('country').value = kept.c; asTyped = kept.own; settleCountry(true); $('country-note').textContent = '';
+      $('keep').checked = true;
+    } else { $('keep').checked = keep !== false; fillFromCountry(); }
+    suggestMaterial();
   }
 
-  function handleFiles(files) {
-    const imgFiles = files.filter(isImageFile);
-    const rejected = files.length - imgFiles.length;
-
-    if (!imgFiles.length) {
-      flashDropZone(`No image files found${files.length ? ' in the ' + files.length + ' selected item(s).' : '.'} Supported: JPG, PNG, WebP, GIF, HEIC.`);
-      return;
-    }
-
-    const before = _imageFiles.length;
-    _imageFiles = [..._imageFiles, ...imgFiles].slice(0, 4); // max 4
-    renderImagePreviews();
-
-    const added   = _imageFiles.length - before;
-    const dropped = imgFiles.length - added;
-    const bits    = [];
-    if (added)    bits.push(`✅ Added ${added} image${added > 1 ? 's' : ''}.`);
-    if (dropped)  bits.push(`⚠️ ${dropped} skipped — max is 4.`);
-    if (rejected) bits.push(`⚠️ ${rejected} non-image file${rejected > 1 ? 's' : ''} ignored.`);
-    if (bits.length) flashDropZone(bits.join(' '));
-  }
-
-  // Show a transient message below the drop zone so the user
-  // actually sees why a file didn't get picked up.
-  function flashDropZone(msg) {
-    let note = document.getElementById('drop-zone-note');
-    if (!note) {
-      note = document.createElement('p');
-      note.id = 'drop-zone-note';
-      note.style.cssText = 'margin-top:10px;padding:10px 12px;border-radius:var(--r-sm);font-size:0.82rem;line-height:1.5;background:var(--surface-3);border:1px solid var(--border);color:var(--text-muted)';
-      const zone = document.getElementById('drop-zone');
-      zone?.parentElement?.insertBefore(note, zone.nextSibling);
-    }
-    note.textContent = msg;
-    clearTimeout(flashDropZone._t);
-    flashDropZone._t = setTimeout(() => { if (note) note.textContent = ''; }, 6000);
-  }
-
-  function renderImagePreviews() {
-    const container = document.getElementById('image-previews');
-    if (!container) return;
-    container.innerHTML = '';
-
-    const SIDE = ['Front (Obverse)', 'Back (Reverse)', 'View 3', 'View 4'];
-    _imageFiles.forEach((file, idx) => {
-      const url  = URL.createObjectURL(file);
-      const item = document.createElement('div');
-      item.className = 'preview-item';
-      item.innerHTML = `
-        <div class="preview-item__side">${SIDE[idx] || ('View ' + (idx+1))}</div>
-        <img src="${url}" alt="Preview ${idx + 1}">
-        <div class="preview-item__label">${file.name}</div>
-        <button class="preview-item__remove" data-idx="${idx}">✕</button>
-      `;
-      item.querySelector('.preview-item__remove').addEventListener('click', e => {
-        e.stopPropagation();
-        _imageFiles.splice(idx, 1);
-        renderImagePreviews();
-      });
-      container.appendChild(item);
-    });
-  }
-
-  // ── Tags ────────────────────────────────────────────────────
-  function addTag(tag) {
-    if (_tags.includes(tag)) return;
-    _tags.push(tag);
-    renderTags();
-  }
-
-  function removeTag(tag) {
-    _tags = _tags.filter(t => t !== tag);
-    renderTags();
+  function edit(item) {
+    clearForm();
+    editing = item;
+    $('type').value = PVC.typeOf(item);
+    FIELDS.forEach(f => { $(f).value = item[f] ?? ''; });
+    settled = item.country; asTyped = !!item.countryAsTyped;
+    themes = new Set(item.theme || []);
+    const made = new Set([...(item.theme || []), PVC.slug(item.country), PVC.slug(item.continent), 'coin', 'paper-currency', 'polymer-currency']);
+    tags = (item.tags || []).filter(t => !made.has(t));
+    $('form-title').textContent = 'Edit ' + item.title; $('submit').textContent = 'Save changes'; $('clear').textContent = 'Cancel'; $('keep-wrap').hidden = true;
+    renderTags(); renderThemes(); renderPhotos(); fillFromCountry(); suggestMaterial();
+    openTab('add');
   }
 
   function renderTags() {
-    const el = document.getElementById('tag-chips');
-    if (!el) return;
-    el.innerHTML = _tags.map(t => `
-      <span class="admin-tag-chip">
-        ${t}
-        <button class="admin-tag-chip__remove" data-tag="${t}">✕</button>
-      </span>`).join('');
+    $('tags').innerHTML = tags.map(t => `<button type="button" data-t="${esc(t)}" aria-label="Remove tag ${esc(t)}">${esc(t)} ×</button>`).join('');
+  }
+  function takeTag() { const t = $('tag').value.trim().toLowerCase().replace(/,/g, '').replace(/\s+/g, '-'); if (t && !tags.includes(t)) tags.push(t); $('tag').value = ''; renderTags(); }
 
-    el.querySelectorAll('.admin-tag-chip__remove').forEach(btn => {
-      btn.addEventListener('click', () => removeTag(btn.dataset.tag));
+  // ── Themes ──────────────────────────────────────────────────
+  let more = false;
+  /** Themes already used in the collection first, everything else in groups below. */
+  function renderThemes() {
+    const used = {}; items.forEach(i => (i.theme || []).forEach(t => { used[t] = (used[t] || 0) + 1; }));
+    const box = k => { const t = PVC.theme(k); return `<label class="tick"><input type="checkbox" value="${esc(k)}"${themes.has(k) ? ' checked' : ''}><i></i><span class="emoji" aria-hidden="true">${t.icon}</span><span class="tick__name">${esc(t.name)}</span></label>`; };
+    const first = [...new Set([...Object.keys(used).sort((a, b) => used[b] - used[a]), ...themes])];
+    const groups = Object.entries(PVC.THEME_GROUPS).map(([g, list]) => [g, Object.keys(list).map(k => k + '-theme').filter(k => !first.includes(k))]).filter(g => g[1].length);
+    $('theme-boxes').innerHTML = `<div class="ticks">${first.map(box).join('')}</div>
+      <details${more ? ' open' : ''}><summary>All other themes (${groups.reduce((n, g) => n + g[1].length, 0)})</summary>${groups.map(([g, ks]) => `<div class="tickgroup"><h3>${g}</h3><div class="ticks">${ks.map(box).join('')}</div></div>`).join('')}</details>`;
+    $('theme-boxes').querySelector('details').addEventListener('toggle', e => { if (!$('theme-find').value) more = e.target.open; });
+    $('theme-find').value = ''; findTheme(); countThemes();
+  }
+  const countThemes = () => { $('theme-n').textContent = themes.size ? `${themes.size} chosen` : ''; };
+  function findTheme() {
+    const text = $('theme-find').value.trim(), q = PVC.norm(text), d = $('theme-boxes').querySelector('details');
+    $('theme-boxes').querySelectorAll('.tick').forEach(l => { l.hidden = !!q && !PVC.norm(l.querySelector('.tick__name').textContent + ' ' + l.firstChild.value).includes(q); });
+    $('theme-boxes').querySelectorAll('.tickgroup').forEach(g => { g.hidden = !g.querySelector('.tick:not([hidden])'); });
+    d.open = q ? !!d.querySelector('.tick:not([hidden])') : more; d.hidden = !!q && !d.open;
+    const key = PVC.themeKeyFor(text), exists = [...$('theme-boxes').querySelectorAll('input')].some(b => b.value === key);
+    $('theme-add').hidden = !q || exists; $('theme-add').textContent = `Add “${text}”`;
+  }
+  /** Enter ticks the only match, or adds what you typed as a new theme. */
+  function takeTheme() {
+    const text = $('theme-find').value.trim(); if (!text) return;
+    const seen = [...$('theme-boxes').querySelectorAll('.tick:not([hidden]) input')], key = PVC.themeKeyFor(text);
+    const pick = seen.find(b => b.value === key) || (seen.length === 1 ? seen[0] : null);
+    if (!pick && seen.length > 1) return;
+    themes.add(pick ? pick.value : key); renderThemes(); $('theme-find').focus();
+  }
+  function bindThemes() {
+    $('theme-boxes').addEventListener('change', e => { e.target.checked ? themes.add(e.target.value) : themes.delete(e.target.value); countThemes(); });
+    $('theme-find').addEventListener('input', findTheme);
+    $('theme-add').addEventListener('click', () => { themes.add(PVC.themeKeyFor($('theme-find').value)); renderThemes(); });
+  }
+
+  // ── Colours ─────────────────────────────────────────────────
+  let design = PVC.SINGLE ? PVC.DESIGN : 'v2';
+  function renderPalettes() {
+    const P = PVC.palette, sets = P.presets(design);
+    $('design').innerHTML = Object.entries(P.DESIGNS).map(([k, d]) => `<option value="${k}"${k === design ? ' selected' : ''}>${d.name}</option>`).join('');
+    $('design-open').href = design === 'v2' ? 'index.html' : `../PV-Collections-${design}/index.html`;
+    $('design-open').textContent = `Open ${P.DESIGNS[design].name}`;
+    const css = (bg, ac) => Object.entries(P.shades(bg, ac)).map(([k, v]) => k === 'scheme' ? '' : `${k}:${v}`).join(';');
+    const card = (mode, key, name, bg, ac, on) => `<label class="swatch"><input type="radio" name="pal-${mode}" value="${key}"${on ? ' checked' : ''}>
+      <span class="swatch__page" style="${css(bg, ac)}"><b>Aa</b><span></span><em></em></span><span class="swatch__name">${name}</span></label>`;
+    $('palettes').innerHTML = ['light', 'dark'].map(mode => {
+      const now = P.get(mode, design), own = typeof now !== 'string', [bg, ac] = P.pair(mode, design);
+      return `<fieldset class="palette" data-mode="${mode}"><legend>${mode === 'light' ? 'Light mode' : 'Dark mode'}</legend>
+        <div class="swatches">${Object.entries(sets[mode]).map(([k, v]) => card(mode, k, ...v, now === k)).join('')}${card(mode, 'own', 'Your own', bg, ac, own)}</div>
+        <div class="own"><label>Background <input type="color" data-k="background" value="${bg}"></label><label>Accent <input type="color" data-k="accent" value="${ac}"></label>
+        <p class="note">Changing either one makes your own palette. Text is adjusted so it stays readable.</p></div></fieldset>`;
+    }).join('');
+  }
+  let later;
+  function bindPalettes() {
+    const keep = () => { renderSave(); clearTimeout(later); later = setTimeout(async () => { if (PVC.folder.ready() && !PVC.loadFailed) { await flush(); renderSave(); } }, 500); };
+    const show = (mode, value) => { PVC.palette.set(mode, value, design); if (design === PVC.DESIGN && document.documentElement.dataset.theme !== mode) PVC.palette.setMode(mode); keep(); };
+    const own = f => ({ background: f.querySelector('[data-k=background]').value, accent: f.querySelector('[data-k=accent]').value });
+    $('palettes').addEventListener('input', e => {
+      if (e.target.type !== 'color') return;
+      const f = e.target.closest('fieldset'), v = own(f);
+      f.querySelector('[value=own]').checked = true;
+      show(f.dataset.mode, v);
+      const page = f.querySelector('[value=own]').nextElementSibling;
+      Object.entries(PVC.palette.shades(v.background, v.accent)).forEach(([k, c]) => k !== 'scheme' && page.style.setProperty(k, c));
     });
-  }
-
-  // ── Load item into form (Edit) ──────────────────────────────
-  function loadItemIntoForm(id) {
-    const item = _collection.find(i => i.id === id);
-    if (!item) return;
-
-    _editingId = id;
-    _tags = [...(item.tags || [])];
-    _imageFiles = [];
-    // Preserve existing image paths so editing doesn't lose them
-    const existImg = Array.isArray(item.image) ? (item.image[0] || '') : (item.image || '');
-    _existingImages = {
-      image:     existImg,
-      images:    Array.isArray(item.images) ? [...item.images] : (existImg ? [existImg] : []),
-      thumbnail: item.thumbnail || existImg
-    };
-
-    const dtype = PVC.getDisplayType(item);
-
-    setValue('edit-id',       item.id);
-    setValue('f-type',        dtype);
-    setValue('f-title',       item.title      || '');
-    setValue('f-country',     item.country    || '');
-    setValue('f-continent',   item.continent  || '');
-    setValue('f-year',        item.year       || '');
-    setValue('f-denomination',item.denomination || '');
-    setValue('f-material',    item.material   || '');
-    setValue('f-description', item.description || '');
-
-    // Themes
-    document.querySelectorAll('input[name="theme"]').forEach(cb => {
-      cb.checked = (item.theme || []).includes(cb.value);
+    $('palettes').addEventListener('change', e => {
+      if (e.target.type !== 'radio') return;
+      const f = e.target.closest('fieldset'), mode = f.dataset.mode;
+      if (e.target.value === 'own') return show(mode, own(f));
+      show(mode, e.target.value);
+      const [bg, ac] = PVC.palette.pair(mode, design);
+      f.querySelector('[data-k=background]').value = bg; f.querySelector('[data-k=accent]').value = ac;
     });
-
-    renderTags();
-    renderImagePreviews();
-
-    // Scroll to form
-    document.getElementById('upload-section')?.scrollIntoView({ behavior: 'smooth' });
-
-    // Update form title
-    const title = document.getElementById('form-section-title');
-    if (title) title.textContent = `✏️ Edit: ${item.title}`;
-
-    document.getElementById('btn-generate').textContent = '💾 Update Entry';
+    $('design').addEventListener('change', e => { design = e.target.value; renderPalettes(); });
+    addEventListener('pvc-mode', () => { if (!$('palettes').contains(document.activeElement)) renderPalettes(); });
   }
 
-  // ── Generate JSON entry ─────────────────────────────────────
-  function generateEntry() {
-    const type  = getValue('f-type');
-    const title = getValue('f-title').trim();
-    const country = getValue('f-country').trim();
-    const continent = getValue('f-continent');
-    const year  = parseInt(getValue('f-year'), 10) || null;
+  let busy = false;
+  async function submit(e) {
+    e.preventDefault();
+    if (busy) return;
+    settleCountry(); takeTag(); clearErrors();
+    const v = Object.fromEntries(FIELDS.map(f => [f, $(f).value.trim()])), t = type();
+    const year = v.year ? parseInt(v.year, 10) : null;
+    if (!t) error('type', 'Choose coin, paper or polymer.');
+    if (!v.country) error('country', 'Enter the country.');
+    if (!v.continent) error('continent', 'Choose the continent.');
+    if (!v.title) error('title', 'Enter a title.');
+    if (v.year && !(year >= 1 && year <= 2099)) error('year', 'Enter a year up to 2099.');
+    const bad = [...document.querySelectorAll('.problem')].find(p => p.id.startsWith('e-') && p.textContent);
+    if (bad) { $(bad.id.slice(2)).focus(); return; }
 
-    if (!type || !title || !country || !continent) {
-      alert('Please fill in all required fields (Type, Title, Country, Continent).');
-      return;
-    }
-
-    const themes = [...document.querySelectorAll('input[name="theme"]:checked')]
-      .map(cb => cb.value);
-
-    // Auto-add type tag
-    const autoTypeTag = type === 'coin' ? 'coin' : (type === 'polymer' ? 'polymer-currency' : 'paper-currency');
-    const allTags = [...new Set([autoTypeTag, ...themes, country.toLowerCase().replace(/\s+/g,'-'), continent.toLowerCase().replace(/\s+/g,'-'), ..._tags])];
-
-    // Generate a slug-based ID
-    const baseId  = _editingId || generateId(type, country, year);
-    const imgSlug = baseId.replace(/_/g, '_');
-    const imgDir  = type === 'coin' ? 'coins' : 'currency';
-
-    // Build per-image paths: first image is the primary (front),
-    // second becomes _back, further images get numeric suffixes.
-    const suffixFor = (i) => i === 0 ? '' : (i === 1 ? '_back' : `_${i + 1}`);
-    const imgPaths  = _imageFiles.length
-      ? _imageFiles.map((_, i) =>
-          `assets/images/${imgDir}/${imgSlug}${suffixFor(i)}.jpg`)
-      : (_editingId ? _existingImages.images : []);
-
-    const primaryPath = imgPaths[0] || (_editingId ? _existingImages.image : '');
-
-    const entry = {
-      id:           baseId,
-      type:         type === 'coin' ? 'coin' : 'currency',
-      subtype:      type === 'coin' ? 'coin' : type,
-      title,
-      country,
-      continent,
-      year,
-      denomination: getValue('f-denomination').trim() || undefined,
-      material:     getValue('f-material').trim()     || undefined,
-      description:  getValue('f-description').trim()  || undefined,
-      tags:         allTags,
-      theme:        themes,
-      image:        primaryPath || undefined,
-      images:       imgPaths.length > 1 ? imgPaths : undefined,
-      thumbnail:    primaryPath || undefined,
-      addedOn:      new Date().toISOString().split('T')[0],
-    };
-
-    // Remove undefined fields
-    Object.keys(entry).forEach(k => entry[k] === undefined && delete entry[k]);
-
-    // Update or add to in-memory collection
-    if (_editingId) {
-      const idx = _collection.findIndex(i => i.id === _editingId);
-      if (idx !== -1) _collection[idx] = entry;
-    } else {
-      _collection.push(entry);
-    }
-
-    // Persist the full collection to localStorage so items survive
-    // page reloads and are visible on the gallery page too.
-    saveCollectionToStorage();
-
-    // Save uploaded blobs to the local IndexedDB store at the
-    // target repo paths. This lets the gallery render them
-    // immediately without waiting for a commit to disk.
-    const uploads = _imageFiles.length
-      ? _imageFiles.map((file, i) => ({ file, path: imgPaths[i] }))
-      : [];
-    if (PVC.imageStore && uploads.length) {
-      Promise.all(uploads.map(u => PVC.imageStore.put(u.path, u.file)))
-             .catch(err => console.warn('[admin] imageStore.put failed', err));
-    }
-
-    // Auto-save to project folder (collection.json + images) if connected
-    if (_rootHandle) {
-      autoSaveImages(uploads).then(() => autoSaveCollection());
-    }
-
-    renderAdminStats();
-    renderCollectionTable(_collection);
-    showOutput(entry, imgDir, imgSlug, uploads);
-
-    // Clear upload/edit state so the next entry starts fresh.
-    // Without this, _imageFiles carries the previous item's blobs;
-    // dropping a new image appends instead of replacing, and the
-    // next entry silently reuses the old images at its (new) path
-    // — so both entries render identical pictures.
-    _editingId  = null;
-    _imageFiles = [];
-    _existingImages = { image: '', images: [], thumbnail: '' };
-    renderImagePreviews();
-    const genBtn = document.getElementById('btn-generate');
-    if (genBtn) genBtn.textContent = '✨ Generate Entry';
-  }
-
-  function showOutput(entry, imgDir, imgSlug, uploads) {
-    const out   = document.getElementById('output-section');
-    const jsonEl = document.getElementById('output-json');
-    if (!out || !jsonEl) return;
-
-    jsonEl.textContent = JSON.stringify(entry, null, 2);
-
-    const fileInstr = document.getElementById('file-instructions');
-    if (fileInstr) {
-      if (uploads && uploads.length) {
-        const SIDE = ['Front', 'Back', 'View 3', 'View 4'];
-        fileInstr.innerHTML = `
-          <div style="margin:12px 0;padding:12px;background:var(--surface-3);border-radius:var(--r-md)">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px">
-              <strong style="font-size:0.85rem;color:var(--text)">
-                📁 Image File${uploads.length > 1 ? 's' : ''} — previewed locally
-              </strong>
-              <div style="display:flex;gap:8px">
-                <button type="button" class="btn-secondary" id="btn-save-fs"
-                        title="Write images directly into assets/images/ (Chrome/Edge)">
-                  💾 Save to project folder
-                </button>
-                <button type="button" class="btn-secondary" id="btn-download-imgs">
-                  ⬇️ Download renamed
-                </button>
-              </div>
-            </div>
-            ${uploads.map((u, i) => `
-              <div style="margin-top:8px;font-size:0.82rem;color:var(--text-muted)">
-                <strong style="color:var(--text)">${SIDE[i] || ('View ' + (i+1))}:</strong>
-                <code style="color:var(--gold)">${u.file.name}</code>
-                → <code style="color:var(--gold)">${u.path}</code>
-              </div>`).join('')}
-            <p style="margin-top:10px;font-size:0.76rem;color:var(--text-dim);line-height:1.6">
-              ℹ️ Images are already visible in the gallery on this browser
-              (stored locally). To publish them, click <em>Save to project folder</em>
-              — or <em>Download renamed</em> and drop the files into the
-              correct folder manually.
-            </p>
-          </div>`;
-
-        document.getElementById('btn-save-fs')
-          ?.addEventListener('click', () => saveUploadsToProject(uploads));
-        document.getElementById('btn-download-imgs')
-          ?.addEventListener('click', () => downloadUploadsRenamed(uploads));
-      } else {
-        fileInstr.innerHTML = `<p style="font-size:0.82rem;color:var(--text-muted);margin-top:8px">ℹ️ No image uploaded. You can add one later and update the <code style="color:var(--gold)">image</code> field.</p>`;
-      }
-    }
-
-    const commitTitle = out.querySelector('.commit-instructions h4');
-    if (commitTitle) commitTitle.textContent = `Next Steps to Publish "${entry.title}":`;
-
-    out.classList.remove('hidden');
-    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-
-  // ── Publish helpers ─────────────────────────────────────────
-  // File System Access API: Chrome/Edge. Writes images AND the
-  // updated data/collection.json directly into the project root,
-  // so the user only needs to `git add . && git push`.
-  async function saveUploadsToProject(uploads) {
-    if (!window.showDirectoryPicker) {
-      alert('Your browser does not support direct folder writes.\n'
-          + 'Falling back to per-file download — drop them into the\n'
-          + 'matching folder manually.\n\n'
-          + '(Chrome or Edge supports one-click save.)');
-      return downloadUploadsRenamed(uploads);
-    }
-    let rootHandle;
+    busy = true; $('submit').disabled = true;
     try {
-      rootHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
-    } catch (err) {
-      if (err && err.name === 'AbortError') return;
-      alert('Could not open folder: ' + (err.message || err));
-      return;
-    }
+      const old = editing, dir = t === 'coin' ? 'coins' : 'currency';
+      const prefix = t === 'coin' ? 'coin' : t === 'polymer' ? 'polymer' : 'note';
+      const base = `${prefix}_${PVC.slug(v.country)}_${year || 'undated'}`;
+      const id = old ? old.id : PVC.freeId(base);
+      // New photos never land on a file another entry is using.
+      const file = photos.length && old ? PVC.freeId(id, old) : id;
+      const paths = photos.map((_, n) => `assets/images/${dir}/${file}${n === 0 ? '' : n === 1 ? '_back' : '_view' + (n + 1)}.jpg`);
+      const files = photos.map((blob, n) => ({ path: paths[n], blob }));
+      let thumb = paths[0], tone = old?.tone;
+      if (photos.length) { const small = await shrink(photos[0]); tone = shrink.tone; if (small) { thumb = `assets/images/thumbs/${file}.jpg`; files.push({ path: thumb, blob: small }); } }
 
-    try {
-      // 1) Write each image file to assets/images/<dir>/<slug>.jpg
-      for (const u of uploads) {
-        const parts = u.path.split('/');
-        let dir = rootHandle;
-        for (let i = 0; i < parts.length - 1; i++) {
-          dir = await dir.getDirectoryHandle(parts[i], { create: true });
-        }
-        const fh     = await dir.getFileHandle(parts[parts.length - 1], { create: true });
-        const writer = await fh.createWritable();
-        await writer.write(u.file);
-        await writer.close();
-      }
-
-      // 2) Write data/collection.json with the full current list
-      const dataDir = await rootHandle.getDirectoryHandle('data', { create: true });
-      const jsonH   = await dataDir.getFileHandle('collection.json', { create: true });
-      const jsonW   = await jsonH.createWritable();
-      const payload = {
-        meta: {
-          title: 'PV Collection',
-          description: 'A personal coin and currency collection spanning the world',
-          lastUpdated: new Date().toISOString().split('T')[0],
-          version: '1.0.0'
-        },
-        items: _collection
+      const entry = {
+        id, type: t === 'coin' ? 'coin' : 'currency', subtype: t, title: v.title, country: v.country, continent: v.continent, year,
+        denomination: v.denomination || undefined, material: v.material || undefined, description: v.description || undefined,
+        tags: [...new Set([t === 'coin' ? 'coin' : t + '-currency', ...themes, PVC.slug(v.country), PVC.slug(v.continent), ...tags])].filter(Boolean),
+        theme: [...themes],
+        image: photos.length ? paths[0] : old?.image, images: photos.length ? (paths.length > 1 ? paths : undefined) : old?.images,
+        thumbnail: photos.length ? thumb : old?.thumbnail, tone,
+        addedOn: old?.addedOn || new Date().toLocaleDateString('en-CA'),
+        countryAsTyped: asTyped && PVC.resolveCountry(v.country).name !== v.country || old?.countryAsTyped && asTyped ? true : undefined
       };
-      await jsonW.write(JSON.stringify(payload, null, 2));
-      await jsonW.close();
-
-      alert(`✅ Saved ${uploads.length} image(s) + collection.json to the project folder.\n\n`
-          + 'Next: `git add . && git commit -m "add: ' + (uploads[0]?.file.name || 'new item') + '" && git push`');
-    } catch (err) {
-      alert('Save failed: ' + (err.message || err));
-    }
+      Object.keys(entry).forEach(k => entry[k] === undefined && delete entry[k]);
+      if (old) items[items.indexOf(old)] = entry; else items.push(entry);
+      const inFolder = await save(files);
+      toast(`${old ? 'Saved' : 'Added'} ${entry.title}${inFolder ? '' : ', in this browser only'}.`, !inFolder && files.length && !PVC.folder.supported() ? ['Download photos', () => files.forEach(f => download(f.blob, f.path.split('/').pop()))] : null);
+      const back = !!old; clearForm(old ? undefined : $('keep').checked);
+      if (back) openTab('items'); else { scrollTo(0, 0); $('year').focus({ preventScroll: true }); }
+    } finally { busy = false; $('submit').disabled = false; }
   }
 
-  // Universal fallback: trigger one download per upload, with
-  // the filename the site expects. User drops them into the
-  // matching folder and commits.
-  function downloadUploadsRenamed(uploads) {
-    uploads.forEach((u, i) => {
-      const targetName = u.path.split('/').pop();
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(u.file);
-      link.download = targetName;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+  // ── All items ───────────────────────────────────────────────
+  let shown = 60;
+  function renderRows() {
+    const words = PVC.norm($('find').value).split(' ').filter(Boolean), only = $('find-country').value;
+    const list = items.filter(i => (!only || i.country === only) && words.every(w => PVC.norm([i.title, i.country, i.year, i.id].join(' ')).includes(w))).reverse();
+    $('find-n').textContent = PVC.plural(list.length, 'item');
+    $('rows').innerHTML = list.slice(0, shown).map((i, n) => `<tr><td><img alt=""></td><td>${esc(i.title)}</td><td><span class="at">${PVC.flag(i.country)}${esc(i.country)}</span></td><td>${i.year || 'Undated'}</td><td>${PVC.TYPES[PVC.typeOf(i)]}</td>
+      <td class="acts"><button type="button" class="link" data-do="edit" data-n="${n}">Edit</button><button type="button" class="link" data-do="delete" data-n="${n}">Delete</button></td></tr>`).join('') || '<tr><td colspan="6">No items match.</td></tr>';
+    $('rows').querySelectorAll('td:first-child > img').forEach((img, n) => PVC.showImage(img, [list[n].thumbnail, PVC.primaryImage(list[n])], list[n]));
+    $('rows').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = list[b.dataset.n]; b.dataset.do === 'edit' ? edit(i) : remove(i); };
+    $('more').hidden = list.length <= shown;
+  }
+  async function remove(item) {
+    if (!await ask('Delete this item?', `${item.title} will be removed from the collection. Its photo files stay in the folder.`, 'Delete item')) return;
+    const at = items.indexOf(item);
+    items.splice(at, 1);
+    if (editing === item) clearForm();
+    await save();
+    toast(`Deleted ${item.title}.`, ['Undo', async () => { items.splice(at, 0, item); await save(); toast(`Put back ${item.title}.`); }]);
+  }
+
+  // ── Checks ──────────────────────────────────────────────────
+  function renderChecks() {
+    const a = PVC.audit(), total = a.country.length + a.unknown.length + a.describe.length + a.ids.length + a.photos.length;
+    $('checks-n').textContent = total || '';
+    const block = (title, text, list, row, action) => !list.length ? '' : `<section class="check"><div class="check__head"><div><h2>${title}</h2><p>${text}</p></div>${action ? `<button type="button" class="btn" data-fix="${action[0]}">${action[1]}</button>` : ''}</div>
+      <ul>${list.map((x, n) => `<li>${row(x)}<button type="button" class="link" data-key="${n}">Edit</button></li>`).join('')}</ul></section>`;
+    const groups = [
+      [a.country, block('Country or continent looks wrong', 'Spelling variants are merged and continents corrected.', a.country, x => `<span>${esc(x.item.title)}</span><span>${esc(x.item.country)}, ${esc(x.item.continent)}</span><span>becomes ${esc(x.country)}, ${esc(x.continent)}</span>`, ['country', `Fix all ${a.country.length}`])],
+      [a.unknown, block('Not in the country list', 'Fine for fantasy issues. Otherwise check the spelling.', a.unknown, x => `<span>${esc(x.item.title)}</span><span>${esc(x.item.country)}, ${esc(x.item.continent)}</span>`)],
+      [a.describe, block('Description can be filled in', 'These have no description, but another entry from the same country does.', a.describe, x => `<span>${esc(x.item.title)}</span><span class="wide">${esc(x.text.slice(0, 110))}…</span>`, ['describe', `Fill in all ${a.describe.length}`])],
+      [a.ids, block('Two entries with the same id', 'Each entry needs its own id so its photos stay its own.', a.ids, x => `<span>${esc(x.item.title)}</span><span>${esc(x.item.id)}</span>`, ['ids', 'Give each its own id'])],
+      [a.photos, block('Two entries showing the same photo', 'One of each pair shows the wrong note. Edit it and add its own photo.', a.photos, x => `<span>${esc(x.item.title)}</span><span>same photo as ${esc(x.other.title)}</span>`)],
+      [a.noText, block('No description', 'Nothing to copy from. Write one and later entries from that country will use it.', a.noText, x => `<span>${esc(x.item.title)}</span><span>${esc(x.item.country)}</span>`)]
+    ];
+    $('checks').innerHTML = groups.map(g => g[1]).join('') || '<p>Everything looks right.</p>';
+    groups.filter(g => g[1]).forEach((g, n) => $('checks').children[n].querySelectorAll('[data-key]').forEach(b => b.addEventListener('click', () => edit(g[0][b.dataset.key].item))));
+    $('checks').querySelectorAll('[data-fix]').forEach(b => b.addEventListener('click', async () => {
+      const k = b.dataset.fix, was = JSON.stringify(items);
+      if (k === 'country') a.country.forEach(x => PVC.applyCountry(x.item, x.country, x.continent));
+      if (k === 'describe') a.describe.forEach(x => { x.item.description = x.text; });
+      if (k === 'ids') a.ids.forEach(x => { x.item.id = PVC.freeId(x.item.id); });
+      clearForm();
+      await save();
+      toast(`Updated ${PVC.plural(a[k].length, 'item')}.`, ['Undo', async () => { items.splice(0, items.length, ...JSON.parse(was)); await save(); toast('Changes undone.'); }]);
+    }));
+  }
+
+  // ── Small parts ─────────────────────────────────────────────
+  function refresh() {
+    renderSave(); renderChecks(); $('stats').innerHTML = PVC.stats(items);
+    const n = PVC.countBy('country'), sel = $('find-country'), was = sel.value;
+    sel.innerHTML = '<option value="">All countries</option>' + Object.keys(n).sort((a, b) => a.localeCompare(b)).map(c => `<option value="${esc(c)}">${esc(c)} (${n[c]})</option>`).join('');
+    sel.value = n[was] ? was : '';
+    renderRows();
+  }
+  function toast(text, action) {
+    const t = $('toast'); t.innerHTML = `<span>${esc(text)}</span>`;
+    if (action) { const b = document.createElement('button'); b.type = 'button'; b.className = 'link'; b.textContent = action[0]; b.onclick = () => { t.hidden = true; action[1](); }; t.append(b); }
+    t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, action ? 12000 : 5000);
+  }
+  function ask(title, text, yes) {
+    const d = $('ask'); $('ask-title').textContent = title; $('ask-text').textContent = text; $('ask-yes').textContent = yes;
+    d.returnValue = ''; d.showModal(); $('ask-no').focus();
+    return new Promise(ok => { $('ask-yes').onclick = () => d.close('yes'); $('ask-no').onclick = () => d.close(''); d.onclose = () => ok(d.returnValue === 'yes'); });
+  }
+  function download(blob, name) {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 8000);
+  }
+
+  function bind() {
+    $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openTab(b.dataset.t); });
+    $('logout').addEventListener('click', () => { sessionStorage.removeItem(SESSION); location.reload(); });
+    $('connect').addEventListener('click', async () => {
+      try {
+        if (!PVC.folder.ready() && !await PVC.folder.connect()) return;
+        // Only write if there is something to write, so connecting never replaces the file by surprise.
+        if (!pending()) toast(`Connected to "${PVC.folder.name()}".`);
+        else if (await flush()) toast('Saved your changes to the folder.');
+      } catch (e) { toast(e.message); }
+      renderSave();
+    });
+    $('download').addEventListener('click', () => download(new Blob([payload()], { type: 'application/json' }), 'collection.json'));
+    $('discard').addEventListener('click', async () => {
+      if (!await ask('Discard unsaved changes?', 'Everything you changed in this browser since the last save to the folder is lost, photos included.', 'Discard changes')) return;
+      localStorage.removeItem(PVC.DRAFT_KEY); PVC.palette.forget(); await PVC.imageStore.clear().catch(() => {}); location.reload();
+    });
+
+    bindCountryBox(); bindPalettes();
+    $('form').addEventListener('submit', submit);
+    $('form').addEventListener('keydown', e => { if (e.key !== 'Enter') return; if (e.target.id === 'tag') { e.preventDefault(); takeTag(); } if (e.target.id === 'theme-find') { e.preventDefault(); takeTheme(); } });
+    $('tag').addEventListener('input', e => { if (e.target.value.includes(',')) takeTag(); });
+    $('tags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { tags = tags.filter(t => t !== b.dataset.t); renderTags(); } });
+    $('clear').addEventListener('click', () => { const was = editing; clearForm(); if (was) openTab('items'); });
+    $('type').addEventListener('change', () => { suggestMaterial(); error('type', ''); });
+    bindThemes();
+    ['denomination', 'year'].forEach(id => $(id).addEventListener('input', suggestTitle));
+    $('title').addEventListener('input', () => { $('title-note').textContent = ''; error('title', ''); });
+    $('description').addEventListener('input', () => { $('desc-note').textContent = ''; });
+    $('continent').addEventListener('change', () => error('continent', ''));
+
+    const drop = $('drop');
+    // The whole box opens the file picker, as it did before.
+    drop.addEventListener('click', e => { if (e.target === $('files')) return; $('files').value = ''; $('files').click(); });
+    $('files').addEventListener('change', e => addPhotos([...e.target.files]));
+    ['dragenter', 'dragover'].forEach(n => drop.addEventListener(n, e => { e.preventDefault(); drop.classList.add('is-over'); }));
+    drop.addEventListener('dragleave', e => { if (!drop.contains(e.relatedTarget)) drop.classList.remove('is-over'); });
+    drop.addEventListener('drop', async e => { e.preventDefault(); drop.classList.remove('is-over'); addPhotos(await filesFromDrop(e.dataTransfer)); });
+
+    const again = () => { shown = 60; renderRows(); };
+    $('find').addEventListener('input', again); $('find-country').addEventListener('change', again);
+    $('more').addEventListener('click', () => { shown += 120; renderRows(); });
+
+    $('pwform').addEventListener('submit', async e => {
+      e.preventDefault(); const say = t => { $('pw-note').textContent = t; };
+      if (!await isPassword($('pw0').value)) return say('The current password is not right.');
+      const p = $('pw1').value.trim();
+      if (p.length < 6) return say('Use at least 6 characters.');
+      if (p !== $('pw2').value.trim()) return say('The new passwords do not match.');
+      localStorage.setItem(HASH, await sha(p)); e.target.reset(); say('Password changed.');
     });
   }
-
-  function copyJSON() {
-    const jsonEl = document.getElementById('output-json');
-    const btn    = document.getElementById('btn-copy-json');
-    if (!jsonEl || !btn) return;
-
-    navigator.clipboard.writeText(jsonEl.textContent).then(() => {
-      btn.textContent = '✅ Copied!';
-      btn.classList.add('copied');
-      setTimeout(() => {
-        btn.textContent = 'Copy JSON';
-        btn.classList.remove('copied');
-      }, 2000);
-    }).catch(() => {
-      // Fallback
-      const ta = document.createElement('textarea');
-      ta.value = jsonEl.textContent;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      btn.textContent = '✅ Copied!';
-      setTimeout(() => { btn.textContent = 'Copy JSON'; }, 2000);
-    });
-  }
-
-  // ── Reset form to blank state ────────────────────────────────
-  function resetForm() {
-    _editingId  = null;
-    _tags       = [];
-    _imageFiles = [];
-    _existingImages = { image: '', images: [], thumbnail: '' };
-    document.getElementById('item-form')?.reset();
-    renderTags();
-    renderImagePreviews();
-    const title = document.getElementById('form-section-title');
-    if (title) title.textContent = 'Add New Item';
-    const genBtn = document.getElementById('btn-generate');
-    if (genBtn) genBtn.textContent = '✨ Generate Entry';
-    document.getElementById('output-section')?.classList.add('hidden');
-  }
-
-  // ── Persist collection to localStorage ───────────────────────
-  // Both the admin page and gallery page read from this key.
-  // The gallery merges these items with the static collection.json.
-  const LOCAL_COLLECTION_KEY = 'pvc_local_collection';
-
-  function saveCollectionToStorage() {
-    try {
-      const payload = {
-        meta: {
-          title: 'PV Collection',
-          description: 'A personal coin and currency collection spanning the world',
-          lastUpdated: new Date().toISOString().split('T')[0],
-          version: '1.0.0'
-        },
-        items: _collection
-      };
-      localStorage.setItem(LOCAL_COLLECTION_KEY, JSON.stringify(payload));
-    } catch (err) {
-      console.warn('[admin] Failed to save collection to localStorage:', err);
-    }
-  }
-
-  // ── Build full export JSON (all items) ──────────────────────
-  function buildExportJSON() {
-    return {
-      meta: {
-        title: 'PV Collection',
-        description: 'A personal coin and currency collection spanning the world',
-        lastUpdated: new Date().toISOString().split('T')[0],
-        version: '1.0.0'
-      },
-      items: _collection
-    };
-  }
-
-  // ── Populate country datalist ────────────────────────────────
-  function populateCountryDatalist() {
-    const dl = document.getElementById('country-datalist');
-    if (!dl) return;
-    const countries = PVC.getUniqueValues('country');
-    dl.innerHTML = countries.map(c => `<option value="${c}">`).join('');
-  }
-
-  // ── Helpers ─────────────────────────────────────────────────
-  function getValue(id) {
-    return (document.getElementById(id)?.value || '');
-  }
-  function setValue(id, val) {
-    const el = document.getElementById(id);
-    if (el) el.value = val;
-  }
-
-  function generateId(type, country, year) {
-    const prefix  = type === 'coin' ? 'coin' : (type === 'polymer' ? 'polymer' : 'note');
-    const slug    = country.toLowerCase().replace(/\s+/g,'-').replace(/[^a-z0-9-]/g,'');
-    const ts      = Date.now().toString().slice(-4);
-    const base    = `${prefix}_${slug}_${year || ts}`;
-
-    // Disambiguate on collision: a second India-1975 coin becomes
-    // `coin_india_1975_2`, third `_3`, etc. Without this, the id —
-    // and therefore the image filename derived from it — would
-    // alias an earlier entry and its uploaded image would overwrite
-    // the previous one on disk / in the local image store.
-    if (!_collection.some(i => i.id === base)) return base;
-    let n = 2;
-    while (_collection.some(i => i.id === `${base}_${n}`)) n++;
-    return `${base}_${n}`;
-  }
-
-  // ── Boot ─────────────────────────────────────────────────────
-  document.addEventListener('DOMContentLoaded', boot);
-
-})();
+})(window.PVCollection);

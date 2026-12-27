@@ -36,7 +36,7 @@
         "assets/images/currency/note_india_1965_back.jpg",
         "assets/images/currency/note_india_1965_3.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_india_1965.jpg",
+      "thumbnail": "assets/images/thumbs/note_india_1965.jpg",
       "addedOn": "2026-04-17"
     },
     {
@@ -65,7 +65,7 @@
         "assets/images/currency/polymer_malaysia_2011.jpg",
         "assets/images/currency/polymer_malaysia_2011_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_malaysia_2011.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_malaysia_2011.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -73,7 +73,7 @@
       "type": "currency",
       "subtype": "polymer",
       "title": "Solmon Island 5 Dollar",
-      "country": "Solmon Island  [sovereign country]",
+      "country": "Solomon Islands",
       "continent": "Oceania",
       "year": 2019,
       "denomination": "5",
@@ -82,7 +82,7 @@
       "tags": [
         "polymer-currency",
         "aquatic-theme",
-        "solmon-island-[sovereign-country]",
+        "solomon-islands",
         "oceania"
       ],
       "theme": [
@@ -93,7 +93,7 @@
         "assets/images/currency/polymer_solmon-island-sovereign-country_2019.jpg",
         "assets/images/currency/polymer_solmon-island-sovereign-country_2019_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_solmon-island-sovereign-country_2019.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_solmon-island-sovereign-country_2019.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -101,7 +101,7 @@
       "type": "currency",
       "subtype": "polymer",
       "title": "Cook Island Commerative",
-      "country": "Cook Island",
+      "country": "Cook Islands",
       "continent": "Oceania",
       "year": 2021,
       "denomination": "3",
@@ -110,7 +110,7 @@
       "tags": [
         "polymer-currency",
         "aquatic-theme",
-        "cook-island",
+        "cook-islands",
         "oceania"
       ],
       "theme": [
@@ -121,7 +121,7 @@
         "assets/images/currency/polymer_cook-island_2021.jpg",
         "assets/images/currency/polymer_cook-island_2021_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_cook-island_2021.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_cook-island_2021.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -151,7 +151,7 @@
         "assets/images/currency/polymer_costa-rica_2018.jpg",
         "assets/images/currency/polymer_costa-rica_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_costa-rica_2018.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_costa-rica_2018.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -159,7 +159,7 @@
       "type": "currency",
       "subtype": "polymer",
       "title": "North Ireland 10Pound P-W344",
-      "country": "North Ireland",
+      "country": "Northern Ireland",
       "continent": "Europe",
       "year": 2018,
       "denomination": "10",
@@ -169,7 +169,7 @@
         "polymer-currency",
         "history-theme",
         "flora-theme",
-        "north-ireland",
+        "northern-ireland",
         "europe"
       ],
       "theme": [
@@ -181,7 +181,7 @@
         "assets/images/currency/polymer_north-ireland_2018.jpg",
         "assets/images/currency/polymer_north-ireland_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_north-ireland_2018.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_north-ireland_2018.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -211,7 +211,7 @@
         "assets/images/currency/note_south-carolina_2014.jpg",
         "assets/images/currency/note_south-carolina_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_south-carolina_2014.jpg",
+      "thumbnail": "assets/images/thumbs/note_south-carolina_2014.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -219,7 +219,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "British Armed Force 10 New Pence",
-      "country": "British",
+      "country": "United Kingdom",
       "continent": "Europe",
       "year": 1972,
       "denomination": "10",
@@ -227,7 +227,7 @@
       "description": "British Armed Forces currency consisted of special vouchers and banknotes issued between 1946 and 1972 (1st–6th series) for use in NAAFI canteens and by personnel in occupied zones to prevent black market activity. These notes ranged from 3 pence up to 5 pounds, with later series in 1972 introducing decimal 'New Pence'",
       "tags": [
         "paper-currency",
-        "british",
+        "united-kingdom",
         "europe"
       ],
       "theme": [],
@@ -236,7 +236,7 @@
         "assets/images/currency/note_british_1972.jpg",
         "assets/images/currency/note_british_1972_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_british_1972.jpg",
+      "thumbnail": "assets/images/thumbs/note_british_1972.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -266,7 +266,7 @@
         "assets/images/currency/polymer_aldabra-island_1079.jpg",
         "assets/images/currency/polymer_aldabra-island_1079_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_aldabra-island_1079.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_aldabra-island_1079.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -297,7 +297,7 @@
         "assets/images/currency/polymer_antarctica_2011.jpg",
         "assets/images/currency/polymer_antarctica_2011_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_antarctica_2011.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_antarctica_2011.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -305,7 +305,7 @@
       "type": "currency",
       "subtype": "polymer",
       "title": "Artic Territories 1 Dollar",
-      "country": "Artic Territories",
+      "country": "Arctic Territories",
       "continent": "Antarctica",
       "year": null,
       "denomination": "1",
@@ -314,7 +314,7 @@
         "polymer-currency",
         "animal-theme",
         "nature-theme",
-        "artic-territories",
+        "arctic-territories",
         "antarctica"
       ],
       "theme": [
@@ -326,7 +326,7 @@
         "assets/images/currency/polymer_artic-territories_6882.jpg",
         "assets/images/currency/polymer_artic-territories_6882_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_artic-territories_6882.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_artic-territories_6882.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -334,7 +334,7 @@
       "type": "currency",
       "subtype": "polymer",
       "title": "Artic Territories 5Dollar",
-      "country": "Artic Territories",
+      "country": "Arctic Territories",
       "continent": "Antarctica",
       "year": null,
       "denomination": "5",
@@ -343,7 +343,7 @@
         "polymer-currency",
         "animal-theme",
         "nature-theme",
-        "artic-territories",
+        "arctic-territories",
         "antarctica"
       ],
       "theme": [
@@ -355,7 +355,7 @@
         "assets/images/currency/polymer_artic-territories_4399.jpg",
         "assets/images/currency/polymer_artic-territories_4399_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_artic-territories_4399.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_artic-territories_4399.jpg",
       "addedOn": "2026-04-19"
     },
     {
@@ -383,7 +383,7 @@
         "assets/images/currency/polymer_scotland_2016.jpg",
         "assets/images/currency/polymer_scotland_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_scotland_2016.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_scotland_2016.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -411,7 +411,7 @@
         "history-theme"
       ],
       "image": "assets/images/currency/note_tatarstan_1990.jpg",
-      "thumbnail": "assets/images/currency/note_tatarstan_1990.jpg",
+      "thumbnail": "assets/images/thumbs/note_tatarstan_1990.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -436,7 +436,7 @@
         "assets/images/currency/polymer_hong-kong_5459.jpg",
         "assets/images/currency/polymer_hong-kong_5459_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_hong-kong_5459.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_hong-kong_5459.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -460,7 +460,7 @@
         "person-theme"
       ],
       "image": "assets/images/currency/note_hong-kong_1505.jpg",
-      "thumbnail": "assets/images/currency/note_hong-kong_1505.jpg",
+      "thumbnail": "assets/images/thumbs/note_hong-kong_1505.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -490,7 +490,7 @@
         "assets/images/currency/note_hong-kong_2018.jpg",
         "assets/images/currency/note_hong-kong_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_hong-kong_2018.jpg",
+      "thumbnail": "assets/images/thumbs/note_hong-kong_2018.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -529,7 +529,7 @@
         "assets/images/currency/note_yugoslavia_1993.jpg",
         "assets/images/currency/note_yugoslavia_1993_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_yugoslavia_1993.jpg",
+      "thumbnail": "assets/images/thumbs/note_yugoslavia_1993.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -559,7 +559,7 @@
         "assets/images/currency/note_yugoslavia_1992.jpg",
         "assets/images/currency/note_yugoslavia_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_yugoslavia_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_yugoslavia_1992.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -590,7 +590,7 @@
         "assets/images/currency/note_biafra_1968.jpg",
         "assets/images/currency/note_biafra_1968_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_biafra_1968.jpg",
+      "thumbnail": "assets/images/thumbs/note_biafra_1968.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -620,7 +620,7 @@
         "assets/images/currency/note_transnistria_2005.jpg",
         "assets/images/currency/note_transnistria_2005_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_transnistria_2005.jpg",
+      "thumbnail": "assets/images/thumbs/note_transnistria_2005.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -657,7 +657,7 @@
         "assets/images/currency/polymer_new-zealand_4670.jpg",
         "assets/images/currency/polymer_new-zealand_4670_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_new-zealand_4670.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_new-zealand_4670.jpg",
       "addedOn": "2026-05-02"
     },
     {
@@ -689,7 +689,7 @@
         "assets/images/currency/polymer_vanuatu_2454.jpg",
         "assets/images/currency/polymer_vanuatu_2454_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_vanuatu_2454.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_vanuatu_2454.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -719,7 +719,7 @@
         "assets/images/currency/polymer_papua-new-guinea_1915.jpg",
         "assets/images/currency/polymer_papua-new-guinea_1915_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_papua-new-guinea_1915.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_papua-new-guinea_1915.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -727,7 +727,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "Cayman Island 1  Dollar",
-      "country": "Cayman Island",
+      "country": "Cayman Islands",
       "continent": "North America",
       "year": null,
       "denomination": "1  Dollar",
@@ -738,9 +738,9 @@
         "aquatic-theme",
         "building-theme",
         "person-theme",
-        "cayman-island",
-        "north-america",
-        "queennote"
+        "queennote",
+        "cayman-islands",
+        "north-america"
       ],
       "theme": [
         "aquatic-theme",
@@ -752,7 +752,7 @@
         "assets/images/currency/note_cayman-island_1360.jpg",
         "assets/images/currency/note_cayman-island_1360_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_cayman-island_1360.jpg",
+      "thumbnail": "assets/images/thumbs/note_cayman-island_1360.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -780,7 +780,7 @@
         "assets/images/currency/polymer_australia_2020.jpg",
         "assets/images/currency/polymer_australia_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_australia_2020.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_australia_2020.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -810,7 +810,7 @@
         "assets/images/currency/note_tonga_4614.jpg",
         "assets/images/currency/note_tonga_4614_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_tonga_4614.jpg",
+      "thumbnail": "assets/images/thumbs/note_tonga_4614.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -838,7 +838,7 @@
         "assets/images/currency/note_abkhazia_2024.jpg",
         "assets/images/currency/note_abkhazia_2024_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_abkhazia_2024.jpg",
+      "thumbnail": "assets/images/thumbs/note_abkhazia_2024.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -863,7 +863,7 @@
         "person-theme"
       ],
       "image": "assets/images/coins/coin_transnistria_2014.jpg",
-      "thumbnail": "assets/images/coins/coin_transnistria_2014.jpg",
+      "thumbnail": "assets/images/thumbs/coin_transnistria_2014.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -891,7 +891,7 @@
         "assets/images/coins/coin_iceland_1995.jpg",
         "assets/images/coins/coin_iceland_1995_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_iceland_1995.jpg",
+      "thumbnail": "assets/images/thumbs/coin_iceland_1995.jpg",
       "addedOn": "2026-04-23"
     },
     {
@@ -923,7 +923,7 @@
         "assets/images/currency/polymer_fiji_2023.jpg",
         "assets/images/currency/polymer_fiji_2023_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_fiji_2023.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_fiji_2023.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -951,7 +951,7 @@
         "assets/images/currency/polymer_samoa_8917.jpg",
         "assets/images/currency/polymer_samoa_8917_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_samoa_8917.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_samoa_8917.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -959,7 +959,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "NETHERLANDS INDIES (Imperial Japanese Government)",
-      "country": "NETHERLANDS INDIES (NIPPON)",
+      "country": "Netherlands Indies (Japanese occupation)",
       "continent": "Asia",
       "year": 1944,
       "denomination": "10 ROEPIAH",
@@ -968,12 +968,12 @@
       "tags": [
         "paper-currency",
         "person-theme",
-        "netherlands-indies-(nippon)",
-        "asia",
         "netherlands-indies",
         "javanese-dancer",
         "buddha-statues",
-        "nippon"
+        "nippon",
+        "netherlands-indies-japanese-occupation",
+        "asia"
       ],
       "theme": [
         "person-theme"
@@ -983,7 +983,7 @@
         "assets/images/currency/note_netherlands-indies_1944.jpg",
         "assets/images/currency/note_netherlands-indies_1944_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_netherlands-indies_1944.jpg",
+      "thumbnail": "assets/images/thumbs/note_netherlands-indies_1944.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1011,7 +1011,7 @@
         "assets/images/currency/note_burma-japanese-occupation_1944.jpg",
         "assets/images/currency/note_burma-japanese-occupation_1944_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_burma-japanese-occupation_1944.jpg",
+      "thumbnail": "assets/images/thumbs/note_burma-japanese-occupation_1944.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1020,7 +1020,7 @@
       "subtype": "paper",
       "title": "Aruba 10 Florin",
       "country": "Aruba",
-      "continent": "South America",
+      "continent": "North America",
       "year": 2019,
       "denomination": "10 Florin",
       "material": "Cotton Paper",
@@ -1030,7 +1030,7 @@
         "aquatic-theme",
         "building-theme",
         "aruba",
-        "south-america"
+        "north-america"
       ],
       "theme": [
         "aquatic-theme",
@@ -1042,7 +1042,7 @@
         "assets/images/currency/note_aruba_2019_back.jpg",
         "assets/images/currency/note_aruba_2019_3.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_aruba_2019.jpg",
+      "thumbnail": "assets/images/thumbs/note_aruba_2019.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1072,7 +1072,7 @@
         "assets/images/currency/note_ussr_1991.jpg",
         "assets/images/currency/note_ussr_1991_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_ussr_1991.jpg",
+      "thumbnail": "assets/images/thumbs/note_ussr_1991.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1102,7 +1102,7 @@
         "assets/images/coins/coin_panama_2018.jpg",
         "assets/images/coins/coin_panama_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_panama_2018.jpg",
+      "thumbnail": "assets/images/thumbs/coin_panama_2018.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1129,7 +1129,7 @@
         "assets/images/coins/coin_croatia_2003.jpg",
         "assets/images/coins/coin_croatia_2003_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_croatia_2003.jpg",
+      "thumbnail": "assets/images/thumbs/coin_croatia_2003.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1157,7 +1157,7 @@
         "assets/images/coins/coin_greece_1912.jpg",
         "assets/images/coins/coin_greece_1912_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_greece_1912.jpg",
+      "thumbnail": "assets/images/thumbs/coin_greece_1912.jpg",
       "addedOn": "2026-05-01"
     },
     {
@@ -1165,8 +1165,8 @@
       "type": "currency",
       "subtype": "polymer",
       "title": "Pitcairn Island Fantasy 20Dollar",
-      "country": "Pitcairn Island",
-      "continent": "Antarctica",
+      "country": "Pitcairn Islands",
+      "continent": "Oceania",
       "year": null,
       "denomination": "20 Dollar",
       "material": "Plastic",
@@ -1175,11 +1175,11 @@
         "polymer-currency",
         "animal-theme",
         "person-theme",
-        "pitcairn-island",
-        "antarctica",
         "fantasy",
         "queen",
-        "plastic"
+        "plastic",
+        "pitcairn-islands",
+        "oceania"
       ],
       "theme": [
         "animal-theme",
@@ -1190,7 +1190,7 @@
         "assets/images/currency/polymer_pitcairn-island_5126.jpg",
         "assets/images/currency/polymer_pitcairn-island_5126_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_pitcairn-island_5126.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_pitcairn-island_5126.jpg",
       "addedOn": "2026-05-02"
     },
     {
@@ -1222,7 +1222,7 @@
         "assets/images/currency/note_bosnia-and-herzegovina_1992.jpg",
         "assets/images/currency/note_bosnia-and-herzegovina_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bosnia-and-herzegovina_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_bosnia-and-herzegovina_1992.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1252,7 +1252,7 @@
         "assets/images/currency/note_bulgaria_1991.jpg",
         "assets/images/currency/note_bulgaria_1991_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bulgaria_1991.jpg",
+      "thumbnail": "assets/images/thumbs/note_bulgaria_1991.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1284,7 +1284,7 @@
         "assets/images/currency/note_croatia_1991.jpg",
         "assets/images/currency/note_croatia_1991_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_croatia_1991.jpg",
+      "thumbnail": "assets/images/thumbs/note_croatia_1991.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1315,7 +1315,7 @@
         "assets/images/currency/note_cyprus_2004.jpg",
         "assets/images/currency/note_cyprus_2004_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_cyprus_2004.jpg",
+      "thumbnail": "assets/images/thumbs/note_cyprus_2004.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1344,7 +1344,7 @@
         "assets/images/currency/note_czechia_2018.jpg",
         "assets/images/currency/note_czechia_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_czechia_2018.jpg",
+      "thumbnail": "assets/images/thumbs/note_czechia_2018.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1378,7 +1378,7 @@
         "assets/images/currency/note_czechoslovakia_1986.jpg",
         "assets/images/currency/note_czechoslovakia_1986_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_czechoslovakia_1986.jpg",
+      "thumbnail": "assets/images/thumbs/note_czechoslovakia_1986.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1410,7 +1410,7 @@
         "assets/images/currency/note_denmark_2016.jpg",
         "assets/images/currency/note_denmark_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_denmark_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_denmark_2016.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1442,7 +1442,7 @@
         "assets/images/currency/note_estonia_2007.jpg",
         "assets/images/currency/note_estonia_2007_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_estonia_2007.jpg",
+      "thumbnail": "assets/images/thumbs/note_estonia_2007.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1473,7 +1473,7 @@
         "assets/images/currency/note_finland_1963.jpg",
         "assets/images/currency/note_finland_1963_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_finland_1963.jpg",
+      "thumbnail": "assets/images/thumbs/note_finland_1963.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1505,7 +1505,7 @@
         "assets/images/currency/note_france_1988.jpg",
         "assets/images/currency/note_france_1988_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_france_1988.jpg",
+      "thumbnail": "assets/images/thumbs/note_france_1988.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1539,7 +1539,7 @@
         "assets/images/currency/note_gibraltar_2016.jpg",
         "assets/images/currency/note_gibraltar_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_gibraltar_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_gibraltar_2016.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1575,7 +1575,7 @@
         "assets/images/currency/polymer_england_2015.jpg",
         "assets/images/currency/polymer_england_2015_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_england_2015.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_england_2015.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1608,7 +1608,7 @@
         "assets/images/currency/note_greece_1940.jpg",
         "assets/images/currency/note_greece_1940_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_greece_1940.jpg",
+      "thumbnail": "assets/images/thumbs/note_greece_1940.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1640,7 +1640,7 @@
         "assets/images/currency/note_greece_1941.jpg",
         "assets/images/currency/note_greece_1941_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_greece_1941.jpg",
+      "thumbnail": "assets/images/thumbs/note_greece_1941.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1676,7 +1676,7 @@
         "assets/images/currency/note_hungary_2022.jpg",
         "assets/images/currency/note_hungary_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_hungary_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_hungary_2022.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1708,7 +1708,7 @@
         "assets/images/currency/note_iceland_1961.jpg",
         "assets/images/currency/note_iceland_1961_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_iceland_1961.jpg",
+      "thumbnail": "assets/images/thumbs/note_iceland_1961.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1742,7 +1742,7 @@
         "assets/images/currency/note_italy_1990.jpg",
         "assets/images/currency/note_italy_1990_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_italy_1990.jpg",
+      "thumbnail": "assets/images/thumbs/note_italy_1990.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1767,7 +1767,7 @@
         "assets/images/currency/note_latvia_1992.jpg",
         "assets/images/currency/note_latvia_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_latvia_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_latvia_1992.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1802,7 +1802,7 @@
         "assets/images/currency/note_luxembourg_1993.jpg",
         "assets/images/currency/note_luxembourg_1993_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_luxembourg_1993.jpg",
+      "thumbnail": "assets/images/thumbs/note_luxembourg_1993.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1836,7 +1836,7 @@
         "assets/images/currency/note_moldova_2013.jpg",
         "assets/images/currency/note_moldova_2013_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_moldova_2013.jpg",
+      "thumbnail": "assets/images/thumbs/note_moldova_2013.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1867,7 +1867,7 @@
         "assets/images/currency/polymer_north-macedonia_2018.jpg",
         "assets/images/currency/polymer_north-macedonia_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_north-macedonia_2018.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_north-macedonia_2018.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1900,7 +1900,7 @@
         "assets/images/currency/polymer_north-macedonia_2020.jpg",
         "assets/images/currency/polymer_north-macedonia_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_north-macedonia_2020.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_north-macedonia_2020.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1932,7 +1932,7 @@
         "assets/images/currency/note_norway_2016.jpg",
         "assets/images/currency/note_norway_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_norway_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_norway_2016.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1964,7 +1964,7 @@
         "assets/images/currency/note_poland_1988.jpg",
         "assets/images/currency/note_poland_1988_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_poland_1988.jpg",
+      "thumbnail": "assets/images/thumbs/note_poland_1988.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -1996,7 +1996,7 @@
         "assets/images/currency/note_poland_1982.jpg",
         "assets/images/currency/note_poland_1982_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_poland_1982.jpg",
+      "thumbnail": "assets/images/thumbs/note_poland_1982.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2028,7 +2028,7 @@
         "assets/images/currency/note_portugal_1987.jpg",
         "assets/images/currency/note_portugal_1987_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_portugal_1987.jpg",
+      "thumbnail": "assets/images/thumbs/note_portugal_1987.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2059,7 +2059,7 @@
         "assets/images/currency/polymer_romania_1999.jpg",
         "assets/images/currency/polymer_romania_1999_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_romania_1999.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_romania_1999.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2095,7 +2095,7 @@
         "assets/images/currency/polymer_romania_2024.jpg",
         "assets/images/currency/polymer_romania_2024_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_romania_2024.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_romania_2024.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2126,7 +2126,7 @@
         "assets/images/currency/note_tatarstan_1992_back.jpg",
         "assets/images/currency/note_tatarstan_1992_3.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_tatarstan_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_tatarstan_1992.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2157,11 +2157,11 @@
         "assets/images/currency/note_serbia_2006.jpg",
         "assets/images/currency/note_serbia_2006_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_serbia_2006.jpg",
+      "thumbnail": "assets/images/thumbs/note_serbia_2006.jpg",
       "addedOn": "2026-08-08"
     },
     {
-      "id": "note_serbia_2006",
+      "id": "note_serbia_2006_2",
       "type": "currency",
       "subtype": "paper",
       "title": "Serbia 20 Dinara P-47",
@@ -2188,7 +2188,7 @@
         "assets/images/currency/note_serbia_2006.jpg",
         "assets/images/currency/note_serbia_2006_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_serbia_2006.jpg",
+      "thumbnail": "assets/images/thumbs/note_serbia_2006.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2222,7 +2222,7 @@
         "assets/images/currency/note_slovakia_2006.jpg",
         "assets/images/currency/note_slovakia_2006_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_slovakia_2006.jpg",
+      "thumbnail": "assets/images/thumbs/note_slovakia_2006.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2257,7 +2257,7 @@
         "assets/images/currency/note_slovenia_1992.jpg",
         "assets/images/currency/note_slovenia_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_slovenia_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_slovenia_1992.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2291,7 +2291,7 @@
         "assets/images/currency/note_spain_1979.jpg",
         "assets/images/currency/note_spain_1979_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_spain_1979.jpg",
+      "thumbnail": "assets/images/thumbs/note_spain_1979.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2323,7 +2323,7 @@
         "assets/images/currency/note_sweden_1981.jpg",
         "assets/images/currency/note_sweden_1981_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_sweden_1981.jpg",
+      "thumbnail": "assets/images/thumbs/note_sweden_1981.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2359,7 +2359,7 @@
         "assets/images/currency/note_ukraine_2014.jpg",
         "assets/images/currency/note_ukraine_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_ukraine_2014.jpg",
+      "thumbnail": "assets/images/thumbs/note_ukraine_2014.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2395,7 +2395,7 @@
         "assets/images/currency/note_ukraine_2015.jpg",
         "assets/images/currency/note_ukraine_2015_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_ukraine_2015.jpg",
+      "thumbnail": "assets/images/thumbs/note_ukraine_2015.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2403,7 +2403,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "EU 5 Euro P-1s(2)",
-      "country": "Europe Union",
+      "country": "European Union",
       "continent": "Europe",
       "year": 2002,
       "denomination": "5 Euro",
@@ -2414,10 +2414,10 @@
         "building-theme",
         "nature-theme",
         "history-theme",
-        "europe-union",
-        "europe",
         "classic-architecture",
-        "bridge-of-classic-architecture-map-of-europe"
+        "bridge-of-classic-architecture-map-of-europe",
+        "european-union",
+        "europe"
       ],
       "theme": [
         "building-theme",
@@ -2429,7 +2429,7 @@
         "assets/images/currency/note_europe-union_2002.jpg",
         "assets/images/currency/note_europe-union_2002_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_europe-union_2002.jpg",
+      "thumbnail": "assets/images/thumbs/note_europe-union_2002.jpg",
       "addedOn": "2026-05-03"
     },
     {
@@ -2461,7 +2461,7 @@
         "assets/images/currency/polymer_canada_2013.jpg",
         "assets/images/currency/polymer_canada_2013_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_canada_2013.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_canada_2013.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2492,7 +2492,7 @@
         "assets/images/currency/polymer_canada_2018.jpg",
         "assets/images/currency/polymer_canada_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_canada_2018.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_canada_2018.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2523,7 +2523,7 @@
         "assets/images/currency/note_switzerland_2017.jpg",
         "assets/images/currency/note_switzerland_2017_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_switzerland_2017.jpg",
+      "thumbnail": "assets/images/thumbs/note_switzerland_2017.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2553,7 +2553,7 @@
         "assets/images/currency/note_switzerland_2003.jpg",
         "assets/images/currency/note_switzerland_2003_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_switzerland_2003.jpg",
+      "thumbnail": "assets/images/thumbs/note_switzerland_2003.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2591,7 +2591,7 @@
         "assets/images/currency/polymer_falkland-islands_2025.jpg",
         "assets/images/currency/polymer_falkland-islands_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_falkland-islands_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_falkland-islands_2025.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2625,7 +2625,7 @@
         "assets/images/currency/polymer_zambia_2009.jpg",
         "assets/images/currency/polymer_zambia_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_zambia_2009.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_zambia_2009.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2658,7 +2658,7 @@
         "assets/images/currency/note_el-salvador_1982.jpg",
         "assets/images/currency/note_el-salvador_1982_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_el-salvador_1982.jpg",
+      "thumbnail": "assets/images/thumbs/note_el-salvador_1982.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2694,7 +2694,7 @@
         "assets/images/currency/polymer_oman_2025.jpg",
         "assets/images/currency/polymer_oman_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_oman_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_oman_2025.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2721,7 +2721,7 @@
         "assets/images/currency/polymer_bhutan_2025.jpg",
         "assets/images/currency/polymer_bhutan_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_bhutan_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_bhutan_2025.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2752,7 +2752,7 @@
         "assets/images/currency/note_bangladesh_2026.jpg",
         "assets/images/currency/note_bangladesh_2026_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bangladesh_2026.jpg",
+      "thumbnail": "assets/images/thumbs/note_bangladesh_2026.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2784,7 +2784,7 @@
         "assets/images/currency/polymer_bangladesh_2000.jpg",
         "assets/images/currency/polymer_bangladesh_2000_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_bangladesh_2000.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_bangladesh_2000.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2816,7 +2816,7 @@
         "assets/images/currency/note_indonesia_1999.jpg",
         "assets/images/currency/note_indonesia_1999_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_1999.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_1999.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2847,7 +2847,7 @@
         "assets/images/currency/note_indonesia_2003.jpg",
         "assets/images/currency/note_indonesia_2003_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_2003.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_2003.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2879,7 +2879,7 @@
         "assets/images/currency/polymer_angola_2020.jpg",
         "assets/images/currency/polymer_angola_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_angola_2020.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_angola_2020.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2914,7 +2914,7 @@
         "assets/images/currency/polymer_nepal_2005.jpg",
         "assets/images/currency/polymer_nepal_2005_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nepal_2005.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nepal_2005.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -2943,11 +2943,11 @@
         "assets/images/currency/note_eritrea_1997.jpg",
         "assets/images/currency/note_eritrea_1997_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_eritrea_1997.jpg",
+      "thumbnail": "assets/images/thumbs/note_eritrea_1997.jpg",
       "addedOn": "2026-06-13"
     },
     {
-      "id": "note_eritrea_1997",
+      "id": "note_eritrea_1997_2",
       "type": "currency",
       "subtype": "paper",
       "title": "Eritrea 1 Nakfa P-1",
@@ -2972,7 +2972,7 @@
         "assets/images/currency/note_eritrea_1997.jpg",
         "assets/images/currency/note_eritrea_1997_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_eritrea_1997.jpg",
+      "thumbnail": "assets/images/thumbs/note_eritrea_1997.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -3006,7 +3006,7 @@
         "assets/images/currency/note_iran_2022.jpg",
         "assets/images/currency/note_iran_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_iran_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_iran_2022.jpg",
       "addedOn": "2026-06-13"
     },
     {
@@ -3034,7 +3034,7 @@
         "assets/images/coins/coin_algeria_2018_back.jpg",
         "assets/images/coins/coin_algeria_2018_3.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_algeria_2018.jpg",
+      "thumbnail": "assets/images/thumbs/coin_algeria_2018.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3070,7 +3070,7 @@
         "assets/images/currency/polymer_mexico_2023.jpg",
         "assets/images/currency/polymer_mexico_2023_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_mexico_2023.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_mexico_2023.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3105,7 +3105,7 @@
         "assets/images/currency/polymer_mexico_2021.jpg",
         "assets/images/currency/polymer_mexico_2021_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_mexico_2021.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_mexico_2021.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3113,7 +3113,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "Netherland 5 Gulden P-95a",
-      "country": "Netherland",
+      "country": "Netherlands",
       "continent": "Europe",
       "year": 1973,
       "denomination": "5",
@@ -3124,10 +3124,10 @@
         "building-theme",
         "person-theme",
         "history-theme",
-        "netherland",
-        "europe",
         "joost-van-den-vondel",
-        "stylized-amsterdam-play-house"
+        "stylized-amsterdam-play-house",
+        "netherlands",
+        "europe"
       ],
       "theme": [
         "building-theme",
@@ -3139,7 +3139,7 @@
         "assets/images/currency/note_netherland_1973.jpg",
         "assets/images/currency/note_netherland_1973_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_netherland_1973.jpg",
+      "thumbnail": "assets/images/thumbs/note_netherland_1973.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3171,7 +3171,7 @@
         "assets/images/currency/polymer_morocco_2019.jpg",
         "assets/images/currency/polymer_morocco_2019_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_morocco_2019.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_morocco_2019.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3204,7 +3204,7 @@
         "assets/images/currency/polymer_tonga_2023.jpg",
         "assets/images/currency/polymer_tonga_2023_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_tonga_2023.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_tonga_2023.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3238,7 +3238,7 @@
         "assets/images/currency/note_tonga_2009.jpg",
         "assets/images/currency/note_tonga_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_tonga_2009.jpg",
+      "thumbnail": "assets/images/thumbs/note_tonga_2009.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3270,7 +3270,7 @@
         "assets/images/currency/note_taiwan_1984.jpg",
         "assets/images/currency/note_taiwan_1984_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_taiwan_1984.jpg",
+      "thumbnail": "assets/images/thumbs/note_taiwan_1984.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3301,7 +3301,7 @@
         "assets/images/currency/note_china_2019.jpg",
         "assets/images/currency/note_china_2019_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_china_2019.jpg",
+      "thumbnail": "assets/images/thumbs/note_china_2019.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3333,7 +3333,7 @@
         "assets/images/currency/note_china_2020.jpg",
         "assets/images/currency/note_china_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_china_2020.jpg",
+      "thumbnail": "assets/images/thumbs/note_china_2020.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3365,11 +3365,11 @@
         "assets/images/currency/note_china_1980.jpg",
         "assets/images/currency/note_china_1980_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_china_1980.jpg",
+      "thumbnail": "assets/images/thumbs/note_china_1980.jpg",
       "addedOn": "2026-06-14"
     },
     {
-      "id": "note_china_1980",
+      "id": "note_china_1980_2",
       "type": "currency",
       "subtype": "paper",
       "title": "China 5 Jiao P-883b",
@@ -3397,7 +3397,7 @@
         "assets/images/currency/note_china_1980.jpg",
         "assets/images/currency/note_china_1980_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_china_1980.jpg",
+      "thumbnail": "assets/images/thumbs/note_china_1980.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3435,7 +3435,7 @@
         "assets/images/currency/note_cambodia_2014.jpg",
         "assets/images/currency/note_cambodia_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_cambodia_2014.jpg",
+      "thumbnail": "assets/images/thumbs/note_cambodia_2014.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3469,11 +3469,11 @@
         "assets/images/currency/note_suriname_1988.jpg",
         "assets/images/currency/note_suriname_1988_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_suriname_1988.jpg",
+      "thumbnail": "assets/images/thumbs/note_suriname_1988.jpg",
       "addedOn": "2026-06-14"
     },
     {
-      "id": "note_suriname_1988",
+      "id": "note_suriname_1988_2",
       "type": "currency",
       "subtype": "paper",
       "title": "Suriname 250 Gulden P-134",
@@ -3503,7 +3503,7 @@
         "assets/images/currency/note_suriname_1988.jpg",
         "assets/images/currency/note_suriname_1988_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_suriname_1988.jpg",
+      "thumbnail": "assets/images/thumbs/note_suriname_1988.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3535,7 +3535,7 @@
         "assets/images/currency/note_suriname_2009.jpg",
         "assets/images/currency/note_suriname_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_suriname_2009.jpg",
+      "thumbnail": "assets/images/thumbs/note_suriname_2009.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3564,7 +3564,7 @@
         "assets/images/coins/coin_greece_2002.jpg",
         "assets/images/coins/coin_greece_2002_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_greece_2002.jpg",
+      "thumbnail": "assets/images/thumbs/coin_greece_2002.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3591,7 +3591,7 @@
         "assets/images/coins/coin_bahamas_2015.jpg",
         "assets/images/coins/coin_bahamas_2015_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_bahamas_2015.jpg",
+      "thumbnail": "assets/images/thumbs/coin_bahamas_2015.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3599,7 +3599,7 @@
       "type": "coin",
       "subtype": "coin",
       "title": "Tokelau Island 10 Cents - Butterfly",
-      "country": "Tokelau Island",
+      "country": "Tokelau",
       "continent": "Oceania",
       "year": 2017,
       "denomination": "10",
@@ -3607,10 +3607,10 @@
       "description": "Tokelau is a remote South Pacific territory of New Zealand, located approximately 500 km north of Samoa. It consists of three tiny coral atolls—Atafu, Nukunonu, and Fakaofo—with a total population of roughly 1,600 people. The islands have no airport and are powered by 100% solar energy.",
       "tags": [
         "coin",
-        "tokelau-island",
-        "oceania",
         "butterfly",
-        "queen"
+        "queen",
+        "tokelau",
+        "oceania"
       ],
       "theme": [],
       "image": "assets/images/coins/coin_tokelau-island_2017.jpg",
@@ -3618,7 +3618,7 @@
         "assets/images/coins/coin_tokelau-island_2017.jpg",
         "assets/images/coins/coin_tokelau-island_2017_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_tokelau-island_2017.jpg",
+      "thumbnail": "assets/images/thumbs/coin_tokelau-island_2017.jpg",
       "addedOn": "2026-06-14"
     },
     {
@@ -3626,8 +3626,8 @@
       "type": "coin",
       "subtype": "coin",
       "title": "Curaco & Sint Marten 50 Cents 2025 Set of 2 Color Coins",
-      "country": "Curaco & Sint Marten",
-      "continent": "South America",
+      "country": "Curaçao and Sint Maarten",
+      "continent": "North America",
       "year": 2025,
       "denomination": "50",
       "material": "Nickel",
@@ -3636,16 +3636,16 @@
         "coin",
         "nature-theme",
         "flora-theme",
-        "curaco-&-sint-marten",
-        "south-america",
-        "color-coin"
+        "color-coin",
+        "curacao-and-sint-maarten",
+        "north-america"
       ],
       "theme": [
         "nature-theme",
         "flora-theme"
       ],
       "image": "assets/images/coins/coin_curaco--sint-marten_2025.jpg",
-      "thumbnail": "assets/images/coins/coin_curaco--sint-marten_2025.jpg",
+      "thumbnail": "assets/images/thumbs/coin_curaco--sint-marten_2025.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3679,7 +3679,7 @@
         "assets/images/currency/polymer_dominican-republic_2009.jpg",
         "assets/images/currency/polymer_dominican-republic_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_dominican-republic_2009.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_dominican-republic_2009.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3711,7 +3711,7 @@
         "assets/images/currency/note_dominican-republic_2023.jpg",
         "assets/images/currency/note_dominican-republic_2023_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_dominican-republic_2023.jpg",
+      "thumbnail": "assets/images/thumbs/note_dominican-republic_2023.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3750,7 +3750,7 @@
         "assets/images/currency/note_eastern-caribbean-states_2023.jpg",
         "assets/images/currency/note_eastern-caribbean-states_2023_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_eastern-caribbean-states_2023.jpg",
+      "thumbnail": "assets/images/thumbs/note_eastern-caribbean-states_2023.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3883,7 +3883,7 @@
         "assets/images/currency/polymer_haiti_2013.jpg",
         "assets/images/currency/polymer_haiti_2013_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_haiti_2013.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_haiti_2013.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3915,7 +3915,7 @@
         "assets/images/currency/note_haiti_2021.jpg",
         "assets/images/currency/note_haiti_2021_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_haiti_2021.jpg",
+      "thumbnail": "assets/images/thumbs/note_haiti_2021.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3949,7 +3949,7 @@
         "assets/images/currency/note_haiti_2014.jpg",
         "assets/images/currency/note_haiti_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_haiti_2014.jpg",
+      "thumbnail": "assets/images/thumbs/note_haiti_2014.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -3980,7 +3980,7 @@
         "assets/images/currency/polymer_paraguay_2017.jpg",
         "assets/images/currency/polymer_paraguay_2017_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_paraguay_2017.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_paraguay_2017.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4014,7 +4014,7 @@
         "assets/images/currency/polymer_paraguay_2017_2.jpg",
         "assets/images/currency/polymer_paraguay_2017_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_paraguay_2017_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_paraguay_2017_2.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4046,7 +4046,7 @@
         "assets/images/currency/polymer_uruguay_2020.jpg",
         "assets/images/currency/polymer_uruguay_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_uruguay_2020.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_uruguay_2020.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4055,19 +4055,19 @@
       "subtype": "polymer",
       "title": "Trinidad and Tobago 1 Dollar P-W60",
       "country": "Trinidad and Tobago",
-      "continent": "South America",
+      "continent": "North America",
       "year": 2020,
       "denomination": "1",
       "description": "Trinidad and Tobago is a dual-island Caribbean nation near Venezuela, with distinctive Creole traditions and cuisines. Trinidad’s capital, Port of Spain, hosts a boisterous carnival featuring calypso and soca music. Numerous bird species inhabit sanctuaries such as the Asa Wright Nature Centre. The smaller island of Tobago is known for its beaches and the Tobago Main Ridge Forest Reserve, which shelters hummingbirds.",
       "tags": [
         "polymer-currency",
         "building-theme",
-        "trinidad-and-tobago",
-        "south-america",
         "scarlet-ibis",
         "arms",
         "flag",
-        "port-of-spain"
+        "port-of-spain",
+        "trinidad-and-tobago",
+        "north-america"
       ],
       "theme": [
         "building-theme"
@@ -4077,7 +4077,7 @@
         "assets/images/currency/polymer_trinidad-and-tobago_2020.jpg",
         "assets/images/currency/polymer_trinidad-and-tobago_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_trinidad-and-tobago_2020.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_trinidad-and-tobago_2020.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4086,7 +4086,7 @@
       "subtype": "polymer",
       "title": "Trinidad and Tobago 5 Dollar P-W61",
       "country": "Trinidad and Tobago",
-      "continent": "South America",
+      "continent": "North America",
       "year": 2020,
       "denomination": "5",
       "material": "Polymer",
@@ -4095,12 +4095,12 @@
         "polymer-currency",
         "building-theme",
         "person-theme",
-        "trinidad-and-tobago",
-        "south-america",
         "arms",
         "flag",
         "blue-crowned-motmot",
-        "eric-williams-financial-complex"
+        "eric-williams-financial-complex",
+        "trinidad-and-tobago",
+        "north-america"
       ],
       "theme": [
         "building-theme",
@@ -4111,7 +4111,7 @@
         "assets/images/currency/polymer_trinidad-and-tobago_2020_2.jpg",
         "assets/images/currency/polymer_trinidad-and-tobago_2020_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_trinidad-and-tobago_2020_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_trinidad-and-tobago_2020_2.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4120,7 +4120,7 @@
       "subtype": "polymer",
       "title": "Trinidad and Tobago 10 Dollar P-W62",
       "country": "Trinidad and Tobago",
-      "continent": "South America",
+      "continent": "North America",
       "year": 2020,
       "denomination": "10",
       "material": "Polymer",
@@ -4129,12 +4129,12 @@
         "polymer-currency",
         "building-theme",
         "person-theme",
-        "trinidad-and-tobago",
-        "south-america",
         "arms",
         "flag",
         "eric-williams-financial-complex",
-        "cocrico"
+        "cocrico",
+        "trinidad-and-tobago",
+        "north-america"
       ],
       "theme": [
         "building-theme",
@@ -4145,7 +4145,7 @@
         "assets/images/currency/polymer_trinidad-and-tobago_2020_3.jpg",
         "assets/images/currency/polymer_trinidad-and-tobago_2020_3_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_trinidad-and-tobago_2020_3.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_trinidad-and-tobago_2020_3.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4154,7 +4154,7 @@
       "subtype": "paper",
       "title": "Trinidad and Tobago 1 Dollar P-46A(2)",
       "country": "Trinidad and Tobago",
-      "continent": "South America",
+      "continent": "North America",
       "year": 2006,
       "denomination": "1",
       "material": "Paper",
@@ -4162,11 +4162,11 @@
       "tags": [
         "paper-currency",
         "building-theme",
-        "trinidad-and-tobago",
-        "south-america",
         "arms",
         "flag",
-        "eric-williams-financial-complex"
+        "eric-williams-financial-complex",
+        "trinidad-and-tobago",
+        "north-america"
       ],
       "theme": [
         "building-theme"
@@ -4176,7 +4176,7 @@
         "assets/images/currency/note_trinidad-and-tobago_2006.jpg",
         "assets/images/currency/note_trinidad-and-tobago_2006_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_trinidad-and-tobago_2006.jpg",
+      "thumbnail": "assets/images/thumbs/note_trinidad-and-tobago_2006.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4208,7 +4208,7 @@
         "assets/images/currency/note_peru_1987.jpg",
         "assets/images/currency/note_peru_1987_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_peru_1987.jpg",
+      "thumbnail": "assets/images/thumbs/note_peru_1987.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4240,7 +4240,7 @@
         "assets/images/currency/note_peru_1987_2.jpg",
         "assets/images/currency/note_peru_1987_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_peru_1987_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_peru_1987_2.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4272,7 +4272,7 @@
         "assets/images/currency/polymer_nicaragua_2022.jpg",
         "assets/images/currency/polymer_nicaragua_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nicaragua_2022.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nicaragua_2022.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4305,7 +4305,7 @@
         "assets/images/currency/polymer_nicaragua_2014.jpg",
         "assets/images/currency/polymer_nicaragua_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nicaragua_2014.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nicaragua_2014.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4340,7 +4340,7 @@
         "assets/images/currency/polymer_philippines_2024.jpg",
         "assets/images/currency/polymer_philippines_2024_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_philippines_2024.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_philippines_2024.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4375,7 +4375,7 @@
         "assets/images/currency/polymer_philippines_2025.jpg",
         "assets/images/currency/polymer_philippines_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_philippines_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_philippines_2025.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4413,7 +4413,7 @@
         "assets/images/currency/note_armenia_1998.jpg",
         "assets/images/currency/note_armenia_1998_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_armenia_1998.jpg",
+      "thumbnail": "assets/images/thumbs/note_armenia_1998.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4454,7 +4454,7 @@
         "assets/images/currency/note_armenia_2022.jpg",
         "assets/images/currency/note_armenia_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_armenia_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_armenia_2022.jpg",
       "addedOn": "2026-07-11"
     },
     {
@@ -4479,7 +4479,7 @@
         "building-theme"
       ],
       "image": "assets/images/coins/coin_thailand_2017.jpg",
-      "thumbnail": "assets/images/coins/coin_thailand_2017.jpg",
+      "thumbnail": "assets/images/thumbs/coin_thailand_2017.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4504,7 +4504,7 @@
         "bird-theme"
       ],
       "image": "assets/images/coins/coin_hungary_2019.jpg",
-      "thumbnail": "assets/images/coins/coin_hungary_2019.jpg",
+      "thumbnail": "assets/images/thumbs/coin_hungary_2019.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4529,7 +4529,7 @@
         "animal-theme"
       ],
       "image": "assets/images/coins/coin_nagorno-karabakh_2004.jpg",
-      "thumbnail": "assets/images/coins/coin_nagorno-karabakh_2004.jpg",
+      "thumbnail": "assets/images/thumbs/coin_nagorno-karabakh_2004.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4555,7 +4555,7 @@
         "person-theme"
       ],
       "image": "assets/images/coins/coin_argentina_1974.jpg",
-      "thumbnail": "assets/images/coins/coin_argentina_1974.jpg",
+      "thumbnail": "assets/images/thumbs/coin_argentina_1974.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4564,23 +4564,23 @@
       "subtype": "coin",
       "title": "Botswana 5 Thebe",
       "country": "Botswana",
-      "continent": "South America",
+      "continent": "Africa",
       "year": 1998,
       "denomination": "5 Thebe",
       "material": "Copper-Steel",
       "tags": [
         "coin",
         "bird-theme",
-        "botswana",
-        "south-america",
         "red-billed-hornbill",
-        "hexagon-coin"
+        "hexagon-coin",
+        "botswana",
+        "africa"
       ],
       "theme": [
         "bird-theme"
       ],
       "image": "assets/images/coins/coin_botswana_1998.jpg",
-      "thumbnail": "assets/images/coins/coin_botswana_1998.jpg",
+      "thumbnail": "assets/images/thumbs/coin_botswana_1998.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4606,7 +4606,7 @@
         "nature-theme"
       ],
       "image": "assets/images/coins/coin_south-africa_2024.jpg",
-      "thumbnail": "assets/images/coins/coin_south-africa_2024.jpg",
+      "thumbnail": "assets/images/thumbs/coin_south-africa_2024.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4627,7 +4627,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_nepal_1990.jpg",
-      "thumbnail": "assets/images/coins/coin_nepal_1990.jpg",
+      "thumbnail": "assets/images/thumbs/coin_nepal_1990.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4652,7 +4652,7 @@
         "person-theme"
       ],
       "image": "assets/images/coins/coin_brazil_2024.jpg",
-      "thumbnail": "assets/images/coins/coin_brazil_2024.jpg",
+      "thumbnail": "assets/images/thumbs/coin_brazil_2024.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4677,7 +4677,7 @@
         "flora-theme"
       ],
       "image": "assets/images/coins/coin_paraguay_1950.jpg",
-      "thumbnail": "assets/images/coins/coin_paraguay_1950.jpg",
+      "thumbnail": "assets/images/thumbs/coin_paraguay_1950.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4703,7 +4703,7 @@
         "nature-theme"
       ],
       "image": "assets/images/coins/coin_costa-rica_2023.jpg",
-      "thumbnail": "assets/images/coins/coin_costa-rica_2023.jpg",
+      "thumbnail": "assets/images/thumbs/coin_costa-rica_2023.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4712,7 +4712,7 @@
       "subtype": "coin",
       "title": "Egypt 5 Milliemes",
       "country": "Egypt",
-      "continent": "Asia",
+      "continent": "Africa",
       "year": 1975,
       "denomination": "5 Milliemes",
       "material": "Aluminium-Brass",
@@ -4720,15 +4720,15 @@
       "tags": [
         "coin",
         "person-theme",
+        "queen-nefertiti",
         "egypt",
-        "asia",
-        "queen-nefertiti"
+        "africa"
       ],
       "theme": [
         "person-theme"
       ],
       "image": "assets/images/coins/coin_egypt_1975.jpg",
-      "thumbnail": "assets/images/coins/coin_egypt_1975.jpg",
+      "thumbnail": "assets/images/thumbs/coin_egypt_1975.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4754,7 +4754,7 @@
         "animal-theme"
       ],
       "image": "assets/images/coins/coin_malawi_2018.jpg",
-      "thumbnail": "assets/images/coins/coin_malawi_2018.jpg",
+      "thumbnail": "assets/images/thumbs/coin_malawi_2018.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4782,7 +4782,7 @@
         "aquatic-theme"
       ],
       "image": "assets/images/coins/coin_north-macedonia_1995.jpg",
-      "thumbnail": "assets/images/coins/coin_north-macedonia_1995.jpg",
+      "thumbnail": "assets/images/thumbs/coin_north-macedonia_1995.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4806,7 +4806,7 @@
         "animal-theme"
       ],
       "image": "assets/images/coins/coin_zambia_2024.jpg",
-      "thumbnail": "assets/images/coins/coin_zambia_2024.jpg",
+      "thumbnail": "assets/images/thumbs/coin_zambia_2024.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4833,7 +4833,7 @@
         "history-theme"
       ],
       "image": "assets/images/coins/coin_bulgaria_7951.jpg",
-      "thumbnail": "assets/images/coins/coin_bulgaria_7951.jpg",
+      "thumbnail": "assets/images/thumbs/coin_bulgaria_7951.jpg",
       "addedOn": "2026-07-19"
     },
     {
@@ -4853,7 +4853,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_ukraine_2023.jpg",
-      "thumbnail": "assets/images/coins/coin_ukraine_2023.jpg",
+      "thumbnail": "assets/images/thumbs/coin_ukraine_2023.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -4861,19 +4861,19 @@
       "type": "coin",
       "subtype": "coin",
       "title": "Chile Set Centesimos",
-      "country": "Chile 2,5,10 Set Centesimos",
+      "country": "Chile",
       "continent": "South America",
       "year": 1970,
       "denomination": "2,5,10 Set",
       "material": "Aluminium-Bronze",
       "tags": [
         "coin",
-        "chile-2,5,10-set-centesimos",
+        "chile",
         "south-america"
       ],
       "theme": [],
       "image": "assets/images/coins/coin_chile-2510-set-centesimos_1970.jpg",
-      "thumbnail": "assets/images/coins/coin_chile-2510-set-centesimos_1970.jpg",
+      "thumbnail": "assets/images/thumbs/coin_chile-2510-set-centesimos_1970.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -4881,7 +4881,7 @@
       "type": "coin",
       "subtype": "coin",
       "title": "Cayman Island Set 1,5,10,25",
-      "country": "Cayman Island",
+      "country": "Cayman Islands",
       "continent": "North America",
       "year": 2008,
       "denomination": "1,5,10,25 Set",
@@ -4892,7 +4892,7 @@
         "bird-theme",
         "aquatic-theme",
         "person-theme",
-        "cayman-island",
+        "cayman-islands",
         "north-america"
       ],
       "theme": [
@@ -4902,7 +4902,7 @@
         "person-theme"
       ],
       "image": "assets/images/coins/coin_cayman-island_2008.jpg",
-      "thumbnail": "assets/images/coins/coin_cayman-island_2008.jpg",
+      "thumbnail": "assets/images/thumbs/coin_cayman-island_2008.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -4929,7 +4929,7 @@
         "person-theme"
       ],
       "image": "assets/images/coins/coin_canada_2014.jpg",
-      "thumbnail": "assets/images/coins/coin_canada_2014.jpg",
+      "thumbnail": "assets/images/thumbs/coin_canada_2014.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -4949,7 +4949,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_nicaragua_1995.jpg",
-      "thumbnail": "assets/images/coins/coin_nicaragua_1995.jpg",
+      "thumbnail": "assets/images/thumbs/coin_nicaragua_1995.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -4974,7 +4974,7 @@
         "history-theme"
       ],
       "image": "assets/images/coins/coin_uzbekistan_2022.jpg",
-      "thumbnail": "assets/images/coins/coin_uzbekistan_2022.jpg",
+      "thumbnail": "assets/images/thumbs/coin_uzbekistan_2022.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -4982,7 +4982,7 @@
       "type": "coin",
       "subtype": "coin",
       "title": "UAE 5 Fils",
-      "country": "UAE",
+      "country": "United Arab Emirates",
       "continent": "Asia",
       "year": 1989,
       "denomination": "5",
@@ -4990,14 +4990,14 @@
       "tags": [
         "coin",
         "aquatic-theme",
-        "uae",
+        "united-arab-emirates",
         "asia"
       ],
       "theme": [
         "aquatic-theme"
       ],
       "image": "assets/images/coins/coin_uae_1989.jpg",
-      "thumbnail": "assets/images/coins/coin_uae_1989.jpg",
+      "thumbnail": "assets/images/thumbs/coin_uae_1989.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5020,7 +5020,7 @@
         "aquatic-theme"
       ],
       "image": "assets/images/coins/coin_lebanon_2006.jpg",
-      "thumbnail": "assets/images/coins/coin_lebanon_2006.jpg",
+      "thumbnail": "assets/images/thumbs/coin_lebanon_2006.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5043,7 +5043,7 @@
         "bird-theme"
       ],
       "image": "assets/images/coins/coin_argentina_1985.jpg",
-      "thumbnail": "assets/images/coins/coin_argentina_1985.jpg",
+      "thumbnail": "assets/images/thumbs/coin_argentina_1985.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5063,7 +5063,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_armenia_2023.jpg",
-      "thumbnail": "assets/images/coins/coin_armenia_2023.jpg",
+      "thumbnail": "assets/images/thumbs/coin_armenia_2023.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5087,7 +5087,7 @@
         "assets/images/coins/coin_kiribati_1979.jpg",
         "assets/images/coins/coin_kiribati_1979_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_kiribati_1979.jpg",
+      "thumbnail": "assets/images/thumbs/coin_kiribati_1979.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5111,7 +5111,7 @@
         "assets/images/coins/coin_papua-new-guinea_2008.jpg",
         "assets/images/coins/coin_papua-new-guinea_2008_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_papua-new-guinea_2008.jpg",
+      "thumbnail": "assets/images/thumbs/coin_papua-new-guinea_2008.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5135,7 +5135,7 @@
         "assets/images/coins/coin_cyprus_1953.jpg",
         "assets/images/coins/coin_cyprus_1953_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_cyprus_1953.jpg",
+      "thumbnail": "assets/images/thumbs/coin_cyprus_1953.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5143,7 +5143,7 @@
       "type": "coin",
       "subtype": "coin",
       "title": "Czech Republic. 20 Korun",
-      "country": "Czech Republic",
+      "country": "Czechia",
       "continent": "Europe",
       "year": 2014,
       "denomination": "20",
@@ -5151,7 +5151,7 @@
       "tags": [
         "coin",
         "history-theme",
-        "czech-republic",
+        "czechia",
         "europe"
       ],
       "theme": [
@@ -5162,7 +5162,7 @@
         "assets/images/coins/coin_czech-republic_2014.jpg",
         "assets/images/coins/coin_czech-republic_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_czech-republic_2014.jpg",
+      "thumbnail": "assets/images/thumbs/coin_czech-republic_2014.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5189,7 +5189,7 @@
         "assets/images/coins/coin_germany_7180.jpg",
         "assets/images/coins/coin_germany_7180_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_germany_7180.jpg",
+      "thumbnail": "assets/images/thumbs/coin_germany_7180.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5213,7 +5213,7 @@
         "assets/images/coins/coin_cook-islands_2010.jpg",
         "assets/images/coins/coin_cook-islands_2010_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_cook-islands_2010.jpg",
+      "thumbnail": "assets/images/thumbs/coin_cook-islands_2010.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5237,7 +5237,7 @@
         "assets/images/coins/coin_israel_3303.jpg",
         "assets/images/coins/coin_israel_3303_back.jpg"
       ],
-      "thumbnail": "assets/images/coins/coin_israel_3303.jpg",
+      "thumbnail": "assets/images/thumbs/coin_israel_3303.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5267,7 +5267,7 @@
         "assets/images/currency/note_liechtenstein_1920.jpg",
         "assets/images/currency/note_liechtenstein_1920_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_liechtenstein_1920.jpg",
+      "thumbnail": "assets/images/thumbs/note_liechtenstein_1920.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5294,7 +5294,7 @@
         "assets/images/currency/polymer_israel_2014.jpg",
         "assets/images/currency/polymer_israel_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_israel_2014.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_israel_2014.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5325,7 +5325,7 @@
         "assets/images/currency/note_indonesia_1992.jpg",
         "assets/images/currency/note_indonesia_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_1992.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5358,7 +5358,7 @@
         "assets/images/currency/note_indonesia_2016.jpg",
         "assets/images/currency/note_indonesia_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_2016.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5391,7 +5391,7 @@
         "assets/images/currency/note_indonesia_2016_2.jpg",
         "assets/images/currency/note_indonesia_2016_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_2016_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_2016_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5423,7 +5423,7 @@
         "assets/images/currency/note_indonesia_5750.jpg",
         "assets/images/currency/note_indonesia_5750_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_5750.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_5750.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5455,7 +5455,7 @@
         "assets/images/currency/note_indonesia_1995.jpg",
         "assets/images/currency/note_indonesia_1995_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_indonesia_1995.jpg",
+      "thumbnail": "assets/images/thumbs/note_indonesia_1995.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5483,7 +5483,7 @@
         "assets/images/currency/note_azerbaijan_2020.jpg",
         "assets/images/currency/note_azerbaijan_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_azerbaijan_2020.jpg",
+      "thumbnail": "assets/images/thumbs/note_azerbaijan_2020.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5511,7 +5511,7 @@
         "history-theme"
       ],
       "image": "assets/images/currency/note_nagorno-karabakh_2996.jpg",
-      "thumbnail": "assets/images/currency/note_nagorno-karabakh_2996.jpg",
+      "thumbnail": "assets/images/thumbs/note_nagorno-karabakh_2996.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5543,7 +5543,7 @@
         "assets/images/currency/note_timor_1963.jpg",
         "assets/images/currency/note_timor_1963_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_timor_1963.jpg",
+      "thumbnail": "assets/images/thumbs/note_timor_1963.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5579,7 +5579,7 @@
         "assets/images/currency/note_sri-lanka_1979.jpg",
         "assets/images/currency/note_sri-lanka_1979_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_sri-lanka_1979.jpg",
+      "thumbnail": "assets/images/thumbs/note_sri-lanka_1979.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5621,7 +5621,7 @@
         "assets/images/currency/note_sri-lanka_2021.jpg",
         "assets/images/currency/note_sri-lanka_2021_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_sri-lanka_2021.jpg",
+      "thumbnail": "assets/images/thumbs/note_sri-lanka_2021.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5658,7 +5658,7 @@
         "assets/images/currency/note_sri-lanka_2019.jpg",
         "assets/images/currency/note_sri-lanka_2019_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_sri-lanka_2019.jpg",
+      "thumbnail": "assets/images/thumbs/note_sri-lanka_2019.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5696,7 +5696,7 @@
         "assets/images/currency/note_sri-lanka_2022.jpg",
         "assets/images/currency/note_sri-lanka_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_sri-lanka_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_sri-lanka_2022.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5727,7 +5727,7 @@
         "assets/images/currency/note_turkmenistan_2012.jpg",
         "assets/images/currency/note_turkmenistan_2012_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_turkmenistan_2012.jpg",
+      "thumbnail": "assets/images/thumbs/note_turkmenistan_2012.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5755,7 +5755,7 @@
         "assets/images/currency/polymer_thailand_2022.jpg",
         "assets/images/currency/polymer_thailand_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_thailand_2022.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_thailand_2022.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5763,7 +5763,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "Yeman 200 Rials P-W43",
-      "country": "Yeman",
+      "country": "Yemen",
       "continent": "Asia",
       "year": 2025,
       "denomination": "200",
@@ -5771,11 +5771,11 @@
       "description": "Yemen, officially the Republic of Yemen, is a country in West Asia. Located in southern Arabia, the country includes the Socotra Archipelago and borders Saudi Arabia to the north, Oman to the northeast, the Arabian Sea to the east, the Gulf of Aden to the south, and the Red Sea to the west.",
       "tags": [
         "paper-currency",
-        "yeman",
-        "asia",
         "taiz",
         "al-janad-mosque",
-        "port-of-aden"
+        "port-of-aden",
+        "yemen",
+        "asia"
       ],
       "theme": [],
       "image": "assets/images/currency/note_yeman_2025.jpg",
@@ -5783,7 +5783,7 @@
         "assets/images/currency/note_yeman_2025.jpg",
         "assets/images/currency/note_yeman_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_yeman_2025.jpg",
+      "thumbnail": "assets/images/thumbs/note_yeman_2025.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5813,7 +5813,7 @@
         "assets/images/currency/note_tajikistan_1994.jpg",
         "assets/images/currency/note_tajikistan_1994_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_tajikistan_1994.jpg",
+      "thumbnail": "assets/images/thumbs/note_tajikistan_1994.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5842,7 +5842,7 @@
         "assets/images/currency/note_tajikistan_1999.jpg",
         "assets/images/currency/note_tajikistan_1999_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_tajikistan_1999.jpg",
+      "thumbnail": "assets/images/thumbs/note_tajikistan_1999.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5872,7 +5872,7 @@
         "assets/images/currency/note_tajikistan_1994_2.jpg",
         "assets/images/currency/note_tajikistan_1994_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_tajikistan_1994_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_tajikistan_1994_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5902,7 +5902,7 @@
         "assets/images/currency/note_turkey_2009.jpg",
         "assets/images/currency/note_turkey_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_turkey_2009.jpg",
+      "thumbnail": "assets/images/thumbs/note_turkey_2009.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5932,7 +5932,7 @@
         "assets/images/currency/note_turkey_2009_2.jpg",
         "assets/images/currency/note_turkey_2009_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_turkey_2009_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_turkey_2009_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5964,7 +5964,7 @@
         "assets/images/currency/polymer_vietnam_2025.jpg",
         "assets/images/currency/polymer_vietnam_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_vietnam_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_vietnam_2025.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -5996,7 +5996,7 @@
         "assets/images/currency/note_vietnam_1988.jpg",
         "assets/images/currency/note_vietnam_1988_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_vietnam_1988.jpg",
+      "thumbnail": "assets/images/thumbs/note_vietnam_1988.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6032,7 +6032,7 @@
         "assets/images/currency/note_vietnam_1988_2.jpg",
         "assets/images/currency/note_vietnam_1988_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_vietnam_1988_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_vietnam_1988_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6064,7 +6064,7 @@
         "assets/images/currency/note_vietnam_1988_3.jpg",
         "assets/images/currency/note_vietnam_1988_3_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_vietnam_1988_3.jpg",
+      "thumbnail": "assets/images/thumbs/note_vietnam_1988_3.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6089,7 +6089,7 @@
         "assets/images/currency/note_latvia_1992_2.jpg",
         "assets/images/currency/note_latvia_1992_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_latvia_1992_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_latvia_1992_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6121,7 +6121,7 @@
         "assets/images/currency/note_cyprus_1981.jpg",
         "assets/images/currency/note_cyprus_1981_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_cyprus_1981.jpg",
+      "thumbnail": "assets/images/thumbs/note_cyprus_1981.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6142,7 +6142,7 @@
       ],
       "theme": [],
       "image": "assets/images/currency/note_bosnia-and-herzegovina_1993.jpg",
-      "thumbnail": "assets/images/currency/note_bosnia-and-herzegovina_1993.jpg",
+      "thumbnail": "assets/images/thumbs/note_bosnia-and-herzegovina_1993.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6171,7 +6171,7 @@
         "assets/images/currency/note_lithuania_1993.jpg",
         "assets/images/currency/note_lithuania_1993_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_lithuania_1993.jpg",
+      "thumbnail": "assets/images/thumbs/note_lithuania_1993.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6200,7 +6200,7 @@
         "assets/images/currency/note_lithuania_1992_2.jpg",
         "assets/images/currency/note_lithuania_1992_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_lithuania_1992_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_lithuania_1992_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6232,7 +6232,7 @@
         "assets/images/currency/polymer_albania_2017_2.jpg",
         "assets/images/currency/polymer_albania_2017_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_albania_2017_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_albania_2017_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6258,7 +6258,7 @@
         "person-theme"
       ],
       "image": "assets/images/currency/note_austria_1922.jpg",
-      "thumbnail": "assets/images/currency/note_austria_1922.jpg",
+      "thumbnail": "assets/images/thumbs/note_austria_1922.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6289,7 +6289,7 @@
         "assets/images/currency/note_belarus_2019.jpg",
         "assets/images/currency/note_belarus_2019_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_2019.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_2019.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6320,7 +6320,7 @@
         "assets/images/currency/note_belarus_2000.jpg",
         "assets/images/currency/note_belarus_2000_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_2000.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_2000.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6353,7 +6353,7 @@
         "assets/images/currency/note_belarus_2000_2.jpg",
         "assets/images/currency/note_belarus_2000_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_2000_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_2000_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6387,7 +6387,7 @@
         "assets/images/currency/note_belarus_2000_3.jpg",
         "assets/images/currency/note_belarus_2000_3_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_2000_3.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_2000_3.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6417,7 +6417,7 @@
         "assets/images/currency/note_belarus_2000_4.jpg",
         "assets/images/currency/note_belarus_2000_4_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_2000_4.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_2000_4.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6447,7 +6447,7 @@
         "assets/images/currency/note_belarus_1992.jpg",
         "assets/images/currency/note_belarus_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_1992.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6477,7 +6477,7 @@
         "assets/images/currency/note_belarus_1992_2.jpg",
         "assets/images/currency/note_belarus_1992_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_1992_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_1992_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6507,7 +6507,7 @@
         "assets/images/currency/note_belarus_1992_3.jpg",
         "assets/images/currency/note_belarus_1992_3_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_1992_3.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_1992_3.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6537,7 +6537,7 @@
         "assets/images/currency/note_belarus_1992_4.jpg",
         "assets/images/currency/note_belarus_1992_4_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_1992_4.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_1992_4.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6570,7 +6570,7 @@
         "assets/images/currency/note_belgium_1964.jpg",
         "assets/images/currency/note_belgium_1964_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belgium_1964.jpg",
+      "thumbnail": "assets/images/thumbs/note_belgium_1964.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6602,7 +6602,7 @@
         "assets/images/currency/note_bulgaria_1992_2.jpg",
         "assets/images/currency/note_bulgaria_1992_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bulgaria_1992_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_bulgaria_1992_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6633,7 +6633,7 @@
         "assets/images/currency/note_croatia_1993.jpg",
         "assets/images/currency/note_croatia_1993_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_croatia_1993.jpg",
+      "thumbnail": "assets/images/thumbs/note_croatia_1993.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6663,7 +6663,7 @@
         "assets/images/currency/note_faroe-islands_2011.jpg",
         "assets/images/currency/note_faroe-islands_2011_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_faroe-islands_2011.jpg",
+      "thumbnail": "assets/images/thumbs/note_faroe-islands_2011.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6688,7 +6688,7 @@
         "assets/images/currency/note_germany_1992.jpg",
         "assets/images/currency/note_germany_1992_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_germany_1992.jpg",
+      "thumbnail": "assets/images/thumbs/note_germany_1992.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6713,7 +6713,7 @@
         "assets/images/currency/note_germany_1920.jpg",
         "assets/images/currency/note_germany_1920_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_germany_1920.jpg",
+      "thumbnail": "assets/images/thumbs/note_germany_1920.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6748,7 +6748,7 @@
         "assets/images/currency/polymer_england_2014.jpg",
         "assets/images/currency/polymer_england_2014_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_england_2014.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_england_2014.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6779,7 +6779,7 @@
         "assets/images/currency/note_greece_1939.jpg",
         "assets/images/currency/note_greece_1939_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_greece_1939.jpg",
+      "thumbnail": "assets/images/thumbs/note_greece_1939.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6787,7 +6787,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "Isle Of man 1 Pound P-40c",
-      "country": "Isle Of man",
+      "country": "Isle of Man",
       "continent": "Europe",
       "year": 2009,
       "denomination": "1",
@@ -6797,11 +6797,11 @@
         "paper-currency",
         "nature-theme",
         "person-theme",
-        "isle-of-man",
-        "europe",
         "elizabeth-ii",
         "queen",
-        "tynwald-hill"
+        "tynwald-hill",
+        "isle-of-man",
+        "europe"
       ],
       "theme": [
         "nature-theme",
@@ -6812,7 +6812,7 @@
         "assets/images/currency/note_isle-of-man_2009.jpg",
         "assets/images/currency/note_isle-of-man_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_isle-of-man_2009.jpg",
+      "thumbnail": "assets/images/thumbs/note_isle-of-man_2009.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6848,7 +6848,7 @@
         "assets/images/currency/note_jersey_2018.jpg",
         "assets/images/currency/note_jersey_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_jersey_2018.jpg",
+      "thumbnail": "assets/images/thumbs/note_jersey_2018.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6880,7 +6880,7 @@
         "assets/images/currency/note_malta_1967.jpg",
         "assets/images/currency/note_malta_1967_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_malta_1967.jpg",
+      "thumbnail": "assets/images/thumbs/note_malta_1967.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6918,7 +6918,7 @@
         "assets/images/currency/polymer_romania_2017.jpg",
         "assets/images/currency/polymer_romania_2017_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_romania_2017.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_romania_2017.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6947,7 +6947,7 @@
         "assets/images/currency/note_slovenia_1992_2.jpg",
         "assets/images/currency/note_slovenia_1992_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_slovenia_1992_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_slovenia_1992_2.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -6980,7 +6980,7 @@
         "assets/images/currency/note_ukraine_2018.jpg",
         "assets/images/currency/note_ukraine_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_ukraine_2018.jpg",
+      "thumbnail": "assets/images/thumbs/note_ukraine_2018.jpg",
       "addedOn": "2026-08-08"
     },
     {
@@ -7010,7 +7010,7 @@
         "assets/images/currency/note_norway_2017.jpg",
         "assets/images/currency/note_norway_2017_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_norway_2017.jpg",
+      "thumbnail": "assets/images/thumbs/note_norway_2017.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7044,7 +7044,7 @@
         "assets/images/currency/note_guernsey_2013.jpg",
         "assets/images/currency/note_guernsey_2013_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_guernsey_2013.jpg",
+      "thumbnail": "assets/images/thumbs/note_guernsey_2013.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7074,7 +7074,7 @@
         "assets/images/currency/note_belarus_1992_5.jpg",
         "assets/images/currency/note_belarus_1992_5_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belarus_1992_5.jpg",
+      "thumbnail": "assets/images/thumbs/note_belarus_1992_5.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7082,7 +7082,7 @@
       "type": "currency",
       "subtype": "paper",
       "title": "The Isle of Man 1 Pound P-40c",
-      "country": "The Isle of Man",
+      "country": "Isle of Man",
       "continent": "Europe",
       "year": 2009,
       "denomination": "1",
@@ -7094,10 +7094,10 @@
         "nature-theme",
         "person-theme",
         "history-theme",
-        "the-isle-of-man",
-        "europe",
         "elizabeth-ii",
-        "tynwald-hill"
+        "tynwald-hill",
+        "isle-of-man",
+        "europe"
       ],
       "theme": [
         "building-theme",
@@ -7110,7 +7110,7 @@
         "assets/images/currency/note_the-isle-of-man_2009.jpg",
         "assets/images/currency/note_the-isle-of-man_2009_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_the-isle-of-man_2009.jpg",
+      "thumbnail": "assets/images/thumbs/note_the-isle-of-man_2009.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7143,7 +7143,7 @@
         "assets/images/currency/note_somalia_2010.jpg",
         "assets/images/currency/note_somalia_2010_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_somalia_2010.jpg",
+      "thumbnail": "assets/images/thumbs/note_somalia_2010.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7174,7 +7174,7 @@
         "assets/images/currency/note_liberia_2022.jpg",
         "assets/images/currency/note_liberia_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_liberia_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_liberia_2022.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7206,7 +7206,7 @@
         "assets/images/currency/note_kazakhstan_2025.jpg",
         "assets/images/currency/note_kazakhstan_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_kazakhstan_2025.jpg",
+      "thumbnail": "assets/images/thumbs/note_kazakhstan_2025.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7237,7 +7237,7 @@
         "assets/images/currency/polymer_sri-lanka_1998.jpg",
         "assets/images/currency/polymer_sri-lanka_1998_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_sri-lanka_1998.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_sri-lanka_1998.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7267,7 +7267,7 @@
         "assets/images/currency/note_thailand_1987.jpg",
         "assets/images/currency/note_thailand_1987_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_thailand_1987.jpg",
+      "thumbnail": "assets/images/thumbs/note_thailand_1987.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7299,7 +7299,7 @@
         "assets/images/currency/polymer_mexico_2023_2.jpg",
         "assets/images/currency/polymer_mexico_2023_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_mexico_2023_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_mexico_2023_2.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7319,7 +7319,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_new-zealand_2018.jpg",
-      "thumbnail": "assets/images/coins/coin_new-zealand_2018.jpg",
+      "thumbnail": "assets/images/thumbs/coin_new-zealand_2018.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7339,7 +7339,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_lithuania_2011.jpg",
-      "thumbnail": "assets/images/coins/coin_lithuania_2011.jpg",
+      "thumbnail": "assets/images/thumbs/coin_lithuania_2011.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7359,7 +7359,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_russia_2020.jpg",
-      "thumbnail": "assets/images/coins/coin_russia_2020.jpg",
+      "thumbnail": "assets/images/thumbs/coin_russia_2020.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7379,7 +7379,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_romania_2002.jpg",
-      "thumbnail": "assets/images/coins/coin_romania_2002.jpg",
+      "thumbnail": "assets/images/thumbs/coin_romania_2002.jpg",
       "addedOn": "2026-08-23"
     },
     {
@@ -7401,7 +7401,7 @@
       ],
       "theme": [],
       "image": "assets/images/coins/coin_thailand_2011.jpg",
-      "thumbnail": "assets/images/coins/coin_thailand_2011.jpg",
+      "thumbnail": "assets/images/thumbs/coin_thailand_2011.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7425,7 +7425,7 @@
         "nature-theme"
       ],
       "image": "assets/images/coins/coin_san-marino_1974.jpg",
-      "thumbnail": "assets/images/coins/coin_san-marino_1974.jpg",
+      "thumbnail": "assets/images/thumbs/coin_san-marino_1974.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7450,7 +7450,7 @@
         "bird-theme"
       ],
       "image": "assets/images/coins/coin_germany_2002.jpg",
-      "thumbnail": "assets/images/coins/coin_germany_2002.jpg",
+      "thumbnail": "assets/images/thumbs/coin_germany_2002.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7474,7 +7474,7 @@
         "animal-theme"
       ],
       "image": "assets/images/coins/coin_uruguay_2015.jpg",
-      "thumbnail": "assets/images/coins/coin_uruguay_2015.jpg",
+      "thumbnail": "assets/images/thumbs/coin_uruguay_2015.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7507,7 +7507,7 @@
         "assets/images/currency/note_curaao-and-sint-maarten_2021.jpg",
         "assets/images/currency/note_curaao-and-sint-maarten_2021_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_curaao-and-sint-maarten_2021.jpg",
+      "thumbnail": "assets/images/thumbs/note_curaao-and-sint-maarten_2021.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7538,7 +7538,7 @@
         "assets/images/currency/polymer_so-tom-and-prncipe_2025.jpg",
         "assets/images/currency/polymer_so-tom-and-prncipe_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_so-tom-and-prncipe_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_so-tom-and-prncipe_2025.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7573,7 +7573,7 @@
         "assets/images/currency/polymer_mauritania_2020.jpg",
         "assets/images/currency/polymer_mauritania_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_mauritania_2020.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_mauritania_2020.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7603,7 +7603,7 @@
         "assets/images/currency/polymer_fiji_2026.jpg",
         "assets/images/currency/polymer_fiji_2026_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_fiji_2026.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_fiji_2026.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7634,7 +7634,7 @@
         "assets/images/currency/note_bahrain_2006.jpg",
         "assets/images/currency/note_bahrain_2006_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bahrain_2006.jpg",
+      "thumbnail": "assets/images/thumbs/note_bahrain_2006.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7667,7 +7667,7 @@
         "assets/images/currency/note_bahrain_2006_2.jpg",
         "assets/images/currency/note_bahrain_2006_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bahrain_2006_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_bahrain_2006_2.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7702,7 +7702,7 @@
         "assets/images/currency/note_nepal_2020.jpg",
         "assets/images/currency/note_nepal_2020_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_nepal_2020.jpg",
+      "thumbnail": "assets/images/thumbs/note_nepal_2020.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7734,7 +7734,7 @@
         "assets/images/currency/polymer_turkmenistan_2025.jpg",
         "assets/images/currency/polymer_turkmenistan_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_turkmenistan_2025.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_turkmenistan_2025.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7766,7 +7766,7 @@
         "assets/images/currency/polymer_turkmenistan_2025_2.jpg",
         "assets/images/currency/polymer_turkmenistan_2025_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_turkmenistan_2025_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_turkmenistan_2025_2.jpg",
       "addedOn": "2026-10-09"
     },
     {
@@ -7796,7 +7796,7 @@
         "assets/images/currency/note_bahrain_2016.jpg",
         "assets/images/currency/note_bahrain_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bahrain_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_bahrain_2016.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -7829,7 +7829,7 @@
         "assets/images/currency/note_bahrain_2016_2.jpg",
         "assets/images/currency/note_bahrain_2016_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_bahrain_2016_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_bahrain_2016_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -7888,7 +7888,7 @@
         "assets/images/currency/note_afghanistan_2022.jpg",
         "assets/images/currency/note_afghanistan_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_afghanistan_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_afghanistan_2022.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -7920,7 +7920,7 @@
         "assets/images/currency/note_afghanistan_1990.jpg",
         "assets/images/currency/note_afghanistan_1990_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_afghanistan_1990.jpg",
+      "thumbnail": "assets/images/thumbs/note_afghanistan_1990.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -7952,7 +7952,7 @@
         "assets/images/currency/note_pakistan_2002.jpg",
         "assets/images/currency/note_pakistan_2002_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_pakistan_2002.jpg",
+      "thumbnail": "assets/images/thumbs/note_pakistan_2002.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -7984,7 +7984,7 @@
         "assets/images/currency/note_pakistan_2023.jpg",
         "assets/images/currency/note_pakistan_2023_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_pakistan_2023.jpg",
+      "thumbnail": "assets/images/thumbs/note_pakistan_2023.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8015,7 +8015,7 @@
         "assets/images/currency/note_pakistan_2004.jpg",
         "assets/images/currency/note_pakistan_2004_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_pakistan_2004.jpg",
+      "thumbnail": "assets/images/thumbs/note_pakistan_2004.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8047,7 +8047,7 @@
         "assets/images/currency/note_russia_2022.jpg",
         "assets/images/currency/note_russia_2022_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_russia_2022.jpg",
+      "thumbnail": "assets/images/thumbs/note_russia_2022.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8076,7 +8076,7 @@
         "assets/images/currency/polymer_russia_2018.jpg",
         "assets/images/currency/polymer_russia_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_russia_2018.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_russia_2018.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8108,7 +8108,7 @@
         "assets/images/currency/note_russia_2022_2.jpg",
         "assets/images/currency/note_russia_2022_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_russia_2022_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_russia_2022_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8143,7 +8143,7 @@
         "assets/images/currency/note_sri-lanka_2005.jpg",
         "assets/images/currency/note_sri-lanka_2005_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_sri-lanka_2005.jpg",
+      "thumbnail": "assets/images/thumbs/note_sri-lanka_2005.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8175,7 +8175,7 @@
         "assets/images/currency/polymer_vanuatu_2017.jpg",
         "assets/images/currency/polymer_vanuatu_2017_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_vanuatu_2017.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_vanuatu_2017.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8208,7 +8208,7 @@
         "assets/images/currency/note_rwanda_2019.jpg",
         "assets/images/currency/note_rwanda_2019_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_rwanda_2019.jpg",
+      "thumbnail": "assets/images/thumbs/note_rwanda_2019.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8240,7 +8240,7 @@
         "assets/images/currency/note_rwanda_2019_2.jpg",
         "assets/images/currency/note_rwanda_2019_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_rwanda_2019_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_rwanda_2019_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8274,7 +8274,7 @@
         "assets/images/currency/note_rwanda_1989.jpg",
         "assets/images/currency/note_rwanda_1989_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_rwanda_1989.jpg",
+      "thumbnail": "assets/images/thumbs/note_rwanda_1989.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8308,7 +8308,7 @@
         "assets/images/currency/note_somaliland_2016.jpg",
         "assets/images/currency/note_somaliland_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_somaliland_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_somaliland_2016.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8344,7 +8344,7 @@
         "assets/images/currency/note_somaliland_2002.jpg",
         "assets/images/currency/note_somaliland_2002_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_somaliland_2002.jpg",
+      "thumbnail": "assets/images/thumbs/note_somaliland_2002.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8379,7 +8379,7 @@
         "assets/images/currency/note_malawi_2024.jpg",
         "assets/images/currency/note_malawi_2024_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_malawi_2024.jpg",
+      "thumbnail": "assets/images/thumbs/note_malawi_2024.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8417,7 +8417,7 @@
         "assets/images/currency/note_malawi_2016.jpg",
         "assets/images/currency/note_malawi_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_malawi_2016.jpg",
+      "thumbnail": "assets/images/thumbs/note_malawi_2016.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8454,7 +8454,7 @@
         "assets/images/currency/note_malawi_2016_2.jpg",
         "assets/images/currency/note_malawi_2016_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_malawi_2016_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_malawi_2016_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8487,7 +8487,7 @@
         "assets/images/currency/polymer_mozambique_2024.jpg",
         "assets/images/currency/polymer_mozambique_2024_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_mozambique_2024.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_mozambique_2024.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8522,7 +8522,7 @@
         "assets/images/currency/polymer_mozambique_2024_2.jpg",
         "assets/images/currency/polymer_mozambique_2024_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_mozambique_2024_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_mozambique_2024_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8554,7 +8554,7 @@
         "assets/images/currency/note_mozambique_1993.jpg",
         "assets/images/currency/note_mozambique_1993_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_mozambique_1993.jpg",
+      "thumbnail": "assets/images/thumbs/note_mozambique_1993.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8583,7 +8583,7 @@
         "assets/images/currency/note_mozambique_1976.jpg",
         "assets/images/currency/note_mozambique_1976_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_mozambique_1976.jpg",
+      "thumbnail": "assets/images/thumbs/note_mozambique_1976.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8615,7 +8615,7 @@
         "assets/images/currency/polymer_nigeria_2018.jpg",
         "assets/images/currency/polymer_nigeria_2018_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nigeria_2018.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nigeria_2018.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8647,7 +8647,7 @@
         "assets/images/currency/polymer_nigeria_2018_2.jpg",
         "assets/images/currency/polymer_nigeria_2018_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nigeria_2018_2.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nigeria_2018_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8679,7 +8679,7 @@
         "assets/images/currency/polymer_nigeria_2025_3.jpg",
         "assets/images/currency/polymer_nigeria_2025_3_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nigeria_2025_3.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nigeria_2025_3.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8711,7 +8711,7 @@
         "assets/images/currency/polymer_nigeria_2021.jpg",
         "assets/images/currency/polymer_nigeria_2021_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nigeria_2021.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nigeria_2021.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8743,7 +8743,7 @@
         "assets/images/currency/polymer_nigeria_2026.jpg",
         "assets/images/currency/polymer_nigeria_2026_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_nigeria_2026.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_nigeria_2026.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8775,7 +8775,7 @@
         "assets/images/currency/note_belize_2025.jpg",
         "assets/images/currency/note_belize_2025_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belize_2025.jpg",
+      "thumbnail": "assets/images/thumbs/note_belize_2025.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8807,7 +8807,7 @@
         "assets/images/currency/note_belize_2025_2.jpg",
         "assets/images/currency/note_belize_2025_2_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_belize_2025_2.jpg",
+      "thumbnail": "assets/images/thumbs/note_belize_2025_2.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8839,7 +8839,7 @@
         "assets/images/currency/note_brazil_1975.jpg",
         "assets/images/currency/note_brazil_1975_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_brazil_1975.jpg",
+      "thumbnail": "assets/images/thumbs/note_brazil_1975.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8872,7 +8872,7 @@
         "assets/images/currency/note_brazil_1982.jpg",
         "assets/images/currency/note_brazil_1982_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_brazil_1982.jpg",
+      "thumbnail": "assets/images/thumbs/note_brazil_1982.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8905,7 +8905,7 @@
         "assets/images/currency/note_brazil_2010.jpg",
         "assets/images/currency/note_brazil_2010_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/note_brazil_2010.jpg",
+      "thumbnail": "assets/images/thumbs/note_brazil_2010.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8935,7 +8935,7 @@
         "assets/images/currency/polymer_chile_2016.jpg",
         "assets/images/currency/polymer_chile_2016_back.jpg"
       ],
-      "thumbnail": "assets/images/currency/polymer_chile_2016.jpg",
+      "thumbnail": "assets/images/thumbs/polymer_chile_2016.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8944,22 +8944,22 @@
       "subtype": "coin",
       "title": "Egypt 1 Millieme 1972 Federation of Republic Issue (Egypt,Libya,Syria)",
       "country": "Egypt",
-      "continent": "Asia",
+      "continent": "Africa",
       "year": 1972,
       "denomination": "1 Millieme",
       "material": "Nickel",
       "tags": [
         "coin",
         "bird-theme",
+        "hawk-of-quraish",
         "egypt",
-        "asia",
-        "hawk-of-quraish"
+        "africa"
       ],
       "theme": [
         "bird-theme"
       ],
       "image": "assets/images/coins/coin_egypt_1972.jpg",
-      "thumbnail": "assets/images/coins/coin_egypt_1972.jpg",
+      "thumbnail": "assets/images/thumbs/coin_egypt_1972.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8968,7 +8968,7 @@
       "subtype": "coin",
       "title": "Egypt 1 Piastre 1984 Three Pyramids of Giza",
       "country": "Egypt",
-      "continent": "Asia",
+      "continent": "Africa",
       "year": 1984,
       "denomination": "1 Millieme",
       "material": "Aluminium-Brazz",
@@ -8977,13 +8977,13 @@
         "coin",
         "history-theme",
         "egypt",
-        "asia"
+        "africa"
       ],
       "theme": [
         "history-theme"
       ],
       "image": "assets/images/coins/coin_egypt_1984.jpg",
-      "thumbnail": "assets/images/coins/coin_egypt_1984.jpg",
+      "thumbnail": "assets/images/thumbs/coin_egypt_1984.jpg",
       "addedOn": "2026-12-25"
     },
     {
@@ -8992,7 +8992,7 @@
       "subtype": "coin",
       "title": "Egypt 1 Pound 2026",
       "country": "Egypt",
-      "continent": "Asia",
+      "continent": "Africa",
       "year": 2026,
       "denomination": "1 Pound",
       "material": "Aluminium-Brazz",
@@ -9000,13 +9000,13 @@
         "coin",
         "history-theme",
         "egypt",
-        "asia"
+        "africa"
       ],
       "theme": [
         "history-theme"
       ],
       "image": "assets/images/coins/coin_egypt_2026.jpg",
-      "thumbnail": "assets/images/coins/coin_egypt_2026.jpg",
+      "thumbnail": "assets/images/thumbs/coin_egypt_2026.jpg",
       "addedOn": "2026-12-25"
     }
   ]

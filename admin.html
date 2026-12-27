@@ -1,561 +1,175 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>PV Collection — Admin Dashboard</title>
-
-  <!-- Public-host guard.
-       A static client-side password gate is NOT real security — anyone
-       hitting this URL can read the JS, the stored hash, and the collection
-       data. So on any non-local host (e.g. GitHub Pages, custom domain)
-       we redirect to the gallery before rendering anything. Admin is
-       intended for local editing only; commit the generated JSON to publish. -->
+  <title>Manage: PV Collection</title>
   <script>
-    (function() {
-      var p = location.protocol, h = location.hostname;
-      var local = p === 'file:' || h === 'localhost' || h === '127.0.0.1'
-               || h === '::1'   || h.endsWith('.local');
-      if (!local) {
-        location.replace('index.html');
-      }
+    // For use on your own computer only. A password check in the browser is not real
+    // security, so on a public address this page sends visitors to the gallery.
+    (function () {
+      var h = location.hostname;
+      if (!(location.protocol === 'file:' || h === 'localhost' || h === '127.0.0.1' || h === '::1' || h === '[::1]' || /\.local$/.test(h))) location.replace('index.html');
     })();
   </script>
-
-  <!-- Google Fonts -->
+  <script src="assets/js/palette.js?v=7" data-design="v3" data-site="single"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/filters.css">
-  <link rel="stylesheet" href="assets/css/admin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=7">
+  <link rel="stylesheet" href="assets/css/admin.css?v=7">
 </head>
-<body class="admin-page-body">
+<body>
 
-<!-- ══════════════════════════════════════════════════════════
-     AUTH GATE — shown until password is verified
-════════════════════════════════════════════════════════════ -->
-<div class="auth-gate" id="auth-gate" role="dialog" aria-modal="true" aria-label="Admin login">
+<main class="gate" id="gate">
+  <form id="login">
+    <h1>Manage collection</h1>
+    <label for="pw">Password</label>
+    <input type="password" id="pw" autocomplete="current-password" autofocus>
+    <p class="problem" id="login-error" role="alert"></p>
+    <button class="btn btn--main">Log in</button>
+    <a class="link" href="index.html">Back to the gallery</a>
+  </form>
+</main>
 
-  <div class="auth-gate__card">
-
-    <!-- Logo -->
-    <div class="auth-gate__logo">
-      <span class="lock-icon" aria-hidden="true">🔐</span>
-      <h1>Admin Access</h1>
-      <p>PV Collection Dashboard</p>
-    </div>
-
-    <!-- Login Form -->
-    <form class="auth-gate__form" id="auth-form" novalidate>
-      <div class="form-group">
-        <label for="admin-password">Password</label>
-        <input
-          type="password"
-          id="admin-password"
-          class="form-control"
-          placeholder="Enter password…"
-          autocomplete="current-password"
-          required
-        >
-      </div>
-      <button type="submit" class="btn-primary btn-full" id="btn-login">
-        Enter Dashboard
-      </button>
-      <p class="auth-gate__error" id="auth-error" aria-live="polite"></p>
-    </form>
-
-    <!-- Back link -->
-    <a href="index.html" class="auth-gate__back">← Back to Gallery</a>
-
-    <!-- First-time setup panel (shown if no hash stored) -->
-    <div class="auth-gate__setup" id="auth-setup" style="display:none">
-      <p>🚀 First time? Set your admin password to get started.</p>
-      <form id="setup-form" novalidate>
-        <div class="form-group">
-          <label for="setup-password">New Password <small style="color:var(--text-dim)">(min. 6 chars)</small></label>
-          <input type="password" id="setup-password" class="form-control" placeholder="New password…" autocomplete="new-password">
-        </div>
-        <div class="form-group">
-          <label for="setup-confirm">Confirm Password</label>
-          <input type="password" id="setup-confirm" class="form-control" placeholder="Confirm password…" autocomplete="new-password">
-        </div>
-        <button type="submit" class="btn-primary btn-full">Set Password & Enter</button>
-      </form>
-    </div>
-
-  </div>
-</div>
-
-
-<!-- ══════════════════════════════════════════════════════════
-     ADMIN APP — revealed after successful auth
-════════════════════════════════════════════════════════════ -->
-<div class="admin-app hidden" id="admin-app">
-
-  <!-- ── Admin Header ───────────────────────────────────────── -->
-  <header class="admin-header">
-    <div class="admin-header__inner">
-
-      <div class="admin-header__left">
-        <a href="index.html" class="site-logo" aria-label="Back to gallery">
-          <span class="site-logo__icon" aria-hidden="true">🪙</span>
-          <span class="site-logo__text">
-            <span class="site-logo__text--primary">PV</span> Collection
-          </span>
-        </a>
-        <span class="admin-badge">Admin Dashboard</span>
-      </div>
-
-      <div class="admin-header__right">
-        <!-- Folder connection status -->
-        <div id="folder-status" style="display:flex;align-items:center;gap:8px;padding:6px 14px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-full);font-size:0.78rem;cursor:pointer;transition:all 0.25s" title="Click to connect your project folder for auto-save">
-          <span id="folder-status-dot" style="width:8px;height:8px;border-radius:50%;background:#e05252;flex-shrink:0"></span>
-          <span id="folder-status-text" style="color:var(--text-muted);white-space:nowrap">Not connected</span>
-        </div>
-        <a href="index.html" class="btn-secondary" style="text-decoration:none">← View Gallery</a>
-        <button class="btn-secondary" id="btn-logout">🚪 Logout</button>
-      </div>
-
+<div id="app" hidden>
+  <header class="bar">
+    <a class="wordmark" href="index.html">PV Collection</a>
+    <nav class="tabs" id="tabs" aria-label="Sections">
+      <button type="button" data-t="add">Add item</button>
+      <button type="button" data-t="items">All items</button>
+      <button type="button" data-t="checks">Checks <span id="checks-n"></span></button>
+      <button type="button" data-t="colours">Colours</button>
+      <button type="button" data-t="settings">Settings</button>
+    </nav>
+    <div class="bar__links">
+      <button type="button" class="mode" id="theme"></button>
+      <a class="link" href="index.html">View gallery</a>
+      <button type="button" class="link" id="logout">Log out</button>
     </div>
   </header>
 
-  <!-- ── Admin Main ──────────────────────────────────────────── -->
-  <main class="admin-main">
-    <div class="admin-container">
+  <div class="save" id="save"><p id="save-text"></p><div class="save__do">
+    <button type="button" class="btn" id="connect">Connect project folder</button>
+    <button type="button" class="btn" id="download">Download collection.json</button>
+    <button type="button" class="btn" id="discard" hidden>Discard unsaved changes</button></div>
+  </div>
 
-
-      <!-- ════════════════════════════════════════════════════
-           SECTION 1 — Collection Overview Stats
-      ════════════════════════════════════════════════════ -->
-      <section class="admin-section" aria-labelledby="section-stats-title">
-        <h2 class="section-title" id="section-stats-title">Collection Overview</h2>
-        <div class="admin-stats-grid" id="admin-stats">
-          <!-- Stat cards rendered by admin.js -->
-          <div class="admin-stat-card">
-            <div class="admin-stat-card__icon">⏳</div>
-            <span class="admin-stat-card__number">—</span>
-            <span class="admin-stat-card__label">Loading…</span>
-          </div>
+  <section class="page" id="t-add">
+    <h1 id="form-title">Add an item</h1>
+    <form id="form" class="entry" novalidate autocomplete="off">
+      <div class="entry__photos">
+        <div class="drop" id="drop">
+          <input type="file" id="files" accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.avif,.heic,.heif,.tif,.tiff" multiple hidden>
+          <span class="drop__icon emoji" aria-hidden="true">📸</span>
+          <p><strong>Drag and drop images here</strong></p>
+          <p class="hint">or</p>
+          <button type="button" class="btn" id="browse">Browse files</button>
+          <p class="hint">JPG, PNG, WebP or HEIC. Up to 4 images.</p>
         </div>
-      </section>
+        <p class="problem" id="photo-note" role="status"></p>
+        <div class="shots" id="shots"></div>
+        <div class="tips"><strong>Order matters</strong><p>The 1st image is the front and the 2nd is the back. Others follow. File names are made for you.</p></div>
+        <div class="owned" id="owned" aria-live="polite"></div>
+      </div>
 
-
-      <!-- ════════════════════════════════════════════════════
-           SECTION 2 — Add / Edit Item
-      ════════════════════════════════════════════════════ -->
-      <section class="admin-section" id="upload-section" aria-labelledby="form-section-title">
-        <h2 class="section-title" id="form-section-title">Add New Item</h2>
-
-        <div class="upload-layout">
-
-          <!-- ── Left: Image Upload ───────────────────────── -->
-          <div class="upload-panel">
-
-            <!-- Drop Zone -->
-            <div class="drop-zone" id="drop-zone" role="button" tabindex="0"
-                 aria-label="Upload images — drag and drop or click to browse">
-              <!-- Hidden file input. Explicit extension list in addition
-                   to image/* because some copies (e.g. WhatsApp exports on
-                   Windows) arrive without a recognized MIME type, which
-                   would otherwise be greyed out in the picker. -->
-              <input type="file" id="img-input"
-                     accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.avif,.heic,.heif,.tif,.tiff"
-                     multiple
-                     style="display:none" aria-hidden="true">
-              <div class="drop-zone__content">
-                <div class="drop-zone__icon" aria-hidden="true">📸</div>
-                <p class="drop-zone__text">Drag &amp; drop images here</p>
-                <p class="drop-zone__sub">— or —</p>
-                <!-- Click handler is bound in JS so it can stopPropagation
-                     and avoid double-firing the drop-zone's click handler,
-                     which otherwise cancels the file picker on some browsers. -->
-                <button type="button" class="btn-secondary" id="btn-browse-files">
-                  Browse Files
-                </button>
-                <p class="drop-zone__hint">JPG · PNG · WebP · HEIC · up to 4 images</p>
-              </div>
-            </div>
-
-            <!-- Image Previews -->
-            <div class="image-previews" id="image-previews" aria-label="Uploaded image previews"></div>
-
-            <!-- Upload tips -->
-            <div style="margin-top:16px;padding:14px;background:var(--surface-2);border-radius:var(--r-md);border:1px solid var(--border)">
-              <p style="font-size:0.78rem;color:var(--text-muted);line-height:1.6">
-                <strong style="color:var(--gold);display:block;margin-bottom:4px">💡 Image Tips — Order matters</strong>
-                <strong style="color:var(--text)">1st</strong> image = <em>Front (Obverse)</em>,
-                <strong style="color:var(--text)">2nd</strong> = <em>Back (Reverse)</em>,
-                extras follow. Filenames will be generated as
-                <code style="color:var(--gold)">&lt;id&gt;.jpg</code>,
-                <code style="color:var(--gold)">&lt;id&gt;_back.jpg</code>, etc.
-                Square crops work best for coins, landscape for banknotes.
-                Recommended: ≥ 800px wide, JPG or WebP.
-              </p>
-            </div>
-
-          </div>
-          <!-- end upload-panel -->
-
-          <!-- ── Right: Metadata Form ──────────────────────── -->
-          <div class="meta-panel">
-            <form class="item-form" id="item-form" novalidate>
-
-              <!-- Hidden edit ID -->
-              <input type="hidden" id="edit-id">
-
-              <!-- Row: Type + Year -->
-              <div class="form-row form-row--2">
-                <div class="form-group">
-                  <label for="f-type">Type <span style="color:var(--red)">*</span></label>
-                  <select id="f-type" class="form-control" required>
-                    <option value="">Select type…</option>
-                    <option value="coin">🪙 Coin</option>
-                    <option value="paper">📄 Paper Currency</option>
-                    <option value="polymer">🧪 Polymer Currency</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="f-year">Year <span style="color:var(--red)">*</span></label>
-                  <input type="number" id="f-year" class="form-control"
-                         placeholder="e.g. 1975" min="1600" max="2099" required>
-                </div>
-              </div>
-
-              <!-- Title -->
-              <div class="form-group">
-                <label for="f-title">Title <span style="color:var(--red)">*</span></label>
-                <input type="text" id="f-title" class="form-control"
-                       placeholder="e.g. 1 Rupee — Rhinoceros" required>
-              </div>
-
-              <!-- Row: Country + Continent -->
-              <div class="form-row form-row--2">
-                <div class="form-group">
-                  <label for="f-country">Country <span style="color:var(--red)">*</span></label>
-                  <input type="text" id="f-country" class="form-control"
-                         placeholder="e.g. India" required
-                         list="country-datalist" autocomplete="off">
-                  <datalist id="country-datalist"></datalist>
-                </div>
-                <div class="form-group">
-                  <label for="f-continent">Continent <span style="color:var(--red)">*</span></label>
-                  <select id="f-continent" class="form-control" required>
-                    <option value="">Select…</option>
-                    <option value="Africa">🌍 Africa</option>
-                    <option value="Asia">🌏 Asia</option>
-                    <option value="Europe">🌍 Europe</option>
-                    <option value="North America">🌎 North America</option>
-                    <option value="South America">🌎 South America</option>
-                    <option value="Oceania">🌏 Oceania</option>
-                    <option value="Antarctica">🧊 Antarctica</option>
-                  </select>
-                </div>
-              </div>
-
-              <!-- Row: Denomination + Material -->
-              <div class="form-row form-row--2">
-                <div class="form-group">
-                  <label for="f-denomination">Denomination</label>
-                  <input type="text" id="f-denomination" class="form-control"
-                         placeholder="e.g. 1 Rupee">
-                </div>
-                <div class="form-group">
-                  <label for="f-material">Material</label>
-                  <input type="text" id="f-material" class="form-control"
-                         placeholder="e.g. Copper-Nickel">
-                </div>
-              </div>
-
-              <!-- Description -->
-              <div class="form-group">
-                <label for="f-description">Description</label>
-                <textarea id="f-description" class="form-control" rows="3"
-                          placeholder="Brief history or details about this item…"></textarea>
-              </div>
-
-              <!-- Themes -->
-              <div class="form-group">
-                <label>Themes</label>
-                <div class="theme-checkboxes">
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="animal-theme" id="th-animal">
-                    <span class="filter-checkbox__mark"></span>
-                    🦁 Animal Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="bird-theme" id="th-bird">
-                    <span class="filter-checkbox__mark"></span>
-                    🦅 Bird Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="aquatic-theme" id="th-aquatic">
-                    <span class="filter-checkbox__mark"></span>
-                    🐠 Aquatic Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="building-theme" id="th-building">
-                    <span class="filter-checkbox__mark"></span>
-                    🏛️ Buildings Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="nature-theme" id="th-nature">
-                    <span class="filter-checkbox__mark"></span>
-                    🌿 Nature Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="sports-theme" id="th-sports">
-                    <span class="filter-checkbox__mark"></span>
-                    🏅 Sports Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="person-theme" id="th-person">
-                    <span class="filter-checkbox__mark"></span>
-                    👤 Person Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="history-theme" id="th-history">
-                    <span class="filter-checkbox__mark"></span>
-                    📜 History Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="space-theme" id="th-space">
-                    <span class="filter-checkbox__mark"></span>
-                    🚀 Space Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="transport-theme" id="th-transport">
-                    <span class="filter-checkbox__mark"></span>
-                    🚆 Transport Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="art-theme" id="th-art">
-                    <span class="filter-checkbox__mark"></span>
-                    🎨 Art Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="flora-theme" id="th-flora">
-                    <span class="filter-checkbox__mark"></span>
-                    🌻 Flora Theme
-                  </label>
-                  <label class="filter-checkbox">
-                    <input type="checkbox" name="theme" value="science-theme" id="th-science">
-                    <span class="filter-checkbox__mark"></span>
-                    🧬 Science Theme
-                  </label>
-                </div>
-              </div>
-
-              <!-- Tags -->
-              <div class="form-group">
-                <label for="f-tag-input">
-                  Custom Tags
-                  <span style="font-weight:400;color:var(--text-dim);font-size:0.75rem;text-transform:none;letter-spacing:0">
-                    — press Enter or comma to add
-                  </span>
-                </label>
-                <div class="tag-input-wrap" id="tag-input-wrap">
-                  <div class="tag-chips" id="tag-chips"></div>
-                  <input type="text" id="f-tag-input"
-                         placeholder="Type a tag…"
-                         autocomplete="off"
-                         aria-label="Add custom tag">
-                </div>
-                <span style="font-size:0.75rem;color:var(--text-dim)">
-                  Type tags like: <em>commemorative, bi-colour, error-coin, rare, 1st-series</em>
-                </span>
-              </div>
-
-              <!-- Form Actions -->
-              <div class="form-actions">
-                <button type="button" class="btn-secondary" id="btn-reset-form">
-                  🔄 Reset
-                </button>
-                <button type="submit" class="btn-primary" id="btn-generate">
-                  ✨ Generate Entry
-                </button>
-              </div>
-
-            </form>
-          </div>
-          <!-- end meta-panel -->
-
+      <div class="entry__fields">
+        <div class="two">
+          <div class="field"><label for="type">Type</label>
+            <select id="type"><option value="">Select type</option><option value="coin">🪙 Coin</option><option value="paper">📄 Paper currency</option><option value="polymer">🧪 Polymer currency</option></select>
+            <p class="problem" id="e-type"></p></div>
+          <div class="field"><label for="year">Year</label><input type="number" id="year" min="1" max="2099" placeholder="Blank if undated"><p class="problem" id="e-year"></p></div>
         </div>
-        <!-- end upload-layout -->
 
-        <!-- ── Generated Output ────────────────────────────── -->
-        <div class="output-section hidden" id="output-section" aria-live="polite">
-          <h3>📋 Generated JSON Entry</h3>
-          <p class="output-instructions">
-            Copy this JSON snippet and add it inside the <code>"items": [...]</code> array
-            in <code>data/collection.json</code>. Then commit both the JSON and image file(s) to your repository.
-          </p>
-          <div class="code-output">
-            <button class="btn-copy" id="btn-copy-json" aria-label="Copy JSON to clipboard">Copy JSON</button>
-            <pre><code id="output-json"></code></pre>
+        <div class="field"><label for="title">Title</label><input type="text" id="title" placeholder="Fills in from country, denomination and year">
+          <p class="note" id="title-note"></p><p class="problem" id="e-title"></p></div>
+
+        <div class="two">
+          <div class="field combo">
+            <label for="country">Country</label>
+            <input type="text" id="country" role="combobox" aria-expanded="false" aria-controls="country-list" aria-autocomplete="list" aria-describedby="country-note">
+            <ul class="combo__list" id="country-list" role="listbox" hidden></ul>
+            <p class="note" id="country-note" aria-live="polite"></p>
+            <p class="problem" id="e-country"></p>
           </div>
-          <div id="file-instructions"></div>
-          <div class="commit-instructions">
-            <h4>Next Steps to Publish:</h4>
-            <ol>
-              <li>Save the image file(s) to the appropriate <code>assets/images/coins/</code> or <code>assets/images/currency/</code> folder.</li>
-              <li>Open <code>data/collection.json</code> and paste the JSON entry inside the <code>"items"</code> array.</li>
-              <li>Run: <code>git add . &amp;&amp; git commit -m "Add: [item name]" &amp;&amp; git push</code></li>
-              <li>GitHub Pages will update automatically within ~60 seconds. 🚀</li>
-            </ol>
+          <div class="field">
+            <label for="continent">Continent</label>
+            <select id="continent"><option value="">Select</option></select>
+            <p class="note" id="continent-note" aria-live="polite"></p>
+            <p class="problem" id="e-continent"></p>
           </div>
         </div>
 
-      </section>
-
-
-      <!-- ════════════════════════════════════════════════════
-           SECTION 3 — Current Collection Manager
-      ════════════════════════════════════════════════════ -->
-      <section class="admin-section" aria-labelledby="section-collection-title">
-        <div class="section-header-row">
-          <h2 class="section-title" id="section-collection-title">Current Collection</h2>
-          <input type="search" id="admin-search" class="form-control"
-                 placeholder="🔍 Search by title or country…"
-                 aria-label="Search collection table"
-                 style="max-width:280px">
+        <div class="two">
+          <div class="field"><label for="denomination">Denomination</label><input type="text" id="denomination" list="denoms" placeholder="500 Francs"><datalist id="denoms"></datalist></div>
+          <div class="field"><label for="material">Material</label><input type="text" id="material" list="materials" placeholder="Copper-Nickel"><datalist id="materials"></datalist></div>
         </div>
 
-        <div class="collection-table-wrap">
-          <table class="collection-table" id="collection-table">
-            <thead>
-              <tr>
-                <th scope="col">Preview</th>
-                <th scope="col">Title</th>
-                <th scope="col">Type</th>
-                <th scope="col">Country</th>
-                <th scope="col">Year</th>
-                <th scope="col">Themes</th>
-                <th scope="col">Actions</th>
-              </tr>
-            </thead>
-            <tbody id="collection-tbody">
-              <tr class="table-empty-row">
-                <td colspan="7">Loading collection…</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="field"><label for="description">Description</label><textarea id="description" rows="4"></textarea>
+          <p class="note" id="desc-note" aria-live="polite"></p><div class="picks" id="desc-picks"></div></div>
+
+        <fieldset class="themes">
+          <legend>Themes <span class="note" id="theme-n"></span></legend>
+          <div class="themes__find"><input type="search" id="theme-find" aria-label="Find or add a theme" placeholder="Find a theme, or type a new one"><button type="button" class="btn" id="theme-add" hidden></button></div>
+          <div id="theme-boxes"></div>
+        </fieldset>
+
+        <div class="field"><label for="tag">Custom tags</label>
+          <div class="tagbox"><span id="tags"></span><input type="text" id="tag" placeholder="Type a tag and press Enter"></div></div>
+
+        <div class="entry__do">
+          <button class="btn btn--main" id="submit">Add item</button>
+          <button type="button" class="btn" id="clear">Clear form</button>
+          <label class="keep" id="keep-wrap"><input type="checkbox" id="keep" checked> Keep country and type for the next item</label>
         </div>
+      </div>
+    </form>
+  </section>
 
-        <!-- Save / Export Actions -->
-        <div style="margin-top:16px;padding:14px;background:var(--surface-2);border-radius:var(--r-md);border:1px solid var(--border)">
-          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
-            <p id="save-status-msg" style="font-size:0.8rem;color:var(--text-muted);line-height:1.6;margin:0;flex:1;min-width:200px">
-              <strong style="color:var(--gold)">📌 Tip:</strong>
-              Connect your project folder (top-right) to auto-save changes directly to <code>collection.json</code>.
-              Or download manually below.
-            </p>
-            <div style="display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap">
-              <button class="btn-primary" id="btn-connect-folder" title="Pick your PV-Collection project folder — auto-saves on every change">
-                📂 Connect Project Folder
-              </button>
-              <button class="btn-secondary" id="btn-export-json" title="Download the complete collection.json file">
-                📥 Download collection.json
-              </button>
-              <button class="btn-secondary" id="btn-clear-local" title="Remove locally-saved changes and revert to the committed collection.json">
-                🗑️ Clear Local Changes
-              </button>
-            </div>
-          </div>
-        </div>
-
-      </section>
-
-      <!-- ════════════════════════════════════════════════════
-           SECTION 4 — Password Management
-      ════════════════════════════════════════════════════ -->
-      <section class="admin-section" aria-labelledby="section-pw-title">
-        <h2 class="section-title" id="section-pw-title">Change Password</h2>
-        <form id="change-pw-form" novalidate style="max-width:420px;margin-top:20px;display:flex;flex-direction:column;gap:16px">
-          <div class="form-group">
-            <label for="pw-current">Current Password</label>
-            <input type="password" id="pw-current" class="form-control" placeholder="Current password…">
-          </div>
-          <div class="form-group">
-            <label for="pw-new">New Password</label>
-            <input type="password" id="pw-new" class="form-control" placeholder="New password (min. 6 chars)…">
-          </div>
-          <div class="form-group">
-            <label for="pw-confirm">Confirm New Password</label>
-            <input type="password" id="pw-confirm" class="form-control" placeholder="Confirm new password…">
-          </div>
-          <div style="display:flex;align-items:center;gap:12px">
-            <button type="submit" class="btn-primary" id="btn-change-pw">Update Password</button>
-            <p id="pw-message" style="font-size:0.82rem;color:var(--text-muted)"></p>
-          </div>
-        </form>
-      </section>
-
-
+  <section class="page" id="t-items" hidden>
+    <h1>All items</h1>
+    <div id="stats"></div>
+    <div class="tools">
+      <label class="find"><span class="sr">Search items</span><input type="search" id="find" placeholder="Search title, country, year or id"></label>
+      <label class="pick"><span class="sr">Country</span><select id="find-country"></select></label>
+      <p class="count" id="find-n"></p>
     </div>
-    <!-- end admin-container -->
-  </main>
+    <div class="tablewrap"><table><thead><tr><th>Photo</th><th>Title</th><th>Country</th><th>Year</th><th>Type</th><th><span class="sr">Actions</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <button type="button" class="btn" id="more" hidden>Show more</button>
+  </section>
 
+  <section class="page" id="t-checks" hidden><h1>Checks</h1><div id="checks"></div></section>
+
+  <section class="page" id="t-colours" hidden>
+    <h1>Colours</h1>
+    <p class="lead">Choose a palette for each mode, or make your own from a background and an accent. </p>
+    <div class="which" hidden><select id="design" aria-label="Design"></select><a id="design-open" href="index.html"></a></div>
+    <div id="palettes"></div>
+  </section>
+
+  <section class="page" id="t-settings" hidden>
+    <h1>Settings</h1>
+    <form id="pwform" class="pwform">
+      <h2>Change password</h2>
+      <label for="pw0">Current password</label><input type="password" id="pw0" autocomplete="current-password">
+      <label for="pw1">New password, at least 6 characters</label><input type="password" id="pw1" autocomplete="new-password">
+      <label for="pw2">New password again</label><input type="password" id="pw2" autocomplete="new-password">
+      <p class="note" id="pw-note" role="status"></p>
+      <button class="btn">Change password</button>
+    </form>
+  </section>
 </div>
-<!-- end admin-app -->
 
+<dialog class="ask" id="ask"><h2 id="ask-title"></h2><p id="ask-text"></p><div><button type="button" class="btn btn--main" id="ask-yes"></button><button type="button" class="btn" id="ask-no">Cancel</button></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
 
-<!-- ── Scripts ────────────────────────────────────────────────── -->
-<script src="assets/js/image-store.js?v=2"></script>
-<script src="assets/js/data.js?v=2"></script>
-<script src="assets/js/admin.js?v=2"></script>
-
-<!-- Inline: Change Password form (thin, self-contained) -->
-<script>
-(function() {
-  document.getElementById('change-pw-form')?.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    const msgEl  = document.getElementById('pw-message');
-    const cur    = document.getElementById('pw-current').value.trim();
-    const nw     = document.getElementById('pw-new').value.trim();
-    const conf   = document.getElementById('pw-confirm').value.trim();
-
-    if (!cur || !nw || !conf) {
-      showMsg(msgEl, '❌ All fields are required.', 'var(--red)'); return;
-    }
-    if (nw.length < 6) {
-      showMsg(msgEl, '❌ New password must be at least 6 characters.', 'var(--red)'); return;
-    }
-    if (nw !== conf) {
-      showMsg(msgEl, '❌ New passwords do not match.', 'var(--red)'); return;
-    }
-
-    // Verify current password against user-set hash or shipped default
-    const DEFAULT_HASH = '2bcf817b9eb43327412bcc48ca82a1fca0af8f2aedcd22b2838079a3b32ef0f5';
-    const storedHash = localStorage.getItem('pvc_admin_hash') || DEFAULT_HASH;
-    const curHash = await sha256hex(cur);
-    if (curHash !== storedHash) {
-      showMsg(msgEl, '❌ Current password is incorrect.', 'var(--red)'); return;
-    }
-
-    // Store new password hash
-    const newHash = await sha256hex(nw);
-    localStorage.setItem('pvc_admin_hash', newHash);
-    this.reset();
-    showMsg(msgEl, '✅ Password updated successfully.', 'var(--green)');
-  });
-
-  async function sha256hex(str) {
-    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,'0')).join('');
-  }
-
-  function showMsg(el, msg, color) {
-    if (!el) return;
-    el.textContent = msg;
-    el.style.color = color;
-    setTimeout(() => { el.textContent = ''; }, 4000);
-  }
-})();
-</script>
-
+<script src="assets/js/image-store.js?v=7"></script>
+<script src="assets/js/data.js?v=7"></script>
+<script src="assets/js/countries.js?v=7"></script>
+<script src="assets/js/themes.js?v=7"></script>
+<script src="assets/js/checks.js?v=7"></script>
+<script src="assets/js/folder.js?v=7"></script>
+<script src="assets/js/admin.js?v=7"></script>
 </body>
 </html>

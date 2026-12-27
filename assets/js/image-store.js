@@ -11,7 +11,7 @@ window.PVCollection = window.PVCollection || {};
 (function(PVC) {
   'use strict';
 
-  const DB_NAME  = 'pvc-uploads';
+  const DB_NAME  = 'pvc2-uploads';
   const STORE    = 'images';
   const VERSION  = 1;
 
@@ -131,7 +131,8 @@ window.PVCollection = window.PVCollection || {};
   // the caller's normal HTTP fetch applies.
   PVC.resolveImageSrc = function(path) {
     if (!path) return Promise.resolve(path);
-    return PVC.imageStore.getURL(path).then(url => url || path).catch(() => path);
+    const full = /^(data:|blob:|https?:)/.test(path) ? path : PVC.BASE + path;
+    return PVC.imageStore.getURL(path).then(url => url || full).catch(() => full);
   };
 
   // Synchronous check: does the store *likely* have an image at
