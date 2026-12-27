@@ -2,7 +2,7 @@
   "meta": {
     "title": "PV Collection",
     "description": "A personal coin and currency collection spanning the world",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-27",
     "version": "1.0.0"
   },
   "items": [
@@ -9008,6 +9008,71 @@
       "image": "assets/images/coins/coin_egypt_2026.jpg",
       "thumbnail": "assets/images/thumbs/coin_egypt_2026.jpg",
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "coin_cook-islands_2015",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Cook Island 2 Dollar",
+      "country": "Cook Islands",
+      "continent": "Oceania",
+      "year": 2015,
+      "denomination": "2 Dollar",
+      "material": "Brass-Nickel",
+      "description": "The Cook Islands are a self-governing nation in the South Pacific, in free association with New Zealand, comprised of 15 islands known for turquoise lagoons, beaches, and volcanic peaks",
+      "tags": [
+        "coin",
+        "person-theme",
+        "history-theme",
+        "aquatic-theme",
+        "cook-islands",
+        "oceania"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/coins/coin_cook-islands_2015.jpg",
+      "thumbnail": "assets/images/thumbs/coin_cook-islands_2015.jpg",
+      "tone": [
+        49,
+        7,
+        "#c1b47d",
+        1
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "coin_iceland_undated",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Iceland 100 Kronur",
+      "country": "Iceland",
+      "continent": "Europe",
+      "year": null,
+      "denomination": "100 Korner",
+      "description": "Iceland, a Nordic island nation, is defined by its dramatic landscape with volcanoes, geysers, hot springs and lava fields. Massive glaciers are protected in Vatnajökull and Snæfellsjökull national parks. Most of the population lives in the capital, Reykjavik, which runs on geothermal power and is home to the National and Saga museums, tracing Iceland’s Viking history.",
+      "tags": [
+        "coin",
+        "island-theme",
+        "aquatic-theme",
+        "iceland",
+        "europe"
+      ],
+      "theme": [
+        "island-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/coins/coin_iceland_undated.jpg",
+      "thumbnail": "assets/images/thumbs/coin_iceland_undated.jpg",
+      "tone": [
+        45,
+        17,
+        "#c3b382",
+        2
+      ],
+      "addedOn": "2026-12-27"
     }
   ]
 }
