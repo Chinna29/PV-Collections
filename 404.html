@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | PV Collection</title>
+  <script>
+    // An item link whose page is missing still opens the item.
+    var m = location.pathname.match(/^(.*\/)item\/([^\/]+?)(?:\.html)?$/);
+    if (m) location.replace(m[1] + '#item=' + m[2]);
+  </script>
+  <style>body { font: 500 1.1rem/1.5 system-ui, sans-serif; margin: 18vh auto; padding: 0 24px; max-width: 32rem; }</style>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p><a href="/">Go to PV Collection</a></p>
+</body>
+</html>

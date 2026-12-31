@@ -139,8 +139,8 @@
       if (q) { let wait; q.addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(() => C.go({ q: q.value, country: '', continent: '' }, { replace: true, stay: true }), 200); }); }
       draw = () => { if (q && document.activeElement !== q) q.value = C.state.q; document.body.classList.toggle('is-home', C.isHome()); options.draw(C.list()); };
       if (options.ready) options.ready();
-      read(); draw();
-      const again = () => { read(); draw(); scrollTo(0, 0); };
+      read(); draw(); PVC.openLinked();
+      const again = () => { read(); draw(); scrollTo(0, 0); PVC.openLinked(); };
       addEventListener('popstate', again);
     });
   };

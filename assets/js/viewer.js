@@ -4,7 +4,16 @@
   const $ = id => document.getElementById(id), esc = PVC.esc;
   let list = [], at = 0, photos = [], shot = 0;
 
-  PVC.openViewer = function (items, index) { list = items; show(index); $('viewer').showModal(); };
+  PVC.openViewer = function (items, index) { list = items; show(index); if (!$('viewer').open) $('viewer').showModal(); };
+
+  // A shared link (#item=...) opens that item, with the rest of its country on the arrows.
+  const linked = () => new URLSearchParams(location.hash.slice(1)).get('item');
+  PVC.openLinked = function () {
+    const id = linked(), i = id && PVC.getItems().find(x => x.id === id);
+    if (!i) { if ($('viewer').open) $('viewer').close(); return; }
+    const mine = PVC.getItems().filter(x => x.country === i.country);
+    PVC.openViewer(mine, mine.indexOf(i));
+  };
 
   function show(index, lastPhoto) {
     at = index;
@@ -25,6 +34,8 @@
     $('v-photos').querySelectorAll('img').forEach((img, n) => PVC.showImage(img, [n ? '' : i.thumbnail, photos[n].url], i));
     $('v-pos').textContent = `${at + 1} of ${list.length}`;
     $('v-prev').disabled = at === 0; $('v-next').disabled = at === list.length - 1;
+    if (linked()) history.replaceState(null, '', '#item=' + encodeURIComponent(i.id));
+    PVC.share.show(i);
     paint();
   }
   function paint() {
@@ -63,6 +74,7 @@
     <p class="viewer__country" id="v-country"></p>
     <h2 id="v-title"></h2>
     <div class="viewer__photos" id="v-photos"></div>
+    ${PVC.share.MARKUP}
     <dl id="v-facts"></dl>
     <p id="v-desc" class="viewer__desc"></p>
     <p id="v-tags" class="viewer__tags"></p>
@@ -77,6 +89,8 @@
   document.addEventListener('DOMContentLoaded', () => {
     if (!$('viewer')) document.body.insertAdjacentHTML('beforeend', MARKUP);
     const v = $('viewer'), img = $('v-img'), hide = () => { $('v-lens').style.display = 'none'; };
+    PVC.share.bind();
+    v.addEventListener('close', () => { if (linked()) history.replaceState(null, '', location.pathname + location.search); });
     $('v-close').addEventListener('click', () => v.close());
     v.addEventListener('click', e => { if (e.target === v) v.close(); });
     $('v-prev').addEventListener('click', () => show(at - 1));

@@ -21,6 +21,19 @@ Double-click `Run.bat`, then open <http://localhost:8000>. Admin is at <http://l
 
 The site updates about a minute after the push. "Manage collection" shows only on your computer. On the public site, `admin.html` sends visitors to the gallery.
 
+## Share an item
+
+Open any coin or note and press **Share**. The caption is written for you and can be changed first.
+
+- **Share photo** (phones): opens the phone's share menu with the photo and caption. Choose Instagram, WhatsApp or another app.
+- **WhatsApp**: opens WhatsApp with the caption and link. Choose who gets it, then send.
+- **Instagram** (computers): downloads a square photo of both sides and copies the caption, ready for a new post.
+- **Copy link**: a link that opens that item.
+
+Links show the item's photo and title in WhatsApp. GitHub makes a small page and picture for every item on each push (`tools/make_item_pages.py`), new items included.
+
+Links always point to the public site, so push new items before sharing them. If the domain changes, update `SITE` at the top of `assets/js/share.js`.
+
 ## Files
 
 | Path | What it is |
