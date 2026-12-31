@@ -2,7 +2,7 @@
   "meta": {
     "title": "PV Collection",
     "description": "A personal coin and currency collection spanning the world",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-31",
     "version": "1.0.0"
   },
   "items": [
@@ -9073,6 +9073,1364 @@
         2
       ],
       "addedOn": "2026-12-27"
+    },
+    {
+      "id": "coin_maldives_1990",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Maldives 5 Laari 1990",
+      "country": "Maldives",
+      "continent": "Asia",
+      "year": 1990,
+      "denomination": "5 Laari",
+      "material": "Aluminium",
+      "description": "Country : Maldives\nPeriod : Second Republic\nYears: 1990\nType: Standard Circulation Coin\nValue: 5 Laari\nComposition: Aluminium\nWeight: 1 g\nDiameter: 20.5 mm\nThickness: 1.5 mm\nShape: Scalloped (with 8 Notches)\nObverse: Two Bonito fish swimming upward\nReverse: Value 5 laari",
+      "tags": [
+        "coin",
+        "aquatic-theme",
+        "maldives",
+        "asia"
+      ],
+      "theme": [
+        "aquatic-theme"
+      ],
+      "image": "assets/images/coins/coin_maldives_1990.jpg",
+      "images": [
+        "assets/images/coins/coin_maldives_1990.jpg",
+        "assets/images/coins/coin_maldives_1990_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_maldives_1990.jpg",
+      "tone": [
+        43,
+        5,
+        "#b0a997",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_tonga_2015",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Tonga 10 seniti 2015",
+      "country": "Tonga",
+      "continent": "Oceania",
+      "year": 2015,
+      "denomination": "10 seniti",
+      "material": "Nickel plated steel",
+      "description": "Tonga is a Polynesian kingdom of more than 170 South Pacific islands, many uninhabited, most lined in white beaches and coral reefs and covered with tropical rainforest. The main island, Tongatapu, is protected by lagoons and limestone cliffs. It’s home to the rural capital of Nuku'alofa, as well as beach resorts, plantations and the Ha'amonga ʻa Maui, a monumental coral gate from the 1200s.\nType Coin\nIssuer Tonga\nIssuing bank National Reserve Bank of Tonga (Pangike Pule Fakafonua ‘o Tonga)\nKing ʻAhoʻeitu Tupou VI (2012-date)\nType Standard circulation coins\nYear 2015\nValue 10 Seniti\nCurrency Pa’anga (1967-date)\nComposition Nickel plated steel\nWeight 2.79 g\nDiameter 19 mm\nThickness 1.5 mm\nShape Round\nTechnique Milled\nOrientation Medal alignment ↑↑\nNumber N#74575\nObverse Effigy of Tupou VI facing, date below\nReverse Malau, a megapode Megapodius pritchardii, an endemic bird of the Tonga",
+      "tags": [
+        "coin",
+        "person-theme",
+        "bird-theme",
+        "tonga",
+        "oceania"
+      ],
+      "theme": [
+        "person-theme",
+        "bird-theme"
+      ],
+      "image": "assets/images/coins/coin_tonga_2015.jpg",
+      "images": [
+        "assets/images/coins/coin_tonga_2015.jpg",
+        "assets/images/coins/coin_tonga_2015_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_tonga_2015.jpg",
+      "tone": [
+        40,
+        3,
+        "#928977",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_india_1985",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "India Indira Gandhi set of 2 coins 5 Rupees big coin and 50 Paisa 1985",
+      "country": "India",
+      "continent": "Asia",
+      "year": 1985,
+      "denomination": "5 Rupees big coin and 50 Paisa",
+      "material": "Copper-Nickel",
+      "description": "Commemorative Issue – Death of Indira Gandhi – statesperson, 1917-1984\nProduct Specifications:\nCountry: India\nPeriod: Republic\nType : Circulating commemorative coin\nYear : 1985\nValue : 5 Rupees and 50 Paisa\nComposition: Copper nickel\nWeight: 12.6 g & 5 g\nDiameter: 31.1 mm & 24 mm\nThickness : 2.3 mm & 1.5 mm\nShape: Round\nObverse : Ashoka Lion Pedestal\nReverse : Bust of Indira Gandhi facing right",
+      "tags": [
+        "coin",
+        "person-theme",
+        "history-theme",
+        "india",
+        "asia",
+        "indra-gandhi",
+        "emblem"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/coins/coin_india_1985.jpg",
+      "images": [
+        "assets/images/coins/coin_india_1985.jpg",
+        "assets/images/coins/coin_india_1985_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_india_1985.jpg",
+      "tone": [
+        34,
+        11,
+        "#7e6748",
+        0.645
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_comoros_1992",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Comoro 5 francs 1992 world coin fao world fisheries",
+      "country": "Comoros",
+      "continent": "Africa",
+      "year": 1992,
+      "denomination": "5 francs",
+      "material": "Aluminium",
+      "description": "Commemorative Issue : FAO World fisheries conference\nCountry: Comoro Islands\nPeriod : Federal Islamic Republic\nYears: 1992\nType: Standard Circulation coin\nValue: 5 Francs\nComposition: Aluminium\nWeight: 3.85 g\nDiameter: 31 mm\nShape: Round\nObverse : Coconuts & Coconut palm Trees surround denomination,\ndate upper right\nReverse: West Indian Ocean Coelacanth fish left",
+      "tags": [
+        "coin",
+        "aquatic-theme",
+        "nature-theme",
+        "agriculture-theme",
+        "fishing-theme",
+        "comoros",
+        "africa"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "nature-theme",
+        "agriculture-theme",
+        "fishing-theme"
+      ],
+      "image": "assets/images/coins/coin_comoros_1992.jpg",
+      "images": [
+        "assets/images/coins/coin_comoros_1992.jpg",
+        "assets/images/coins/coin_comoros_1992_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_comoros_1992.jpg",
+      "tone": [
+        24,
+        3,
+        "#9a877a",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_egypt_2020",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Egypt 1 one pound bimetal coin 2020",
+      "country": "Egypt",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "1 Pound",
+      "material": "Bimetallic",
+      "description": "Country: Egypt\nPeriod: Arab Republic of Egypt\nYears: 2005-2020\nType: Standard Circulation Coin\nValue: 1 Pound\nComposition: Bimetallic\nWeight: 8.5 g\nDiameter: 25 mm\nThickness: 2.5 mm\nShape: Round\nReverse: Tutankhamun’s Mask surrounded by ornamental designs",
+      "tags": [
+        "coin",
+        "desert-theme",
+        "heritage-theme",
+        "egypt",
+        "africa"
+      ],
+      "theme": [
+        "desert-theme",
+        "heritage-theme"
+      ],
+      "image": "assets/images/coins/coin_egypt_2020.jpg",
+      "images": [
+        "assets/images/coins/coin_egypt_2020.jpg",
+        "assets/images/coins/coin_egypt_2020_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_egypt_2020.jpg",
+      "tone": [
+        36,
+        10,
+        "#614d2f",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_eritrea_1997",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Eritrea 10 cents",
+      "country": "Eritrea",
+      "continent": "Africa",
+      "year": 1997,
+      "denomination": "10 cents",
+      "material": "Nickel clad steel",
+      "description": "Eritrea, located in the Horn of Africa, is bordered by the Red Sea to the east, Sudan to the west, Ethiopia to the south, and Djibouti to the southeast. Its capital and largest city is Asmara. The country has a population of roughly 6 million people.\n\nType Coin\nIssuer Eritrea\nPeriod State (1993-date)\nType Standard circulation coins\nYear 1997\nValue 10 Cents\nCurrency Nakfa (1997-date)\nComposition Nickel clad steel\nWeight 3.3 g\nDiameter 20.95 mm\nThickness 1.49 mm\nShape Round\nTechnique Milled\nOrientation Coin alignment ↑↓\nNumber N#2405\nObverse North African ostrich (Struthio camelus camelus) facing left.\nReverse Five soldiers with flag",
+      "tags": [
+        "coin",
+        "bird-theme",
+        "independence-theme",
+        "eritrea",
+        "africa",
+        "ostrich"
+      ],
+      "theme": [
+        "bird-theme",
+        "independence-theme"
+      ],
+      "image": "assets/images/coins/coin_eritrea_1997.jpg",
+      "images": [
+        "assets/images/coins/coin_eritrea_1997.jpg",
+        "assets/images/coins/coin_eritrea_1997_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_eritrea_1997.jpg",
+      "tone": [
+        0,
+        2,
+        "#969696",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_turkmenistan_1999",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Turkmenistan 1000 manat 1999",
+      "country": "Turkmenistan",
+      "continent": "Asia",
+      "year": 1999,
+      "denomination": "1000 manat",
+      "material": "Nickel clad steel",
+      "description": "Turkmenistan is a country in Central Asia bordered by the Caspian Sea and largely covered by the Karakum Desert. It’s known for archaeological ruins including those at Nisa and Merv, major stops along the ancient trade route the Silk Road. Ashgabat, the capital, was rebuilt in Soviet style in the mid-20th century and is filled with grand monuments honoring former president Saparmurat Niyazov.\n\nCountry : Turkmenistan\nPeriod : Republic\nYears: 1999\nType: Standard Circulation Coin\nValue: 1000 Manat\nComposition: Nickel clad steel\nWeight: 4.87 g\nDiameter: 24 mm\nThickness: 1.67 mm\nShape: Round\nObverse: The left profile of President Saparmurat Niyazov (1991-2006).\nReverse: Value in center of flower-like design within circle",
+      "tags": [
+        "coin",
+        "person-theme",
+        "turkmenistan",
+        "asia",
+        "niyazov-"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_turkmenistan_1999.jpg",
+      "images": [
+        "assets/images/coins/coin_turkmenistan_1999.jpg",
+        "assets/images/coins/coin_turkmenistan_1999_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_turkmenistan_1999.jpg",
+      "tone": [
+        40,
+        8,
+        "#887d67",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_taiwan_2024",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Taiwan 10 Dollars 2024",
+      "country": "Taiwan",
+      "continent": "Asia",
+      "year": 2024,
+      "denomination": "10 Dollars",
+      "material": "Copper-nickel (75% Copper, 25% Nickel)",
+      "description": "Taiwan, officially the Republic of China, is a country in East Asia. The main island of Taiwan, also known as Formosa, lies between the East and South China Seas in the northwestern Pacific Ocean, with the People's Republic of China to the northwest, Japan to the northeast, and the Philippines to the south.\n\n21st century Taiwanian Numismatic collectable coin\nIssuer Taiwan\nPeriod Republic (1949-date)\nType Standard circulation coins\nYears 100-113 (2011-2024)\nCalendar Chinese republican\nValue 10 Yuan\nCurrency New dollar (1949-date)\nComposition Copper-nickel (75% Copper, 25% Nickel)\nWeight 7.5 g\nDiameter 26 mm\nThickness 1.87 mm\nShape Round\nTechnique Milled\nOrientation Medal alignment\nNumber N#19429Help\nObverse : Portrait of Dr.Sun Yat-Sen, the first president and founding father of the Republic of China\nReverse : The latent images of continuous hidden words in banner above, continuous hidden Taiwan island and Mei Blossom in “0” below",
+      "tags": [
+        "coin",
+        "person-theme",
+        "taiwan",
+        "asia"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_taiwan_2024.jpg",
+      "images": [
+        "assets/images/coins/coin_taiwan_2024.jpg",
+        "assets/images/coins/coin_taiwan_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_taiwan_2024.jpg",
+      "tone": [
+        48,
+        7,
+        "#9e9984",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_lesotho_1998",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Lesotho 10 Lisente 1998",
+      "country": "Lesotho",
+      "continent": "Africa",
+      "year": 1998,
+      "denomination": "10 Lisente",
+      "material": "Brass plated steel",
+      "description": "Country : Lesotho\nPeriod : King Letsei III\nYear : 1998\nType: Standard Circulation Coin\nValue: 10 Lisente\nComposition: Brass plated steel\nWeight: 1.96 g\nDiameter: 16 mm\nThickness: 1.57 mm\nShape: Round\nObverse: Arms with supporters and date\nReverse: Angora goat and value",
+      "tags": [
+        "coin",
+        "animal-theme",
+        "arms-theme",
+        "lesotho",
+        "africa",
+        "angora-goat"
+      ],
+      "theme": [
+        "animal-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/coins/coin_lesotho_1998.jpg",
+      "images": [
+        "assets/images/coins/coin_lesotho_1998.jpg",
+        "assets/images/coins/coin_lesotho_1998_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_lesotho_1998.jpg",
+      "tone": [
+        42,
+        9,
+        "#594b2b",
+        1.016
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_south-sudan_2015",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "South Sudan 1 Pound 2015 bimetal",
+      "country": "South Sudan",
+      "continent": "Africa",
+      "year": 2015,
+      "denomination": "1 Pound",
+      "description": "Period: Republic\nType : Standard Circulation coin\nYear : 2015\nValue : 1 Pound\nComposition: Bimetallic\nWeight: 7 g\nDiameter: 25 mm\nThickness : 2.19 mm\nShape: Round\nObverse : Coat of arms of South Sudan and date below\nReverse : Nubian giraffes",
+      "tags": [
+        "coin",
+        "animal-theme",
+        "arms-theme",
+        "south-sudan",
+        "africa",
+        "giraffes"
+      ],
+      "theme": [
+        "animal-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/coins/coin_south-sudan_2015.jpg",
+      "images": [
+        "assets/images/coins/coin_south-sudan_2015.jpg",
+        "assets/images/coins/coin_south-sudan_2015_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_south-sudan_2015.jpg",
+      "tone": [
+        39,
+        9,
+        "#6a5836",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_brunei_2005",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Brunei 5 sen 2005",
+      "country": "Brunei",
+      "continent": "Asia",
+      "year": 2005,
+      "denomination": "5 sen",
+      "material": "Copper-Nickel",
+      "description": "Country: Brunei\nSultan : Hassanal Bolkiah\nYears: 2005\nType: Standard Circulation Coin\nValue: 5 Sen\nComposition: Copper nickel\nWeight: 1.75 g\nDiameter: 17.74 mm\nThickness : 1.15 mm\nShape: Round\nObverse: Portrait of Sultan Hassanal Bolkiah 2nd Portrait\nReverse: Kerajaan Brunei 2005- 5 sen",
+      "tags": [
+        "coin",
+        "person-theme",
+        "brunei",
+        "asia"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_brunei_2005.jpg",
+      "images": [
+        "assets/images/coins/coin_brunei_2005.jpg",
+        "assets/images/coins/coin_brunei_2005_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_brunei_2005.jpg",
+      "tone": [
+        42,
+        7,
+        "#625a48",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_iraq_2004",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Iraq 100 Dinar 2004",
+      "country": "Iraq",
+      "continent": "Asia",
+      "year": 2004,
+      "denomination": "100 Dinar",
+      "material": "Stainless steel",
+      "description": "Country: Iraq\nPeriod: Republic\nYears: 2004\nType: Standard Circulation Coin\nValue: 100 Dinars\nComposition: Stainless steel\nWeight: 4.3 g\nDiameter: 22 mm\nThickness: 1.65 mm\nShape: Round\nObverse: Value in centre circle divides legend\nReverse: Map of Iraq divides dates",
+      "tags": [
+        "coin",
+        "map-theme",
+        "iraq",
+        "asia"
+      ],
+      "theme": [
+        "map-theme"
+      ],
+      "image": "assets/images/coins/coin_iraq_2004.jpg",
+      "images": [
+        "assets/images/coins/coin_iraq_2004.jpg",
+        "assets/images/coins/coin_iraq_2004_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_iraq_2004.jpg",
+      "tone": [
+        48,
+        6,
+        "#9c967d",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_italy_1976",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Italy 5 Lire",
+      "country": "Italy",
+      "continent": "Europe",
+      "year": 1976,
+      "denomination": "5 Lire",
+      "material": "Aluminium",
+      "description": "Italy, a European country with a long Mediterranean coastline, has left a powerful mark on Western culture and cuisine. Its capital, Rome, is home to the Vatican as well as landmark art and ancient ruins. Other major cities include Florence, with Renaissance masterpieces such as Michelangelo’s \"David\" and Brunelleschi's Duomo; Venice, the city of canals; and Milan, Italy’s fashion capital\nCentury 20th Century\nType Coin\nIssuer Italy\nPeriod Republic (1946-date)\nType Standard circulation coins\nYears 1951-2001\nValue 5 Lire (5 ITL)\nCurrency Lira (1861-2001)\nComposition Aluminium (96.2% Aluminium, 3.5% Magnesium, 0.3% Manganese)\nWeight 1 g\nDiameter 20.2 mm\nThickness 1.4 mm\nShape Round\nTechnique Milled\nOrientation Coin alignment ↑↓\nDemonetized 28 February 2002\nNumber N#730\nObverse Rudder\nReverse The value to the left of the date above a dolphin",
+      "tags": [
+        "coin",
+        "aquatic-theme",
+        "italy",
+        "europe",
+        "dolphin"
+      ],
+      "theme": [
+        "aquatic-theme"
+      ],
+      "image": "assets/images/coins/coin_italy_1976.jpg",
+      "images": [
+        "assets/images/coins/coin_italy_1976.jpg",
+        "assets/images/coins/coin_italy_1976_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_italy_1976.jpg",
+      "tone": [
+        0,
+        2,
+        "#969696",
+        0.954
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_portugal_1983",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Portugal 2.5 Escudos",
+      "country": "Portugal",
+      "continent": "Europe",
+      "year": 1983,
+      "denomination": "2.5 Escudos",
+      "material": "Brass",
+      "description": "Portugal, located on the Iberian Peninsula in Southwestern Europe, is a historic nation known for its 1,700 km coastline, warm climate, and vibrant culture. With a population of over 10.7 million, it is a stable, democratic republic with Lisbon as its capital and largest city. Portugal is highly regarded for its diverse landscapes, including the volcanic Azores and Madeira archipelagos.\n\nCentury 20th Century\nType Coin\nIssuer Guinea\nPeriod Republic (1958-date)\nType Standard circulation coins\nYear 1987\nValue 25 Francs Guinéens\nCurrency New franc (1985-date)\nComposition Brass\nWeight 4.86 g\nDiameter 22.5 mm\nThickness 1.71 mm\nShape Round\nTechnique Milled\nOrientation Coin alignment ↑↓\nNumber N#7441\nObverse Coat of arms\nReverse Palm leaf with denomination",
+      "tags": [
+        "coin",
+        "arms-theme",
+        "portugal",
+        "europe"
+      ],
+      "theme": [
+        "arms-theme"
+      ],
+      "image": "assets/images/coins/coin_portugal_1983.jpg",
+      "images": [
+        "assets/images/coins/coin_portugal_1983.jpg",
+        "assets/images/coins/coin_portugal_1983_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_portugal_1983.jpg",
+      "tone": [
+        28,
+        5,
+        "#685a4e",
+        1.02
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_slovenia_2006",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Slovenia 20 Stotinov",
+      "country": "Slovenia",
+      "continent": "Europe",
+      "year": 2006,
+      "denomination": "20 Stotinov",
+      "material": "Aluminium",
+      "description": "Slovenia is a country in Central Europe with about 2.1 million people. Its capital is Ljubljana. It borders Italy, Austria, Hungary, and Croatia, and has a short coast on the Adriatic Sea. The official language is Slovene, and the currency is the euro.\n\nType Coin\nIssuer Slovenia\nPeriod Republic (1991-date)\nType Standard circulation coins\nYears 1992-2006\nValue 20 Stotinov (0.20 SIT)\nCurrency Tolar (1991-2006)\nComposition Aluminium (98% Aluminium, 2% Magnesium)\nWeight 0.7 g\nDiameter 18 mm\nThickness 1.3 mm\nShape Round\nTechnique Milled\nOrientation Medal alignment ↑↑\nIssued 29 April 1993\nDemonetized 14 January 2007\nNumber N#2146\nObverse The value in numerals in an embossed square in the centre with the country name to the left, and the value in Slovenian along with the date to the right.\nReverse An owl, with the Latin name “Asio otus” written above it, and the nominal value, expressed in numbers, to the left.",
+      "tags": [
+        "coin",
+        "bird-theme",
+        "slovenia",
+        "europe",
+        "owl"
+      ],
+      "theme": [
+        "bird-theme"
+      ],
+      "image": "assets/images/coins/coin_slovenia_2006.jpg",
+      "images": [
+        "assets/images/coins/coin_slovenia_2006.jpg",
+        "assets/images/coins/coin_slovenia_2006_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_slovenia_2006.jpg",
+      "tone": [
+        0,
+        3,
+        "#969696",
+        1.033
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_japan_1989",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Japan 10 Yen",
+      "country": "Japan",
+      "continent": "Asia",
+      "year": 1989,
+      "denomination": "10 Yen",
+      "material": "Bronze",
+      "description": "Country: Japan\nPeriod: Emperor Showa\nYears: 1959-1989\nType: Standard circulation Coin\nValue: 10 Yen\nComposition: Bronze\nWeight: 4.5 g\nDiameter: 23.5 mm\nThickness: 1.5 mm\nShape: Round with a round hole\nObverse : Phoenix Hall Hoodo Temple in center with country name on top and value below\nReverse: Value and date within wreath.",
+      "tags": [
+        "coin",
+        "building-theme",
+        "japan",
+        "asia",
+        "phoenix-hall-hoodo-temple"
+      ],
+      "theme": [
+        "building-theme"
+      ],
+      "image": "assets/images/coins/coin_japan_1989.jpg",
+      "images": [
+        "assets/images/coins/coin_japan_1989.jpg",
+        "assets/images/coins/coin_japan_1989_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_japan_1989.jpg",
+      "tone": [
+        25,
+        23,
+        "#8e5933",
+        1.053
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_south-africa_2023",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "South Africa 5 Rand 2023 bimetallic",
+      "country": "South Africa",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "5 Rand",
+      "description": "Century 20th Century\nNationality Afican\nType COIN\nCountry: South Africa\nPeriod: Republic of South Africa\nYears: 2023\nType: Standard Circulation Coin\nValue: 5 Rand\nComposition: Bimetallic coin\nWeight: 9.5 g\nDiameter: 26 mm\nThickness: 3.0 mm\nShape: Round\nObverse : Coat of arms, date at the top, surrounded by South Africa in three languages: Siswati/isiZulu, isiXhosa, and Tshivenda (clockwise from the top).\nReverse: Value at the top and bottom, southern right whales (Eubalaena australis) with a school of galjoen swimming left.",
+      "tags": [
+        "coin",
+        "arms-theme",
+        "fishing-theme",
+        "nature-theme",
+        "aquatic-theme",
+        "south-africa",
+        "africa",
+        "whales-"
+      ],
+      "theme": [
+        "arms-theme",
+        "fishing-theme",
+        "nature-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/coins/coin_south-africa_2023.jpg",
+      "images": [
+        "assets/images/coins/coin_south-africa_2023.jpg",
+        "assets/images/coins/coin_south-africa_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_south-africa_2023.jpg",
+      "tone": [
+        39,
+        13,
+        "#978159",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_zimbabwe_2024",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Zimbabwe 5 Zig 2024",
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "5 Zig",
+      "material": "Nickel plated steel",
+      "description": "Country : Zimbabwe\nPeriod : Republic\nYears: 2024\nType: Standard Circulation Coin\nValue: 5 Zig (5 Gold)\nComposition: Nickel plated steel\nWeight: 7.5 g\nDiameter: 24.46 mm\nThickness: 2.35 mm\nShape: Round\nObverse: Zimbabwe Bird.\nReverse: Victoria Falls.",
+      "tags": [
+        "coin",
+        "aquatic-theme",
+        "nature-theme",
+        "bird-theme",
+        "zimbabwe",
+        "africa",
+        "victoria-falls"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "nature-theme",
+        "bird-theme"
+      ],
+      "image": "assets/images/coins/coin_zimbabwe_2024.jpg",
+      "images": [
+        "assets/images/coins/coin_zimbabwe_2024.jpg",
+        "assets/images/coins/coin_zimbabwe_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_zimbabwe_2024.jpg",
+      "tone": [
+        19,
+        2,
+        "#b4a39b",
+        1.075
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_azerbaijan_2011",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Azerbaijan 20 Qapiks",
+      "country": "Azerbaijan",
+      "continent": "Asia",
+      "year": 2011,
+      "denomination": "20 Qapiks",
+      "material": "Brass plated steel",
+      "description": "Azerbaijan, the nation and former Soviet republic, is bounded by the Caspian Sea and Caucasus Mountains, which span Asia and Europe. Its capital, Baku, is famed for its medieval walled Inner City. Within the Inner City lies the Palace of the Shirvanshahs, a royal retreat dating to the 15th century, and the centuries-old stone Maiden Tower, which dominates the city skyline.\n\nIssuer Azerbaijan\nPeriod Republic (1991-date)\nType Standard circulation coins\nYears 2006-2011\nValue 20 Qapiks (20 Qəpik)\n0.20 AZN = INR 11\nCurrency Third manat (2006-date)\nComposition Brass plated steel\nWeight 6.6 g\nDiameter 24.25 mm\nThickness 2.05 mm\nShape Round\nTechnique Milled\nOrientation Medal alignment ↑↑\nNumber N#4749\nObverse Map of Azerbaijan, denomination below\nReverse Spiral staircase over a pentagon with named sides and corners, denomination left",
+      "tags": [
+        "coin",
+        "map-theme",
+        "azerbaijan",
+        "asia"
+      ],
+      "theme": [
+        "map-theme"
+      ],
+      "image": "assets/images/coins/coin_azerbaijan_2011.jpg",
+      "images": [
+        "assets/images/coins/coin_azerbaijan_2011.jpg",
+        "assets/images/coins/coin_azerbaijan_2011_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_azerbaijan_2011.jpg",
+      "tone": [
+        47,
+        15,
+        "#7e6f38",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_bermuda_1970",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Bermuda 5 cents",
+      "country": "Bermuda",
+      "continent": "North America",
+      "year": 1970,
+      "denomination": "5 cents",
+      "material": "Copper-Nickel",
+      "description": "Country: Bermuda\nQueen : Elizabeth II\nYears: 1970\nType: Standard Circulation Coin\nValue: 5 Cents\nComposition: Copper nickel\nWeight: 5 g\nDiameter: 21.21 mm\nThickness: 1.89 mm\nShape: Round\nObverse : Crowned head of Queen Elizabeth II\nReverse : Queen angelfish",
+      "tags": [
+        "coin",
+        "aquatic-theme",
+        "person-theme",
+        "bermuda",
+        "north-america",
+        "angel-fish",
+        "queen-elizabeth-ii"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_bermuda_1970.jpg",
+      "images": [
+        "assets/images/coins/coin_bermuda_1970.jpg",
+        "assets/images/coins/coin_bermuda_1970_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_bermuda_1970.jpg",
+      "tone": [
+        48,
+        6,
+        "#85806b",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_solomon-islands_2012",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Solomon Islands 10 cents 2012",
+      "country": "Solomon Islands",
+      "continent": "Oceania",
+      "year": 2012,
+      "denomination": "10 cents",
+      "material": "Nickel plated steel",
+      "description": "The Solomon Islands is a sovereign archipelagic nation in Melanesia, South Pacific, consisting of over 900 islands east of Papua New Guinea. Its capital, Honiara, is on Guadalcanal Island. Known for its WWII, history, diving, and rich culture, the nation features volcanic, forested terrain. The economy relies on agriculture, fishing, and forestry, with English as the official language\n\nNatioanlity British\nType COIN\nIssuer Solomon Islands\nQueen Elizabeth II (1952-2022)\nType Standard circulation coins\nYear 2012 (2012-2017)\nValue 10 Cents\n0.10 SBD = INR 1.18\nCurrency Dollar (1977-date)\nComposition Nickel plated steel\nWeight 2.29 g\nDiameter 16.86 mm\nThickness 1.47 mm\nShape Round\nTechnique Milled\nOrientation Medal alignment ↑↑\nNumber N#40655\nReferences KM# 235\nObverse Portrait of Queen Elizabeth II facing right\nReverse Sea spirit Ngarieru",
+      "tags": [
+        "coin",
+        "person-theme",
+        "aquatic-theme",
+        "solomon-islands",
+        "oceania",
+        "queen-elizabeth-ii",
+        "sea-spirit-ngarieru"
+      ],
+      "theme": [
+        "person-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/coins/coin_solomon-islands_2012.jpg",
+      "images": [
+        "assets/images/coins/coin_solomon-islands_2012.jpg",
+        "assets/images/coins/coin_solomon-islands_2012_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_solomon-islands_2012.jpg",
+      "tone": [
+        0,
+        2,
+        "#969696",
+        1.037
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_sao-tome-and-principe_2017",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Sao tome and principe 2 dobras",
+      "country": "São Tomé and Príncipe",
+      "continent": "Africa",
+      "year": 2017,
+      "denomination": "2 dobras",
+      "material": "Nickel plate steel",
+      "description": "Country: Sao Tome and Principe\nPeriod : Democratic Republic\nYears: 2017\nType: Standard circulation coin\nValue: 2 Dobras\nComposition: Nickel plate steel\nWeight: 6.7 g\nDiameter: 25 mm\nThickness: 1.97 mm\nShape: Round\nObverse: Coat of Arms (consists of a falcon and a parrot holding a shield- etched with a palm tree and is surmounted by a star.\nReverse: Falcon right, Portuguese lettering",
+      "tags": [
+        "coin",
+        "bird-theme",
+        "arms-theme",
+        "sao-tome-and-principe",
+        "africa",
+        "falcon-"
+      ],
+      "theme": [
+        "bird-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/coins/coin_sao-tome-and-principe_2017.jpg",
+      "images": [
+        "assets/images/coins/coin_sao-tome-and-principe_2017.jpg",
+        "assets/images/coins/coin_sao-tome-and-principe_2017_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_sao-tome-and-principe_2017.jpg",
+      "tone": [
+        48,
+        4,
+        "#6e6956",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_saint-helena-ascension-and-tristan-da-cunha_2006",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Saint helena and ascension islands 10 pence 2006",
+      "country": "Saint Helena, Ascension and Tristan da Cunha",
+      "continent": "Africa",
+      "year": 2006,
+      "denomination": "0 pence",
+      "material": "Copper-Nickel",
+      "description": "Country : Saint Helana and Ascension Islands\nPeriod : Queen Elizabeth II\nYears: 1998-2006\nType: Standard Circulation Coin\nValue: 10 Pence\nComposition: Copper nickel\nWeight: 6.5 g\nDiameter: 24.5 mm\nThickness: 1.80 mm\nShape: Round\nObverse: Crowned head right, date below\nReverse: Two dolphins",
+      "tags": [
+        "coin",
+        "aquatic-theme",
+        "person-theme",
+        "saint-helena-ascension-and-tristan-da-cunha",
+        "africa",
+        "dolphins",
+        "elizabeth"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_saint-helena-ascension-and-tristan-da-cunha_2006.jpg",
+      "images": [
+        "assets/images/coins/coin_saint-helena-ascension-and-tristan-da-cunha_2006.jpg",
+        "assets/images/coins/coin_saint-helena-ascension-and-tristan-da-cunha_2006_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_saint-helena-ascension-and-tristan-da-cunha_2006.jpg",
+      "tone": [
+        35,
+        11,
+        "#88775f",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_portugal_1997",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Portugal 100 Escudos 1997 Lisbon World Expo 98 Bimetallic",
+      "country": "Portugal",
+      "continent": "Europe",
+      "year": 1997,
+      "denomination": "100 Escudos",
+      "material": "Bimetallic",
+      "description": "Portugal, located on the Iberian Peninsula in Southwestern Europe, is a historic nation known for its 1,700 km coastline, warm climate, and vibrant culture. With a population of over 10.7 million, it is a stable, democratic republic with Lisbon as its capital and largest city. Portugal is highly regarded for its diverse landscapes, including the volcanic Azores and Madeira archipelagos.\n\nCountry : Portugal\nPeriod : Third Republic\nYears: 1997\nType: Standard Circulation Coin\nValue: 100 Escudos\nComposition: Bimetallic\nWeight: 8.3 g\nDiameter: 25.5 mm\nThickness: 2.3 mm\nShape: Round\nObverse: Shield and flying bird above the value\nReverse: Monk Seal left",
+      "tags": [
+        "coin",
+        "arms-theme",
+        "aquatic-theme",
+        "bird-theme",
+        "portugal",
+        "europe",
+        "seal"
+      ],
+      "theme": [
+        "arms-theme",
+        "aquatic-theme",
+        "bird-theme"
+      ],
+      "image": "assets/images/coins/coin_portugal_1997.jpg",
+      "images": [
+        "assets/images/coins/coin_portugal_1997.jpg",
+        "assets/images/coins/coin_portugal_1997_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_portugal_1997.jpg",
+      "tone": [
+        33,
+        17,
+        "#7f5c32",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_el-salvador_1998",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "El Salvador 10 Centavos",
+      "country": "El Salvador",
+      "continent": "North America",
+      "year": 1998,
+      "denomination": "10 Centavos",
+      "material": "Copper-Nickel",
+      "description": "El Salvador, officially the Republic of El Salvador, is a country in Central America. It is bordered on the northeast by Honduras, on the northwest by Guatemala, and on the south by the Pacific Ocean. El Salvador's capital and largest city is San Salvador.\nCountry : El Salvador\nPeriod : Republic\nYears: 1998\nType: Standard Circulation Coin\nValue: 10 Centavos\nComposition: Copper nickel clad steel\nWeight: 3.1 g\nDiameter: 20 mm\nThickness: 1.4 mm\nShape: Round\nObverse: Head of Francisco Morazan facing left\nReverse: Denomination within wreath",
+      "tags": [
+        "coin",
+        "person-theme",
+        "el-salvador",
+        "north-america"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_el-salvador_1998.jpg",
+      "images": [
+        "assets/images/coins/coin_el-salvador_1998.jpg",
+        "assets/images/coins/coin_el-salvador_1998_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_el-salvador_1998.jpg",
+      "tone": [
+        0,
+        3,
+        "#969696",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_easter-island_2021",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Easter island 1 peso 2021",
+      "country": "Easter island",
+      "continent": "South America",
+      "year": 2021,
+      "denomination": "1 Peso",
+      "material": "Copper",
+      "description": "Pretended issuer : Easter Island (Chilean States)\nType : Fantasy coins\nYear : 2021\nCurrency: Peso\nComposition :Copper\nWeight : 2.2 g\nDiameter: 14 mm\nThickness: 2 mm\nShape: Round\nTechnique: Milled\nOrientation: Medal alignment ↑↑\nNumber : N#354338\nObverse: Island figure with date\nReverse : Moai sculpture.Value.stone figure",
+      "tags": [
+        "coin",
+        "map-theme",
+        "history-theme",
+        "easter-island",
+        "south-america"
+      ],
+      "theme": [
+        "map-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/coins/coin_easter-island_2021.jpg",
+      "images": [
+        "assets/images/coins/coin_easter-island_2021.jpg",
+        "assets/images/coins/coin_easter-island_2021_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_easter-island_2021.jpg",
+      "tone": [
+        26,
+        20,
+        "#875127",
+        0.968
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_colombia_2018",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Colombia 50 Pesos 2018",
+      "country": "Colombia",
+      "continent": "South America",
+      "year": 2018,
+      "denomination": "50 Pesos",
+      "material": "Nickel plated steel",
+      "description": "Country : Colombia\nPeriod : Republic\nYears: 2018\nType: Standard Circulation Coin\nValue: 50 Pesos\nComposition: Nickel plated steel\nWeight: 2 g\nDiameter: 17 mm\nThickness: 1.3 mm\nShape: Round\nObverse: The country name above value, date below\nReverse: Spectacled bear walking right",
+      "tags": [
+        "coin",
+        "animal-theme",
+        "colombia",
+        "south-america",
+        "bear-"
+      ],
+      "theme": [
+        "animal-theme"
+      ],
+      "image": "assets/images/coins/coin_colombia_2018.jpg",
+      "images": [
+        "assets/images/coins/coin_colombia_2018.jpg",
+        "assets/images/coins/coin_colombia_2018_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_colombia_2018.jpg",
+      "tone": [
+        31,
+        5,
+        "#3b3126",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_somaliland_2005",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Somaliland 5 shillings 2005",
+      "country": "Somaliland",
+      "continent": "Africa",
+      "year": 2005,
+      "denomination": "5 shillings",
+      "material": "Aluminium",
+      "description": "Somaliland (officially the Republic of Somaliland) is a self-declared, de facto independent state in the Horn of Africa along the Gulf of Aden, with its capital at Hargeisa. It broke away from Somalia in 1991, runs its own government, military, and currency (the Somaliland shilling), and has limited diplomatic recognition—most notably becoming the first UN member state recognized by Israel in late 2025, though Somalia and most international bodies still dispute its independence.\n\nNationality Somalilanders\nType COIN\nIssuer Somaliland\nPeriod Republic (1991-date)\nType Circulating commemorative coins\nYear 2005\nValue 5 Shillings (5 SLS)\nCurrency Shilling (1994-date)\nComposition Aluminium\nWeight 1.24 g\nDiameter 22 mm\nThickness 1.1 mm\nShape Round\nTechnique Milled\nOrientation Medal alignment ↑↑\nNumber N#2429\nReferences KM# 19\nObverse Elephant with calf walking right, date below\nReverse Denomination",
+      "tags": [
+        "coin",
+        "animal-theme",
+        "somaliland",
+        "africa",
+        "elephant"
+      ],
+      "theme": [
+        "animal-theme"
+      ],
+      "image": "assets/images/coins/coin_somaliland_2005.jpg",
+      "images": [
+        "assets/images/coins/coin_somaliland_2005.jpg",
+        "assets/images/coins/coin_somaliland_2005_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_somaliland_2005.jpg",
+      "tone": [
+        44,
+        3,
+        "#aba595",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_jamaica_2008",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Jamaica 1 dollar 2008",
+      "country": "Jamaica",
+      "continent": "North America",
+      "year": 2008,
+      "denomination": "1 Dollar",
+      "material": "Nickel clad steel",
+      "description": "Country: Jamaica\nPeriod: Queen Elizabeth II\nYears: 2008\nType: Standard Circulation coin\nValue: 1 Dollar\nComposition: Nickel clad steel\nWeight: 3.65 g\nDiameter: 2 mm\nShape: Round\nObverse : Bust of Sir Alexander Bustamante facing forward\nReverse : Coat of arms of Jamaica",
+      "tags": [
+        "coin",
+        "arms-theme",
+        "person-theme",
+        "jamaica",
+        "north-america",
+        "sir-alexander-bustamante"
+      ],
+      "theme": [
+        "arms-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_jamaica_2008.jpg",
+      "images": [
+        "assets/images/coins/coin_jamaica_2008.jpg",
+        "assets/images/coins/coin_jamaica_2008_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_jamaica_2008.jpg",
+      "tone": [
+        69,
+        4,
+        "#adb09b",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_mozambique_2019",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Mozambique 1 Metical 2019",
+      "country": "Mozambique",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "1 Metica",
+      "material": "Nickel plated steel",
+      "description": "Mozambique (officially the Republic of Mozambique) is a Southeast African country with its capital in Maputo, a population of roughly 34 million, and a long Indian Ocean coastline\n\nCountry : Mozambique\nPeriod : Republic\nYears: 2019\nType: Standard Circulation Coin\nValue: 1 Metical\nComposition: Nickel plated steel\nWeight: 5.3 g\nDiameter: 21 mm\nShape: Round\nObverse: Central Bank logo, legend surrounding with date below\nReverse: Young woman seated left writing, value.",
+      "tags": [
+        "coin",
+        "person-theme",
+        "mozambique",
+        "africa"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_mozambique_2019.jpg",
+      "images": [
+        "assets/images/coins/coin_mozambique_2019.jpg",
+        "assets/images/coins/coin_mozambique_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_mozambique_2019.jpg",
+      "tone": [
+        0,
+        2,
+        "#969696",
+        1.02
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_myanmar_1950",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Myanmar ( Union of Burma ) 1 Pe world coin 1950",
+      "country": "Myanmar",
+      "continent": "Asia",
+      "year": 1950,
+      "denomination": "1 Pe",
+      "material": "Copper-nickel (75% Copper, 25% Nickel)",
+      "description": "Type Coin\nIssuer Myanmar\nPeriod Union of Burma (1948-1974)\nType Standard circulation coins\nYears 1949-1951\nValue 1 Pe (1⁄16 BUR)\nCurrency Second Rupee (1945-1952)\nComposition Copper-nickel (75% Copper, 25% Nickel)\nWeight 3.9 g\nDiameter 21 mm\nThickness 1.2 mm\nShape Scalloped (with 12 notches)\nTechnique Milled\nOrientation Medal alignment ↑↑\nDemonetized Yes\nNumber N#21326\nObverse Chinthe (Burmese half-lion half-dragon)\nReverse Denomination flanked by sprays, date below",
+      "tags": [
+        "coin",
+        "animal-theme",
+        "myanmar",
+        "asia",
+        "lion",
+        "dragon"
+      ],
+      "theme": [
+        "animal-theme"
+      ],
+      "image": "assets/images/coins/coin_myanmar_1950.jpg",
+      "images": [
+        "assets/images/coins/coin_myanmar_1950.jpg",
+        "assets/images/coins/coin_myanmar_1950_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_myanmar_1950.jpg",
+      "tone": [
+        31,
+        7,
+        "#726353",
+        1.007
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_paraguay_undated",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Paraguay 100 Guranies",
+      "country": "Paraguay",
+      "continent": "South America",
+      "year": null,
+      "denomination": "100 Guranies",
+      "material": "Aluminium",
+      "description": "Paraguay is a landlocked country between Argentina, Brazil and Bolivia, home to large swaths of swampland, subtropical forest and chaco, wildernesses comprising savanna and scrubland. The capital, Asunción, on the banks of the Paraguay River, is home to the grand Government Palace and the Museo del Barro, displaying pre-Columbian ceramics and ñandutí lacework, the latter available in many shops.\nType Coin\nIssuer Paraguay\nIssuing bank Central Bank of Paraguay (Banco Central del Paraguay)\nPeriod Republic (1811-date)\nType Standard circulation coins\nYears 2006-2025\nValue 50 Guaraníes\nCurrency Guarani (1944-date)\nComposition Aluminium\nWeight 1.0 g\nDiameter 19.0 mm\nThickness 1.6 mm\nShape Round\nTechnique Milled\nOrientation Coin alignment ↑↓\nNumber N#10815\nObverse Name of the country with bust of Marshal José Felix Estigarribia facing and year of issue below\nReverse Value above, dam on the Acaray River",
+      "tags": [
+        "coin",
+        "person-theme",
+        "paraguay",
+        "south-america"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/coins/coin_paraguay_undated.jpg",
+      "images": [
+        "assets/images/coins/coin_paraguay_undated.jpg",
+        "assets/images/coins/coin_paraguay_undated_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_paraguay_undated.jpg",
+      "tone": [
+        53,
+        24,
+        "#8f8114",
+        0.988
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_new-caledonia_2016",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "New Caledonia 5 Francs",
+      "country": "New Caledonia",
+      "continent": "Oceania",
+      "year": 2016,
+      "denomination": "5 Francs",
+      "material": "Copper-nickel",
+      "description": "Type Coin\nLocation New Caledonia (Overseas France)\nIssuing institution Overseas Institution of Issue (Institut d’Émission d’Outre-Mer)\nPeriod French Overseas Territory (1958-date)\nType Standard circulation coins\nYears 2006-2018\nValue 20 Francs (20 XPF)\nCurrency CFP Franc (1945-date)\nComposition Copper-nickel\nWeight 10 g\nDiameter 28.5 mm\nShape Round\nTechnique Milled\nOrientation Coin alignment ↑↓\nDemonetized 30 November 2022\nNumber N#28246\nObverse Capped bust Marianne to left above date, legend around\nReverse Sailing boat, outrigger canoe typical of the Iles des Pins south of New Caledonia, value below",
+      "tags": [
+        "coin",
+        "person-theme",
+        "bird-theme",
+        "new-caledonia",
+        "oceania"
+      ],
+      "theme": [
+        "person-theme",
+        "bird-theme"
+      ],
+      "image": "assets/images/coins/coin_new-caledonia_2016.jpg",
+      "images": [
+        "assets/images/coins/coin_new-caledonia_2016.jpg",
+        "assets/images/coins/coin_new-caledonia_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_new-caledonia_2016.jpg",
+      "tone": [
+        0,
+        2,
+        "#969696",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_nicaragua_2007",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Nicaragua 1 cordoba 2007",
+      "country": "Nicaragua",
+      "continent": "North America",
+      "year": 2007,
+      "denomination": "1 cordoba",
+      "material": "Nickel clad steel",
+      "description": "Nicaragua, set between the Pacific Ocean and the Caribbean Sea, is a Central American nation known for its dramatic terrain of lakes, volcanoes and beaches. Vast Lake Managua and the iconic stratovolcano Momotombo sit north of the capital Managua. To its south is Granada, noted for its Spanish colonial architecture and an archipelago of navigable islets rich in tropical bird life.\n\nCountry: Nicaragua\nPeriod: Republic\nYears: 2007\nType: Standard circulation coin\nValue: 1 Cordoba\nComposition: Nickel clad steel\nWeight: 6.25 g\nDiameter: 25 mm\nThickness : 1.8 mm\nShape: Round\nObverse : Coat of arms with legend around.\nReverse: Value in a circle with a legend above and the date below flanked by stars",
+      "tags": [
+        "coin",
+        "arms-theme",
+        "nicaragua",
+        "north-america"
+      ],
+      "theme": [
+        "arms-theme"
+      ],
+      "image": "assets/images/coins/coin_nicaragua_2007.jpg",
+      "images": [
+        "assets/images/coins/coin_nicaragua_2007.jpg",
+        "assets/images/coins/coin_nicaragua_2007_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_nicaragua_2007.jpg",
+      "tone": [
+        0,
+        3,
+        "#969696",
+        1
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_switzerland_1920",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Switzerland 1 Franc Silver 1920",
+      "country": "Switzerland",
+      "continent": "Europe",
+      "year": 1920,
+      "denomination": "1 Franc",
+      "material": "Silver",
+      "description": "Switzerland is a mountainous Central European country, home to numerous lakes, villages and the high peaks of the Alps. Its cities contain medieval quarters, with landmarks like capital Bern’s Zytglogge clock tower and Lucerne’s wooden chapel bridge. The country is also known for its ski resorts and hiking trails. Banking and finance are key industries, and Swiss watches and chocolate are world renowned.\n\nIssuer Switzerland › Switzerland (1848-date)\nPeriod Federal State (1848-date)\nType Standard circulation coins\nYears 1968-2026\nValue 1 Franc\n1 CHF = INR 117\nWeight 4.40 g\nDiameter 23.20 mm\nThickness 1.55 mm\nShape Round",
+      "tags": [
+        "coin",
+        "person-theme",
+        "arms-theme",
+        "switzerland",
+        "europe"
+      ],
+      "theme": [
+        "person-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/coins/coin_switzerland_1920.jpg",
+      "images": [
+        "assets/images/coins/coin_switzerland_1920.jpg",
+        "assets/images/coins/coin_switzerland_1920_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_switzerland_1920.jpg",
+      "tone": [
+        26,
+        4,
+        "#73665c",
+        1.045
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_south-vietnam_1968",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "South Vietnam 10 dong 1968",
+      "country": "South Vietnam",
+      "continent": "Asia",
+      "year": 1968,
+      "denomination": "10 dong",
+      "material": "Nickel clad steel",
+      "description": "Weight\t5 g\nDiameter\t25.5 mm\nThickness\t1.5 mm\nShape\tRound\nTechnique\tMilled\nOrientation\tMedal alignment ↑↑\nDemonetized\tYes",
+      "tags": [
+        "coin",
+        "agriculture-theme",
+        "south-vietnam",
+        "asia"
+      ],
+      "theme": [
+        "agriculture-theme"
+      ],
+      "image": "assets/images/coins/coin_south-vietnam_1968.jpg",
+      "images": [
+        "assets/images/coins/coin_south-vietnam_1968.jpg",
+        "assets/images/coins/coin_south-vietnam_1968_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_south-vietnam_1968.jpg",
+      "tone": [
+        24,
+        7,
+        "#98867a",
+        0.971
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "coin_vatican-city_1955",
+      "type": "coin",
+      "subtype": "coin",
+      "title": "Vatican 100 lire comm. Pope 1955",
+      "country": "Vatican City",
+      "continent": "Europe",
+      "year": 1955,
+      "denomination": "100 lire",
+      "material": "Steel",
+      "tags": [
+        "coin",
+        "vatican-city",
+        "europe"
+      ],
+      "theme": [],
+      "image": "assets/images/coins/coin_vatican-city_1955.jpg",
+      "images": [
+        "assets/images/coins/coin_vatican-city_1955.jpg",
+        "assets/images/coins/coin_vatican-city_1955_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/coin_vatican-city_1955.jpg",
+      "tone": [
+        236,
+        3,
+        "#6f718d",
+        0.929
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "note_montenegro_1929",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "MONTENEGRO Italian occupation – 1929 / 1941 WW II scarce currency note",
+      "country": "Montenegro",
+      "continent": "Europe",
+      "year": 1929,
+      "denomination": "100 Dinara",
+      "material": "Paper",
+      "description": "Italian occupation – 1929 / 1941 WW II scarce currency note",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "history-theme",
+        "montenegro",
+        "europe"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_montenegro_1929.jpg",
+      "thumbnail": "assets/images/thumbs/note_montenegro_1929.jpg",
+      "tone": [
+        34,
+        15,
+        "#cfba9e",
+        1.603
+      ],
+      "addedOn": "2026-12-31"
     }
   ]
 }
