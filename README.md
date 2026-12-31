@@ -27,8 +27,10 @@ Open any coin or note and press **Share**. The caption is written for you and ca
 
 - **Share photo** (phones): opens the phone's share menu with the photo and caption. Choose Instagram, WhatsApp or another app.
 - **WhatsApp**: opens WhatsApp with the caption and link. Choose who gets it, then send.
-- **Instagram** (computers): downloads a square photo of both sides and copies the caption, ready for a new post.
+- **Instagram** (computers): downloads the picture and copies the caption, ready for a new post.
 - **Copy link**: a link that opens that item.
+
+The picture is a card with both sides, the flag, title and details.
 
 Links show the item's photo and title in WhatsApp. GitHub makes a small page and picture for every item on each push (`tools/make_item_pages.py`), new items included.
 

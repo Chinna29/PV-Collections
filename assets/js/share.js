@@ -2,7 +2,7 @@
 (function (PVC) {
   'use strict';
   const SITE = 'https://creatorsputy.art/';   // used for links while running on your own computer; change it if the domain changes
-  const SIZE = 1080;                          // square, which Instagram accepts without cropping
+  const WIDE = 1080, TALL = 1350;             // 4:5, the tallest post Instagram shows without cropping
   const $ = id => document.getElementById(id);
   let item = null, photo = null, job = 0;
 
@@ -18,33 +18,73 @@
     return `${icon} ${what}.\nFrom PV Collection: coins and banknotes from ${n} countries.\n${tags.map(t => '#' + t).join(' ')}`;
   };
 
-  // ── Photo: front and back together on one square JPEG ───────
+  // ── Picture: a card like the viewer, with both sides, the flag, title and details ──
   const load = src => new Promise((ok, no) => { const m = new Image(); m.onload = () => ok(m); m.onerror = no; m.src = src; });
   async function firstThatLoads(paths) {
     for (const p of paths.filter(Boolean)) { try { return await load(await PVC.resolveImageSrc(p)); } catch (e) { /* try the next copy */ } }
     return null;
   }
+  /** Splits text into lines that fit, ending the last one with … if there are too many. */
+  function wrap(g, text, width, max) {
+    const lines = [''];
+    for (const w of text.split(/\s+/)) {
+      const n = lines.length - 1, t = lines[n] ? lines[n] + ' ' + w : w;
+      if (!lines[n] || g.measureText(t).width <= width) lines[n] = t; else lines.push(w);
+    }
+    const kept = lines.slice(0, max);
+    if (lines.length > max) kept[max - 1] += '…';
+    return kept.map(l => { while (g.measureText(l).width > width && l.length > 2) l = l.replace(/.…?$/, '…'); return l; });
+  }
   async function makePhoto(i) {
     const shots = PVC.photosOf(i).slice(0, 2);
     const imgs = (await Promise.all((shots.length ? shots : [{}]).map((s, n) => firstThatLoads([s.url, n ? '' : i.thumbnail])))).filter(Boolean);
     if (!imgs.length) return null;
-    const c = document.createElement('canvas'); c.width = c.height = SIZE;
-    const g = c.getContext('2d'), tone = PVC.tone && PVC.tone(i);
-    g.fillStyle = '#fff'; g.fillRect(0, 0, SIZE, SIZE);
-    g.globalAlpha = .34; g.fillStyle = tone ? tone[2] : '#bbbbbb'; g.fillRect(0, 0, SIZE, SIZE); g.globalAlpha = 1;
-    g.imageSmoothingQuality = 'high';
-    const edge = 50, gap = 36, room = SIZE - edge * 2, share = (room - gap * (imgs.length - 1)) / imgs.length;
-    // Notes sit one above the other, tall photos side by side: whichever shows them larger.
-    const fit = (w, h) => imgs.map(m => Math.min(w / m.naturalWidth, h / m.naturalHeight));
-    const area = f => f.reduce((s, k, n) => s + k * k * imgs[n].naturalWidth * imgs[n].naturalHeight, 0);
-    const stacked = area(fit(room, share)) >= area(fit(share, room)), scale = stacked ? fit(room, share) : fit(share, room);
-    const box = imgs.map((m, n) => [m.naturalWidth * scale[n], m.naturalHeight * scale[n]]), along = stacked ? 1 : 0;
-    let at = (SIZE - box.reduce((s, b) => s + b[along], 0) - gap * (imgs.length - 1)) / 2;
-    imgs.forEach((m, n) => {
-      const [w, h] = box[n];
-      g.drawImage(m, stacked ? (SIZE - w) / 2 : at, stacked ? at : (SIZE - h) / 2, w, h);
-      at += box[n][along] + gap;
+    const flagSrc = (PVC.flag(i.country).match(/src="([^"]+)"/) || [])[1], flag = flagSrc && await load(flagSrc).catch(() => null);
+    const face = getComputedStyle(document.body).fontFamily, font = (weight, size) => `${weight} ${size}px ${face}`;
+    await Promise.all([500, 800].map(w => document.fonts.load(font(w, 40), i.title))).catch(() => {});
+
+    const c = document.createElement('canvas'); c.width = WIDE; c.height = TALL;
+    const g = c.getContext('2d'), tone = PVC.tone && PVC.tone(i), left = 64, full = WIDE - left * 2;
+    g.imageSmoothingQuality = 'high'; g.textBaseline = 'alphabetic';
+    g.fillStyle = '#fff'; g.fillRect(0, 0, WIDE, TALL);
+
+    // The words are measured first, and the photos get all the room above them.
+    let size = 76, title;
+    do { size -= 4; g.font = font(800, size); g.letterSpacing = '-1.5px'; title = wrap(g, i.title, full, 9); } while (title.length > 2 && size > 48);
+    title = wrap(g, i.title, full, 3); g.letterSpacing = '0px';
+    const worth = i.denomination && /\D/.test(i.denomination) ? i.denomination : '';   // a bare "10" says nothing on its own
+    const facts = Object.entries({ Type: PVC.TYPES[PVC.typeOf(i)], Year: i.year || 'Undated', Denomination: worth, Material: i.material, Continent: i.continent }).filter(([, v]) => v).slice(0, 4);
+    const line = size * 1.08, row = 62, words = 100 + title.length * line + 26 + facts.length * row + 84, stage = Math.round(TALL - words);
+
+    // Photos: notes one above the other, coins side by side, whichever shows them larger.
+    g.globalAlpha = .34; g.fillStyle = tone ? tone[2] : '#bbbbbb'; g.fillRect(0, 0, WIDE, stage); g.globalAlpha = 1;
+    const edge = 44, gap = 28, n = imgs.length, w = WIDE - edge * 2, h = stage - edge * 2;
+    const fit = (bw, bh) => imgs.map(m => Math.min(bw / m.naturalWidth, bh / m.naturalHeight));
+    const area = f => f.reduce((s, k, x) => s + k * k * imgs[x].naturalWidth * imgs[x].naturalHeight, 0);
+    const down = fit(w, (h - gap * (n - 1)) / n), across = fit((w - gap * (n - 1)) / n, h), stacked = area(down) >= area(across), scale = stacked ? down : across;
+    const box = imgs.map((m, x) => [m.naturalWidth * scale[x], m.naturalHeight * scale[x]]), along = stacked ? 1 : 0;
+    let at = ((stacked ? stage : WIDE) - box.reduce((s, b) => s + b[along], 0) - gap * (n - 1)) / 2;
+    imgs.forEach((m, x) => {
+      const [bw, bh] = box[x];
+      g.drawImage(m, stacked ? (WIDE - bw) / 2 : at, stacked ? at : (stage - bh) / 2, bw, bh);
+      at += box[x][along] + gap;
     });
+
+    // Flag and country, title, details, site address.
+    let y = stage + 72, x = left;
+    if (flag) { g.drawImage(flag, x, y - 34, 63, 42); g.strokeStyle = 'rgba(0,0,0,.25)'; g.lineWidth = 2; g.strokeRect(x, y - 34, 63, 42); x += 83; }
+    g.fillStyle = '#1a1a1a'; g.font = font(500, 38); g.fillText(wrap(g, i.country || '', WIDE - left - x, 1)[0], x, y);
+    y += 28; g.font = font(800, size); g.letterSpacing = '-1.5px';
+    title.forEach(t => { y += line; g.fillText(t, left, y); }); g.letterSpacing = '0px';
+    y += 26; g.font = font(500, 34);
+    facts.forEach(([k, v]) => {
+      g.fillStyle = '#5c5c5c'; g.fillText(k, left, y + 42);
+      g.fillStyle = '#1a1a1a'; g.fillText(wrap(g, String(v), full - 290, 1)[0], left + 290, y + 42);
+      y += row; g.fillStyle = '#d6d6d6'; g.fillRect(left, y - 2, full, 2);
+    });
+    g.fillStyle = '#5a1fd1'; g.font = font(800, 30); g.fillText('PV Collection', left, TALL - 32);
+    g.textAlign = 'right'; g.fillStyle = '#5c5c5c'; g.font = font(500, 30); g.fillText(new URL(SITE).host, WIDE - left, TALL - 32);
+
     const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', .92));
     return blob && new File([blob], `${PVC.slug(i.title) || 'item'}.jpg`, { type: 'image/jpeg' });
   }
@@ -101,7 +141,7 @@
     MARKUP: `<div class="viewer__share">
       <button type="button" class="btn btn--main" id="v-share-btn" aria-expanded="false" aria-controls="v-share">Share</button>
       <div class="share" id="v-share" hidden>
-        <div class="share__post"><img id="s-photo" alt="The photo that will be shared" hidden>
+        <div class="share__post"><img id="s-photo" alt="The picture that will be shared" hidden>
           <label><span>Caption</span><textarea id="s-text" rows="5"></textarea></label></div>
         <div class="share__to">
           <button type="button" class="btn" id="s-send">Share photo</button>
