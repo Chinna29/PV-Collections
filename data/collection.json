@@ -10545,6 +10545,841 @@
         1.931
       ],
       "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_central-african-states_2020",
+      "type": "currency",
+      "subtype": "hybrid",
+      "title": "Central Africa States 500 Francs CFA P- W700(1)",
+      "country": "Central African States",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "500 Francs CFA",
+      "material": "Hybrid",
+      "description": "Central Africa (often called Middle Africa in the UN geoscheme) is most commonly grouped as 8 to 10 states, depending on whether you follow the UN, the African Union (AU), or regional blocs like ECCAS.\n• Cameroon — Capital: Yaoundé | Currency: Central African CFA franc (XAF)\n• Central African Republic — Capital: Bangui | Currency: Central African CFA franc (XAF)\n• Chad — Capital: N'Djamena | Currency: Central African CFA franc (XAF)\n• Democratic Republic of the Congo (DRC) — Capital: Kinshasa | Currency: Congolese franc (CDF)\n• Republic of the Congo — Capital: Brazzaville | Currency: Central African CFA franc (XAF)\n• Equatorial Guinea — Capital: Malabo (with Ciudad de la Paz also cited as capital in recent profiles) | Currency: Central African CFA franc (XAF)\n• Gabon — Capital: Libreville | Currency: Central African CFA franc (XAF)",
+      "tags": [
+        "hybrid-currency",
+        "agriculture-theme",
+        "village-theme",
+        "building-theme",
+        "map-theme",
+        "central-african-states",
+        "africa",
+        "banque-des-états-de-l'afrique-centrale-building"
+      ],
+      "theme": [
+        "agriculture-theme",
+        "village-theme",
+        "building-theme",
+        "map-theme"
+      ],
+      "image": "assets/images/currency/note_central-african-states_2020.jpg",
+      "images": [
+        "assets/images/currency/note_central-african-states_2020.jpg",
+        "assets/images/currency/note_central-african-states_2020_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_central-african-states_2020.jpg",
+      "tone": [
+        170,
+        12,
+        "#8ab2ab",
+        1.965
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_central-african-states_2002",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Central Africa States 500 Francs 2002  P-606C[e]",
+      "country": "Central African States",
+      "continent": "Africa",
+      "year": 2002,
+      "denomination": "500 Francs",
+      "material": "Paper",
+      "description": "Central Africa (often called Middle Africa in the UN geoscheme) is most commonly grouped as 8 to 10 states, depending on whether you follow the UN, the African Union (AU), or regional blocs like ECCAS.\n\nCore States (UN \"Middle Africa\" — 9 countries)\n\n• Cameroon — Capital: Yaoundé | Currency: Central African CFA franc (XAF)\n• Central African Republic — Capital: Bangui | Currency: Central African CFA franc (XAF)\n• Chad — Capital: N'Djamena | Currency: Central African CFA franc (XAF)\n• Democratic Republic of the Congo (DRC) — Capital: Kinshasa | Currency: Congolese franc (CDF)\n• Republic of the Congo — Capital: Brazzaville | Currency: Central African CFA franc (XAF)\n• Equatorial Guinea — Capital: Malabo (with Ciudad de la Paz also cited as capital in recent profiles) | Currency: Central African CFA franc (XAF)\n• Gabon — Capital: Libreville | Currency: Central African CFA franc (XAF)\n• São Tomé and Príncipe — Capital: São Tomé | Currency: São Tomé and Príncipe dobra (STN)\n• Angola — Capital: Luanda | Currency: Kwanza (AOA) (often grouped with Southern Africa too)",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "nature-theme",
+        "central-african-states",
+        "africa",
+        "classroom",
+        "hut"
+      ],
+      "theme": [
+        "person-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_central-african-states_2002.jpg",
+      "images": [
+        "assets/images/currency/note_central-african-states_2002.jpg",
+        "assets/images/currency/note_central-african-states_2002_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_central-african-states_2002.jpg",
+      "tone": [
+        28,
+        13,
+        "#bd936d",
+        1.86
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "polymer_botswana_2020",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Botswana  10 Pula 2020 P-W36-2020(2)",
+      "country": "Botswana",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "10 Pula",
+      "material": "Polymer",
+      "description": "Botswana is a landlocked parliamentary republic in Southern Africa—roughly the size of Texas (581,730 sq km / 224,610 sq mi)—known for its stable democracy, diamond wealth, and vast wildlife reserves. Its capital and largest city is Gaborone, the currency is the Botswana Pula (BWP), and its official/national languages are English and Setswana",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "building-theme",
+        "arms-theme",
+        "animal-theme",
+        "botswana",
+        "africa",
+        "zebra",
+        "president-mokgweetsi-eric-keabetswe-masisi",
+        "parliament-building"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "arms-theme",
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/polymer_botswana_2020.jpg",
+      "images": [
+        "assets/images/currency/polymer_botswana_2020.jpg",
+        "assets/images/currency/polymer_botswana_2020_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_botswana_2020.jpg",
+      "tone": [
+        81,
+        10,
+        "#aaba8d",
+        2.074
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_west-african-states_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "West African States 1000 Francs CFA 2019 P-415D",
+      "country": "West African States",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "1000 Francs CFA",
+      "material": "Paper",
+      "description": "West Africa generally consists of 16 sovereign states under the United Nations geoscheme, covering roughly 6,142,700 km² (2,371,700 sq mi) and an estimated 468 million people in 2025.\n\n16 UN-Defined Countries\n\n• Benin\n• Burkina Faso\n• Cape Verde (Cabo Verde)\n• Côte d'Ivoire (Ivory Coast)\n• The Gambia\n• Ghana\n• Guinea\n• Guinea-Bissau\n• Liberia\n• Mali\n• Mauritania (sometimes grouped with North Africa / the Maghreb)\n• Niger\n• Nigeria\n• Senegal\n• Sierra Leone\n• Togo",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "aquatic-theme",
+        "map-theme",
+        "west-african-states",
+        "africa",
+        "camels",
+        "catfish"
+      ],
+      "theme": [
+        "animal-theme",
+        "aquatic-theme",
+        "map-theme"
+      ],
+      "image": "assets/images/currency/note_west-african-states_2019.jpg",
+      "images": [
+        "assets/images/currency/note_west-african-states_2019.jpg",
+        "assets/images/currency/note_west-african-states_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_west-african-states_2019.jpg",
+      "tone": [
+        354,
+        25,
+        "#e09ca3",
+        1.931
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_west-african-states_2023",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "West African States 500 Francs CFA 2023  P-719K",
+      "country": "West African States",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "500 Francs CFA",
+      "material": "Paper",
+      "description": "West Africa generally consists of 16 sovereign states under the United Nations geoscheme, covering roughly 6,142,700 km² (2,371,700 sq mi) and an estimated 468 million people in 2025.\n\n16 UN-Defined Countries\n\n• Benin\n• Burkina Faso\n• Cape Verde (Cabo Verde)\n• Côte d'Ivoire (Ivory Coast)\n• The Gambia\n• Ghana\n• Guinea\n• Guinea-Bissau\n• Liberia\n• Mali\n• Mauritania (sometimes grouped with North Africa / the Maghreb)\n• Niger\n• Nigeria\n• Senegal\n• Sierra Leone\n• Togo",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "aquatic-theme",
+        "nature-theme",
+        "technology-theme",
+        "map-theme",
+        "west-african-states",
+        "africa",
+        "hippopotami",
+        "catfish"
+      ],
+      "theme": [
+        "animal-theme",
+        "aquatic-theme",
+        "nature-theme",
+        "technology-theme",
+        "map-theme"
+      ],
+      "image": "assets/images/currency/note_west-african-states_2023.jpg",
+      "images": [
+        "assets/images/currency/note_west-african-states_2023.jpg",
+        "assets/images/currency/note_west-african-states_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_west-african-states_2023.jpg",
+      "tone": [
+        30,
+        27,
+        "#e4be97",
+        1.918
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_burundi_2011",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Burundi 100 Francs 2011 P-44b",
+      "country": "Burundi",
+      "continent": "Africa",
+      "year": 2011,
+      "denomination": "100 Francs",
+      "material": "Paper",
+      "description": "Burundi is a small, landlocked country in east-central Africa—roughly the size of Maryland (27,834 sq km)—with a population of about 14 million. It has Gitega as its political capital and Bujumbura as its economic capital and largest city, uses the Burundian franc (BIF), and is bordered by Rwanda, Tanzania, and the Democratic Republic of the Congo.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "history-theme",
+        "burundi",
+        "africa",
+        "prince-rwagasore"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_burundi_2011.jpg",
+      "images": [
+        "assets/images/currency/note_burundi_2011.jpg",
+        "assets/images/currency/note_burundi_2011_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_burundi_2011.jpg",
+      "tone": [
+        32,
+        10,
+        "#d8bfa2",
+        1.931
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_burundi_2002",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Burundi 1000 Francs 2021 P-51",
+      "country": "Burundi",
+      "continent": "Africa",
+      "year": 2002,
+      "denomination": "1000 Francs",
+      "material": "Paper",
+      "description": "Burundi is a small, landlocked country in east-central Africa—roughly the size of Maryland (27,834 sq km)—with a population of about 14 million. It has Gitega as its political capital and Bujumbura as its economic capital and largest city, uses the Burundian franc (BIF), and is bordered by Rwanda, Tanzania, and the Democratic Republic of the Congo.",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "aquatic-theme",
+        "animal-theme",
+        "tree-theme",
+        "map-theme",
+        "burundi",
+        "africa",
+        "bird-arms-flag-cattle",
+        "banana-trees",
+        "outline-of-burundi"
+      ],
+      "theme": [
+        "bird-theme",
+        "aquatic-theme",
+        "animal-theme",
+        "tree-theme",
+        "map-theme"
+      ],
+      "image": "assets/images/currency/note_burundi_2002.jpg",
+      "images": [
+        "assets/images/currency/note_burundi_2002.jpg",
+        "assets/images/currency/note_burundi_2002_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_burundi_2002.jpg",
+      "tone": [
+        123,
+        16,
+        "#a0c9a2",
+        2.007
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "polymer_cape-verde_2014",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Cape Verde 200 Escudos 2014 P-71",
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "year": 2014,
+      "denomination": "200 Escudos",
+      "material": "Polymer",
+      "description": "Cabo Verde (also known as Cape Verde) is a West African island country of 10 volcanic islands in the Atlantic Ocean—about 570 km (350 mi) off Senegal—with Praia as its capital, Portuguese as its official language, and the Cape Verdean escudo as its currency.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "mountain-theme",
+        "cape-verde",
+        "africa",
+        "pico-do-fogo",
+        "henrique-teixeira-de-sousa"
+      ],
+      "theme": [
+        "person-theme",
+        "mountain-theme"
+      ],
+      "image": "assets/images/currency/polymer_cape-verde_2014.jpg",
+      "images": [
+        "assets/images/currency/polymer_cape-verde_2014.jpg",
+        "assets/images/currency/polymer_cape-verde_2014_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_cape-verde_2014.jpg",
+      "tone": [
+        11,
+        22,
+        "#cf9386",
+        2.007
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_comoros_2006",
+      "type": "currency",
+      "subtype": "hybrid",
+      "title": "Comoros 500 Francs 2006  P-15",
+      "country": "Comoros",
+      "continent": "Africa",
+      "year": 2006,
+      "denomination": "500 Francs",
+      "material": "Hybrid",
+      "description": "The Union of the Comoros is a volcanic island nation in the northern Mozambique Channel of the Indian Ocean, between Madagascar and southeastern Africa, with its capital at Moroni. Pronounced roughly koh-MOR-ohs (or kuh-MOR-ohs), it is one of Africa's smallest countries and is governed as a unitary presidential republic under President Azali Assoumani",
+      "tags": [
+        "hybrid-currency",
+        "animal-theme",
+        "flora-theme",
+        "comoros",
+        "africa",
+        "lemur",
+        "orchid"
+      ],
+      "theme": [
+        "animal-theme",
+        "flora-theme"
+      ],
+      "image": "assets/images/currency/note_comoros_2006.jpg",
+      "images": [
+        "assets/images/currency/note_comoros_2006.jpg",
+        "assets/images/currency/note_comoros_2006_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_comoros_2006.jpg",
+      "tone": [
+        4,
+        23,
+        "#cd7c76",
+        1.818
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_comoros_2005",
+      "type": "currency",
+      "subtype": "hybrid",
+      "title": "Comoros 1000 Francs 2005 P-16",
+      "country": "Comoros",
+      "continent": "Africa",
+      "year": 2005,
+      "denomination": "1000 Francs",
+      "material": "Hybrid",
+      "description": "The Union of the Comoros is a volcanic island nation in the northern Mozambique Channel of the Indian Ocean, between Madagascar and southeastern Africa, with its capital at Moroni. Pronounced roughly koh-MOR-ohs (or kuh-MOR-ohs), it is one of Africa's smallest countries and is governed as a unitary presidential republic under President Azali Assoumani",
+      "tags": [
+        "hybrid-currency",
+        "aquatic-theme",
+        "comoros",
+        "africa",
+        "coelacanth",
+        "canoe"
+      ],
+      "theme": [
+        "aquatic-theme"
+      ],
+      "image": "assets/images/currency/note_comoros_2005.jpg",
+      "images": [
+        "assets/images/currency/note_comoros_2005.jpg",
+        "assets/images/currency/note_comoros_2005_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_comoros_2005.jpg",
+      "tone": [
+        213,
+        16,
+        "#81a1c8",
+        1.911
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_congo-kinshasa_1997",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Democratic Republic of the Congo 1997 10 Centimes P-82a",
+      "country": "Congo (Kinshasa)",
+      "continent": "Africa",
+      "year": 1997,
+      "denomination": "10 Centimes",
+      "material": "Paper",
+      "description": "The Democratic Republic of the Congo (DRC)—also called DR Congo or Congo-Kinshasa—is the largest country in Sub-Saharan Africa by area (about 2.35 million km²) and the second-largest in Africa, with its capital at Kinshasa.",
+      "tags": [
+        "paper-currency",
+        "history-theme",
+        "congo-kinshasa",
+        "africa",
+        "pende-mask",
+        "pende-dancers"
+      ],
+      "theme": [
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_congo-kinshasa_1997.jpg",
+      "images": [
+        "assets/images/currency/note_congo-kinshasa_1997.jpg",
+        "assets/images/currency/note_congo-kinshasa_1997_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_congo-kinshasa_1997.jpg",
+      "tone": [
+        355,
+        17,
+        "#c88b90",
+        1.713
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_congo-kinshasa_2003",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Democratic Republic of Congo 2003 10 Francs P-93",
+      "country": "Congo (Kinshasa)",
+      "continent": "Africa",
+      "year": 2003,
+      "denomination": "10 Francs",
+      "material": "Paper",
+      "description": "The Democratic Republic of the Congo (DRC)—also called DR Congo or Congo-Kinshasa—is the largest country in Sub-Saharan Africa by area (about 2.35 million km²) and the second-largest in Africa, with its capital at Kinshasa.",
+      "tags": [
+        "paper-currency",
+        "history-theme",
+        "congo-kinshasa",
+        "africa",
+        "luba-carving-\"tête-à-tête\""
+      ],
+      "theme": [
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_congo-kinshasa_2003.jpg",
+      "images": [
+        "assets/images/currency/note_congo-kinshasa_2003.jpg",
+        "assets/images/currency/note_congo-kinshasa_2003_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_congo-kinshasa_2003.jpg",
+      "tone": [
+        13,
+        16,
+        "#dba394",
+        2.146
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_congo-kinshasa_1997_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Democratic Republic of Congo 20 Francs 1997 P-88",
+      "country": "Congo (Kinshasa)",
+      "continent": "Africa",
+      "year": 1997,
+      "denomination": "20 Francs",
+      "material": "Paper",
+      "description": "The Democratic Republic of the Congo (DRC)—also called DR Congo or Congo-Kinshasa—is the largest country in Sub-Saharan Africa by area (about 2.35 million km²) and the second-largest in Africa, with its capital at Kinshasa.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "congo-kinshasa",
+        "africa",
+        "lion",
+        "kundelongu-park"
+      ],
+      "theme": [
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/note_congo-kinshasa_1997_2.jpg",
+      "images": [
+        "assets/images/currency/note_congo-kinshasa_1997_2.jpg",
+        "assets/images/currency/note_congo-kinshasa_1997_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_congo-kinshasa_1997_2.jpg",
+      "tone": [
+        5,
+        14,
+        "#c4857f",
+        2.231
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_congo-kinshasa_2013",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Democratic Republic of Congo 50 Francs 2013 P-97A2",
+      "country": "Congo (Kinshasa)",
+      "continent": "Africa",
+      "year": 2013,
+      "denomination": "50 Francs",
+      "material": "Paper",
+      "description": "The Democratic Republic of the Congo (DRC)—also called DR Congo or Congo-Kinshasa—is the largest country in Sub-Saharan Africa by area (about 2.35 million km²) and the second-largest in Africa, with its capital at Kinshasa.",
+      "tags": [
+        "paper-currency",
+        "agriculture-theme",
+        "nature-theme",
+        "congo-kinshasa",
+        "africa",
+        "tshokwe-mask-\"mwana-pwo\"",
+        "fishers"
+      ],
+      "theme": [
+        "agriculture-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_congo-kinshasa_2013.jpg",
+      "images": [
+        "assets/images/currency/note_congo-kinshasa_2013.jpg",
+        "assets/images/currency/note_congo-kinshasa_2013_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_congo-kinshasa_2013.jpg",
+      "tone": [
+        3,
+        14,
+        "#cba4a2",
+        2.179
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_congo-kinshasa_2007",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Democratic Republic of the Congo 100 Francs 2007 P-98a",
+      "country": "Congo (Kinshasa)",
+      "continent": "Africa",
+      "year": 2007,
+      "denomination": "100 Francs",
+      "material": "Paper",
+      "description": "The Democratic Republic of the Congo (DRC)—also called DR Congo or Congo-Kinshasa—is the largest country in Sub-Saharan Africa by area (about 2.35 million km²) and the second-largest in Africa, with its capital at Kinshasa.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "technology-theme",
+        "congo-kinshasa",
+        "africa",
+        "elephant",
+        "\"inga-ii\"-hydroelectric-dam"
+      ],
+      "theme": [
+        "animal-theme",
+        "technology-theme"
+      ],
+      "image": "assets/images/currency/note_congo-kinshasa_2007.jpg",
+      "images": [
+        "assets/images/currency/note_congo-kinshasa_2007.jpg",
+        "assets/images/currency/note_congo-kinshasa_2007_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_congo-kinshasa_2007.jpg",
+      "tone": [
+        201,
+        8,
+        "#b0c1ca",
+        2.171
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_congo-kinshasa_2013_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Democratic Republic of the Congo 1000 Francs 2013 P-101b",
+      "country": "Congo (Kinshasa)",
+      "continent": "Africa",
+      "year": 2013,
+      "denomination": "1000 Francs",
+      "material": "Paper",
+      "description": "The Democratic Republic of the Congo (DRC)—also called DR Congo or Congo-Kinshasa—is the largest country in Sub-Saharan Africa by area (about 2.35 million km²) and the second-largest in Africa, with its capital at Kinshasa.",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "congo-kinshasa",
+        "africa",
+        "parrot",
+        "yellow-corn",
+        "okapi",
+        "kanioka-box"
+      ],
+      "theme": [
+        "bird-theme"
+      ],
+      "image": "assets/images/currency/note_congo-kinshasa_2013_2.jpg",
+      "images": [
+        "assets/images/currency/note_congo-kinshasa_2013_2.jpg",
+        "assets/images/currency/note_congo-kinshasa_2013_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_congo-kinshasa_2013_2.jpg",
+      "tone": [
+        85,
+        15,
+        "#b1c793",
+        2
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_djibouti_2017",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Djibouti 40 Francs 2017 P-46(1)",
+      "country": "Djibouti",
+      "continent": "Africa",
+      "year": 2017,
+      "denomination": "40 Francs",
+      "material": "Paper",
+      "description": "Djibouti is a small, strategically located country in the Horn of Africa—bordered by Eritrea, Ethiopia, and Somalia along the Red Sea and Gulf of Aden—with a population of roughly 1.07 million (2024 census) and Djibouti City as its capital.",
+      "tags": [
+        "paper-currency",
+        "aquatic-theme",
+        "transport-theme",
+        "djibouti",
+        "africa",
+        "shark",
+        "coral",
+        "port-of-djibouti"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "transport-theme"
+      ],
+      "image": "assets/images/currency/note_djibouti_2017.jpg",
+      "images": [
+        "assets/images/currency/note_djibouti_2017.jpg",
+        "assets/images/currency/note_djibouti_2017_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_djibouti_2017.jpg",
+      "tone": [
+        201,
+        8,
+        "#829ba8",
+        2.213
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "polymer_egypt_2023",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Egypt 10 Pound 2023 P-W81(1)",
+      "country": "Egypt",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "10 Pound",
+      "material": "Polymer",
+      "description": "Egypt (officially the Arab Republic of Egypt) is a transcontinental country spanning northeastern Africa and the Sinai Peninsula in Western Asia, with Cairo as its capital and largest city.",
+      "tags": [
+        "polymer-currency",
+        "building-theme",
+        "monument-theme",
+        "history-theme",
+        "desert-theme",
+        "egypt",
+        "africa",
+        "al-fatah-al-aleem-mosque",
+        "pyramid",
+        "queen-hatshepsut",
+        "cairo"
+      ],
+      "theme": [
+        "building-theme",
+        "monument-theme",
+        "history-theme",
+        "desert-theme"
+      ],
+      "image": "assets/images/currency/polymer_egypt_2023.jpg",
+      "images": [
+        "assets/images/currency/polymer_egypt_2023.jpg",
+        "assets/images/currency/polymer_egypt_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_egypt_2023.jpg",
+      "tone": [
+        24,
+        12,
+        "#b99074",
+        1.938
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "polymer_egypt_2023_2",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Egypt 20 Pound 2023 P-W82",
+      "country": "Egypt",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "20 Pound",
+      "material": "Polymer",
+      "description": "Egypt (officially the Arab Republic of Egypt) is a transcontinental country spanning northeastern Africa and the Sinai Peninsula in Western Asia, with Cairo as its capital and largest city.",
+      "tags": [
+        "polymer-currency",
+        "building-theme",
+        "history-theme",
+        "monument-theme",
+        "desert-theme",
+        "egypt",
+        "africa",
+        "mohammed-ali-mosque",
+        "pyramid",
+        "statue-of-goddess-isis",
+        "war-chariot",
+        "cairo"
+      ],
+      "theme": [
+        "building-theme",
+        "history-theme",
+        "monument-theme",
+        "desert-theme"
+      ],
+      "image": "assets/images/currency/polymer_egypt_2023_2.jpg",
+      "images": [
+        "assets/images/currency/polymer_egypt_2023_2.jpg",
+        "assets/images/currency/polymer_egypt_2023_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_egypt_2023_2.jpg",
+      "tone": [
+        176,
+        7,
+        "#90afad",
+        1.979
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_egypt_2016",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Egypt 20 Pound 2016 P-74a",
+      "country": "Egypt",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "20 Pound",
+      "material": "Paper",
+      "description": "Egypt (officially the Arab Republic of Egypt) is a transcontinental country spanning northeastern Africa and the Sinai Peninsula in Western Asia, with Cairo as its capital and largest city.",
+      "tags": [
+        "paper-currency",
+        "history-theme",
+        "desert-theme",
+        "monument-theme",
+        "egypt",
+        "africa",
+        "mohammed-ali-mosque",
+        "cairo",
+        "war-chariot",
+        "frieze-from-chapel-of-sesostris-i"
+      ],
+      "theme": [
+        "history-theme",
+        "desert-theme",
+        "monument-theme"
+      ],
+      "image": "assets/images/currency/note_egypt_2016.jpg",
+      "images": [
+        "assets/images/currency/note_egypt_2016.jpg",
+        "assets/images/currency/note_egypt_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_egypt_2016.jpg",
+      "tone": [
+        36,
+        7,
+        "#e8d6bb",
+        2.24
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_egypt_2017",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Egypt 50 Piastres 2017 P-70a",
+      "country": "Egypt",
+      "continent": "Africa",
+      "year": 2017,
+      "denomination": "50 Piastres",
+      "material": "Paper",
+      "description": "Egypt (officially the Arab Republic of Egypt) is a transcontinental country spanning northeastern Africa and the Sinai Peninsula in Western Asia, with Cairo as its capital and largest city.",
+      "tags": [
+        "paper-currency",
+        "history-theme",
+        "building-theme",
+        "desert-theme",
+        "egypt",
+        "africa",
+        "al-azhar-mosque",
+        "cairo",
+        "ramses-ii",
+        "frieze"
+      ],
+      "theme": [
+        "history-theme",
+        "building-theme",
+        "desert-theme"
+      ],
+      "image": "assets/images/currency/note_egypt_2017.jpg",
+      "images": [
+        "assets/images/currency/note_egypt_2017.jpg",
+        "assets/images/currency/note_egypt_2017_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_egypt_2017.jpg",
+      "tone": [
+        50,
+        7,
+        "#d4ceb0",
+        1.931
+      ],
+      "addedOn": "2027-01-01"
     }
   ]
 }
