@@ -26,7 +26,7 @@
       Added: i.addedOn && new Date(i.addedOn + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) };
     $('v-facts').innerHTML = Object.entries(facts).filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
     $('v-desc').textContent = i.description || ''; $('v-desc').hidden = !i.description;
-    const known = new Set([...(i.theme || []), PVC.slug(i.country), PVC.slug(i.continent), 'coin', 'paper-currency', 'polymer-currency']);
+    const known = new Set([...(i.theme || []), PVC.slug(i.country), PVC.slug(i.continent), 'coin', 'bimetal-coin', 'paper-currency', 'polymer-currency', 'hybrid-currency']);
     const extra = (i.tags || []).filter(t => !known.has(t));
     $('v-tags').textContent = extra.length ? 'Tagged ' + extra.join(', ') : ''; $('v-tags').hidden = !extra.length;
     $('v-photos').hidden = photos.length < 2;

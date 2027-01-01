@@ -38,8 +38,13 @@ window.PVCollection = window.PVCollection || {};
     return `<dl class="stats">${rows.map(([k, n]) => `<div><dt>${k}</dt><dd>${n}</dd></div>`).join('')}</dl>`;
   };
 
-  PVC.TYPES = { coin: 'Coin', paper: 'Paper note', polymer: 'Polymer note' };
-  PVC.typeOf = i => i.type === 'coin' ? 'coin' : i.subtype === 'polymer' ? 'polymer' : 'paper';
+  PVC.TYPES = { coin: 'Coin', bimetal: 'Bimetal coin', paper: 'Paper note', polymer: 'Polymer note', hybrid: 'Hybrid note' };
+  PVC.isCoinType = t => t === 'coin' || t === 'bimetal';
+  // Entries whose title, material or tags say bimetal or hybrid count as those types, even if added before the types existed.
+  // tools/make_item_pages.py follows the same rule.
+  const says = (i, re) => re.test([i.title, i.material, ...(i.tags || [])].join(' '));
+  PVC.typeOf = i => i.type === 'coin' ? (i.subtype === 'bimetal' || says(i, /\bbi-?metal/i) ? 'bimetal' : 'coin')
+    : i.subtype === 'hybrid' || says(i, /\bhybrid/i) ? 'hybrid' : i.subtype === 'polymer' ? 'polymer' : 'paper';
 
   PVC.esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   PVC.slug = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

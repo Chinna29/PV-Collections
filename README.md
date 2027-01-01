@@ -21,6 +21,10 @@ Double-click `Run.bat`, then open <http://localhost:8000>. Admin is at <http://l
 
 The site updates about a minute after the push. "Manage collection" shows only on your computer. On the public site, `admin.html` sends visitors to the gallery.
 
+## Types
+
+Coin, bimetal coin, paper, polymer and hybrid (paper and polymer together). An item also counts as bimetal or hybrid when its title, material or tags say so. Bimetal coins are included under All coins, and hybrid notes under All banknotes.
+
 ## Share an item
 
 Open any coin or note and press **Share**. The caption is written for you and can be changed first.

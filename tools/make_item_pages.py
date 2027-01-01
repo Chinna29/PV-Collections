@@ -9,7 +9,7 @@ covered without doing anything. The pages are published, not saved in the repo.
 
 Usage: python tools/make_item_pages.py [site address] [output folder]
 """
-import json, os, shutil, sys
+import json, os, re, shutil, sys
 from concurrent.futures import ThreadPoolExecutor
 from html import escape
 from pathlib import Path
@@ -19,13 +19,22 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ((sys.argv[1] if len(sys.argv) > 1 else '') or 'https://creatorsputy.art').rstrip('/').replace('http://', 'https://')
 OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / 'item'
 WIDTH, HEIGHT, EDGE, GAP = 1200, 630, 36, 24
-TYPES = {'coin': 'Coin', 'paper': 'Paper note', 'polymer': 'Polymer note'}
+TYPES = {'coin': 'Coin', 'bimetal': 'Bimetal coin', 'paper': 'Paper note', 'polymer': 'Polymer note', 'hybrid': 'Hybrid note'}
 
 try:
     from PIL import Image, ImageOps
 except ImportError:
     Image = None
     print('::warning::Pillow is not installed, so previews use the small photos as they are.')
+
+
+def type_of(item):
+    """The same rule as typeOf in assets/js/data.js."""
+    words = ' '.join(str(x) for x in (item.get('title'), item.get('material'), *(item.get('tags') or [])))
+    sub = item.get('subtype')
+    if item.get('type') == 'coin':
+        return 'bimetal' if sub == 'bimetal' or re.search(r'\bbi-?metal', words, re.I) else 'coin'
+    return 'hybrid' if sub == 'hybrid' or re.search(r'\bhybrid', words, re.I) else 'polymer' if sub == 'polymer' else 'paper'
 
 
 def photos(item):
@@ -78,7 +87,7 @@ def picture(item, tone, target):
 def page(item, countries, size):
     ident = quote(item['id'], safe='')
     title, country = item.get('title') or item['id'], item.get('country') or ''
-    kind = TYPES['coin' if item.get('type') == 'coin' else 'polymer' if item.get('subtype') == 'polymer' else 'paper']
+    kind = TYPES[type_of(item)]
     about = ', '.join(str(x) for x in (kind, '' if country.lower() in title.lower() else country, item.get('year')) if x)
     about += f'. From PV Collection: coins and banknotes from {countries} countries.'
     t, d, url = escape(title), escape(about), f'{SITE}/item/{ident}.html'

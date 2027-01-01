@@ -25,12 +25,12 @@
       const r = PVC.resolveCountry(_q); _place = ['alias', 'spelling', 'exact'].includes(r.how) ? r.name : '';
     }
     if (_place && i.country === _place) return true;
-    const hay = i._hay || (i._hay = PVC.norm([i.title, i.country, i.continent, i.year, i.denomination, i.material, i.description, ...(i.theme || []).map(t => PVC.theme(t).name), ...(i.tags || [])].join(' ')));
+    const hay = i._hay || (i._hay = PVC.norm([i.title, i.country, i.continent, i.year, i.denomination, i.material, PVC.TYPES[PVC.typeOf(i)], i.description, ...(i.theme || []).map(t => PVC.theme(t).name), ...(i.tags || [])].join(' ')));
     return _words.every(w => hay.includes(w));
   }
   const TESTS = {
     continent: (i, v) => i.continent === v, country: (i, v) => i.country === v, theme: (i, v) => (i.theme || []).includes(v),
-    type: (i, v) => v === 'note' ? i.type !== 'coin' : PVC.typeOf(i) === v, q: i => found(i), colour: (i, v) => PVC.colourGroup(i) === v
+    type: (i, v) => v === 'note' ? i.type !== 'coin' : v === 'coin' ? i.type === 'coin' : PVC.typeOf(i) === v, q: i => found(i), colour: (i, v) => PVC.colourGroup(i) === v
   };
   const passes = (i, skip) => Object.keys(TESTS).every(k => k === skip || !C.state[k].trim() || TESTS[k](i, C.state[k]));
   C.SORTS = {
@@ -47,7 +47,7 @@
   C.about = function (list) {
     const s = C.state, bits = [];
     if (s.theme) bits.push(PVC.theme(s.theme).name);
-    if (s.type) bits.push({ coin: 'Coins', note: 'Banknotes', paper: 'Paper notes', polymer: 'Polymer notes' }[s.type]);
+    if (s.type) bits.push({ coin: 'Coins', bimetal: 'Bimetal coins', note: 'Banknotes', paper: 'Paper notes', polymer: 'Polymer notes', hybrid: 'Hybrid notes' }[s.type]);
     const where = s.country || s.continent;
     const title = s.q.trim() ? `Results for “${s.q.trim()}”` : bits.length ? bits.join(', ') + (where ? ` from ${where}` : '') : where || (s.view === 'countries' ? 'Countries' : 'Everything');
     return { title, flag: s.country && !s.q ? PVC.flag(s.country) : '', sum: C.amounts(list), text: s.country && !s.q && !bits.length ? PVC.generalDescription(s.country) : '' };
@@ -60,7 +60,8 @@
       continent: () => count('continent', PVC.CONTINENTS.map(c => [c, c])),
       country: () => count('country', [...new Set(C.items.map(i => i.country))].sort((a, b) => a.localeCompare(b)).map(c => [c, c])),
       theme: () => count('theme', [...new Set(C.items.flatMap(i => i.theme || []))].map(k => [k, PVC.theme(k).icon + ' ' + PVC.theme(k).name, PVC.theme(k).name]).sort((a, b) => a[2].localeCompare(b[2]))),
-      type: () => [['coin', 'Coins'], ['note', 'All banknotes'], ['paper', 'Paper notes'], ['polymer', 'Polymer notes']],
+      type: () => [['coin', 'All coins'], ['bimetal', 'Bimetal coins'], ['note', 'All banknotes'], ['paper', 'Paper notes'], ['polymer', 'Polymer notes'], ['hybrid', 'Hybrid notes']]
+        .map(([v, t]) => [v, `${t} (${C.items.filter(i => passes(i, 'type') && TESTS.type(i, v)).length})`]),
       sort: () => Object.entries(C.SORTS).map(([k, v]) => [k, v[0]])
     };
     const NAME = { continent: ['Continent', 'All continents'], country: ['Country', 'All countries'], theme: ['Theme', 'All themes'], type: ['Type', 'Coins and notes'], sort: ['Sort by', ''] };

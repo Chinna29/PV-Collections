@@ -153,7 +153,7 @@
   }
   function suggestMaterial() {
     const t = type();
-    fill('material', t === 'paper' ? 'Paper' : t === 'polymer' ? 'Polymer' : '');
+    fill('material', { paper: 'Paper', polymer: 'Polymer', hybrid: 'Hybrid', bimetal: 'Bimetal' }[t] || '');
     $('materials').innerHTML = [...new Set(items.filter(i => PVC.typeOf(i) === t).map(i => i.material).filter(Boolean))].sort().map(m => `<option value="${esc(m)}">`).join('');
   }
   const type = () => $('type').value;
@@ -255,7 +255,7 @@
     FIELDS.forEach(f => { $(f).value = item[f] ?? ''; });
     settled = item.country; asTyped = !!item.countryAsTyped;
     themes = new Set(item.theme || []);
-    const made = new Set([...(item.theme || []), PVC.slug(item.country), PVC.slug(item.continent), 'coin', 'paper-currency', 'polymer-currency']);
+    const made = new Set([...(item.theme || []), PVC.slug(item.country), PVC.slug(item.continent), 'coin', 'bimetal-coin', 'paper-currency', 'polymer-currency', 'hybrid-currency']);
     tags = (item.tags || []).filter(t => !made.has(t));
     $('form-title').textContent = 'Edit ' + item.title; $('submit').textContent = 'Save changes'; $('clear').textContent = 'Cancel'; $('keep-wrap').hidden = true;
     renderTags(); renderThemes(); renderPhotos(); fillFromCountry(); suggestMaterial();
@@ -353,7 +353,7 @@
     settleCountry(); takeTag(); clearErrors();
     const v = Object.fromEntries(FIELDS.map(f => [f, $(f).value.trim()])), t = type();
     const year = v.year ? parseInt(v.year, 10) : null;
-    if (!t) error('type', 'Choose coin, paper or polymer.');
+    if (!t) error('type', 'Choose the type of coin or note.');
     if (!v.country) error('country', 'Enter the country.');
     if (!v.continent) error('continent', 'Choose the continent.');
     if (!v.title) error('title', 'Enter a title.');
@@ -363,8 +363,8 @@
 
     busy = true; $('submit').disabled = true;
     try {
-      const old = editing, dir = t === 'coin' ? 'coins' : 'currency';
-      const prefix = t === 'coin' ? 'coin' : t === 'polymer' ? 'polymer' : 'note';
+      const old = editing, coin = PVC.isCoinType(t), dir = coin ? 'coins' : 'currency';
+      const prefix = coin ? 'coin' : t === 'polymer' ? 'polymer' : 'note';
       const base = `${prefix}_${PVC.slug(v.country)}_${year || 'undated'}`;
       const id = old ? old.id : PVC.freeId(base);
       // New photos never land on a file another entry is using.
@@ -375,9 +375,9 @@
       if (photos.length) { const small = await shrink(photos[0]); tone = shrink.tone; if (small) { thumb = `assets/images/thumbs/${file}.jpg`; files.push({ path: thumb, blob: small }); } }
 
       const entry = {
-        id, type: t === 'coin' ? 'coin' : 'currency', subtype: t, title: v.title, country: v.country, continent: v.continent, year,
+        id, type: coin ? 'coin' : 'currency', subtype: t, title: v.title, country: v.country, continent: v.continent, year,
         denomination: v.denomination || undefined, material: v.material || undefined, description: v.description || undefined,
-        tags: [...new Set([t === 'coin' ? 'coin' : t + '-currency', ...themes, PVC.slug(v.country), PVC.slug(v.continent), ...tags])].filter(Boolean),
+        tags: [...new Set([coin ? 'coin' : t + '-currency', t === 'bimetal' && 'bimetal-coin', ...themes, PVC.slug(v.country), PVC.slug(v.continent), ...tags])].filter(Boolean),
         theme: [...themes],
         image: photos.length ? paths[0] : old?.image, images: photos.length ? (paths.length > 1 ? paths : undefined) : old?.images,
         thumbnail: photos.length ? thumb : old?.thumbnail, tone,

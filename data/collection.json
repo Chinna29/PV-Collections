@@ -2,7 +2,7 @@
   "meta": {
     "title": "PV Collection",
     "description": "A personal coin and currency collection spanning the world",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "version": "1.0.0"
   },
   "items": [
@@ -10431,6 +10431,120 @@
         1.603
       ],
       "addedOn": "2026-12-31"
+    },
+    {
+      "id": "note_algeria_1992",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Algeria  100 Dinars 1992 P-137(1)",
+      "country": "Algeria",
+      "continent": "Africa",
+      "year": 1992,
+      "denomination": "100 Dinars",
+      "material": "Paper",
+      "description": "Algeria (officially the People's Democratic Republic of Algeria) is the largest country in Africa and the 10th largest globally by land area (2,381,741 km²), with its capital at Algiers and an estimated population of roughly 48.5 million.",
+      "tags": [
+        "paper-currency",
+        "aquatic-theme",
+        "algeria",
+        "africa",
+        "ancient-galley",
+        "battle-of-el-harrrach"
+      ],
+      "theme": [
+        "aquatic-theme"
+      ],
+      "image": "assets/images/currency/note_algeria_1992.jpg",
+      "images": [
+        "assets/images/currency/note_algeria_1992.jpg",
+        "assets/images/currency/note_algeria_1992_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_algeria_1992.jpg",
+      "tone": [
+        201,
+        16,
+        "#a9c9da",
+        1.848
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_angola_2012",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Angola 5 Kwanzas 2012 P-151A",
+      "country": "Angola",
+      "continent": "Africa",
+      "year": 2012,
+      "denomination": "5 Kwanzas",
+      "material": "Paper",
+      "description": "Angola is a Southern African nation whose varied terrain encompasses tropical Atlantic beaches, a labyrinthine system of rivers and Sub-Saharan desert that extends across the border into Namibia. The country's colonial history is reflected in its Portuguese-influenced cuisine and its landmarks including Fortaleza de São Miguel, a fortress built by the Portuguese in 1576 to defend the capital, Luanda.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "person-theme",
+        "river-theme",
+        "angola",
+        "africa",
+        "ruacana-waterfall",
+        "dr.-antónio-agostinho-neto-&-josé-eduardo-dos-santos"
+      ],
+      "theme": [
+        "nature-theme",
+        "person-theme",
+        "river-theme"
+      ],
+      "image": "assets/images/currency/note_angola_2012.jpg",
+      "images": [
+        "assets/images/currency/note_angola_2012.jpg",
+        "assets/images/currency/note_angola_2012_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_angola_2012.jpg",
+      "tone": [
+        17,
+        4,
+        "#bca69d",
+        2.196
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "polymer_angola_2024",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Angola  500 Kwanzas 2024 P-W161",
+      "country": "Angola",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "500 Kwanzas",
+      "material": "Polymer",
+      "description": "Angola is a Southern African nation whose varied terrain encompasses tropical Atlantic beaches, a labyrinthine system of rivers and Sub-Saharan desert that extends across the border into Namibia. The country's colonial history is reflected in its Portuguese-influenced cuisine and its landmarks including Fortaleza de São Miguel, a fortress built by the Portuguese in 1576 to defend the capital, Luanda.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "mountain-theme",
+        "angola",
+        "africa",
+        "gap-of-tundavala-huila",
+        "dr.-antónio-agostinho-neto"
+      ],
+      "theme": [
+        "person-theme",
+        "mountain-theme"
+      ],
+      "image": "assets/images/currency/polymer_angola_2024.jpg",
+      "images": [
+        "assets/images/currency/polymer_angola_2024.jpg",
+        "assets/images/currency/polymer_angola_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_angola_2024.jpg",
+      "tone": [
+        28,
+        12,
+        "#c3a082",
+        1.931
+      ],
+      "addedOn": "2027-01-01"
     }
   ]
 }
