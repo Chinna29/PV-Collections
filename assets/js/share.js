@@ -1,4 +1,4 @@
-/* PV Collection: sharing one item to WhatsApp, Instagram or any app on the phone, plus a link that opens it. */
+/* PV Collection: sharing one item to WhatsApp, Facebook, Instagram or any app on the phone, plus a link that opens it. */
 (function (PVC) {
   'use strict';
   const SITE = 'https://creatorsputy.art/';   // used for links while running on your own computer; change it if the domain changes
@@ -133,7 +133,7 @@
     if (!send.hidden && !canSend(f)) { send.hidden = true; insta.hidden = false; }
     send.disabled = insta.disabled = false;
     const img = $('s-photo'); URL.revokeObjectURL(img.src); img.src = URL.createObjectURL(f); img.hidden = false;
-    say(PVC.isLocal() ? 'The link opens this item on your public site once you have pushed it.' : send.hidden ? '' : 'Share photo opens your phone’s menu: choose Instagram, WhatsApp or another app.');
+    say(PVC.isLocal() ? 'The link opens this item on your public site once you have pushed it.' : send.hidden ? '' : 'Share photo opens your phone’s menu: choose Instagram, WhatsApp, Facebook or another app.');
   }
   const open = on => { $('v-share').hidden = !on; $('v-share-btn').setAttribute('aria-expanded', on); };
 
@@ -146,6 +146,7 @@
         <div class="share__to">
           <button type="button" class="btn" id="s-send">Share photo</button>
           <a class="btn" id="s-whats" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" id="s-face" target="_blank" rel="noopener">Facebook</a>
           <button type="button" class="btn" id="s-insta">Instagram</button>
           <button type="button" class="btn" id="s-copy">Copy link</button>
         </div>
@@ -159,10 +160,13 @@
       $('v-share-btn').addEventListener('click', () => {
         const on = $('v-share').hidden; open(on); if (!on) return;
         $('s-text').value = PVC.captionFor(item); whats(); prepare();
+        $('s-face').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(PVC.itemLink(item));
         $('v-share').scrollIntoView({ block: 'nearest' });
       });
       $('s-text').addEventListener('input', whats);
       $('s-text').addEventListener('keydown', e => e.stopPropagation());   // arrow keys move the cursor, not the photos
+      // Facebook builds the post from the link alone and lets no site fill in the text, so the caption is copied for pasting.
+      $('s-face').addEventListener('click', async () => { const i = item; if (await copy(caption()) && i === item) say('Caption copied. Paste it into your Facebook post.'); });
       $('s-send').addEventListener('click', sendPhoto);
       $('s-insta').addEventListener('click', forInstagram);
       $('s-copy').addEventListener('click', async () => { const link = PVC.itemLink(item); say(await copy(link) ? 'Link copied.' : `Copy this link: ${PVC.esc(link)}`); });

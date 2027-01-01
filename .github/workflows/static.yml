@@ -32,7 +32,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v5
+      # A page and preview picture for every item, so shared links show its photo.
+      # If this ever fails, the site is still published and the links still work.
+      - name: Make item pages
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet --break-system-packages pillow || true
+          python3 tools/make_item_pages.py "${{ steps.pages.outputs.base_url }}"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
