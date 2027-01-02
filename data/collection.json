@@ -2,7 +2,7 @@
   "meta": {
     "title": "PV Collection",
     "description": "A personal coin and currency collection spanning the world",
-    "lastUpdated": "2027-01-01",
+    "lastUpdated": "2027-01-02",
     "version": "1.0.0"
   },
   "items": [
@@ -11380,6 +11380,2174 @@
         1.931
       ],
       "addedOn": "2027-01-01"
+    },
+    {
+      "id": "note_eswatini_2024",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Eswatini 20 Emalangeni 2024 P-WB44",
+      "country": "Eswatini",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "20 Emalangeni",
+      "material": "Paper",
+      "description": "Eswatini (formerly Swaziland) is a small, landlocked monarchy in Southern Africa—roughly 17,364 sq km (6,704 sq mi) and bordered by South Africa and Mozambique—known for its diverse landscapes, royal traditions, and roughly 1.23 million residents.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "animal-theme",
+        "agriculture-theme",
+        "flora-theme",
+        "nature-theme",
+        "industry-theme",
+        "eswatini",
+        "africa",
+        "king-mswati-iii",
+        "flower",
+        "corn",
+        "zebu",
+        "refinery",
+        "pineapple"
+      ],
+      "theme": [
+        "person-theme",
+        "animal-theme",
+        "agriculture-theme",
+        "flora-theme",
+        "nature-theme",
+        "industry-theme"
+      ],
+      "image": "assets/images/currency/note_eswatini_2024.jpg",
+      "images": [
+        "assets/images/currency/note_eswatini_2024.jpg",
+        "assets/images/currency/note_eswatini_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_eswatini_2024.jpg",
+      "tone": [
+        41,
+        8,
+        "#ecdcb9",
+        2.113
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_eswatini_2015",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Eswatini (Swaziland) 10 Emalangeni 2015",
+      "country": "Eswatini",
+      "continent": "Africa",
+      "year": 2015,
+      "denomination": "10 Emalangeni",
+      "material": "Paper",
+      "description": "Eswatini (formerly Swaziland) is a small, landlocked monarchy in Southern Africa—roughly 17,364 sq km (6,704 sq mi) and bordered by South Africa and Mozambique—known for its diverse landscapes, royal traditions, and roughly 1.23 million residents.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "eswatini",
+        "africa",
+        "king-mswati-iii",
+        "princesses-at-the-ncwala"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_eswatini_2015.jpg",
+      "images": [
+        "assets/images/currency/note_eswatini_2015.jpg",
+        "assets/images/currency/note_eswatini_2015_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_eswatini_2015.jpg",
+      "tone": [
+        342,
+        11,
+        "#c8738d",
+        2.051
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_ethiopia_2020",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Ethiopia 10 Birr 2020 P-W55",
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "10 Birr",
+      "material": "Paper",
+      "description": "Ethiopia (Federal Democratic Republic of Ethiopia) is a landlocked country in the Horn of Africa—and Africa's second-most populous nation—known for its ancient history, highland landscapes, and role as a hub for Pan-African diplomacy.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "agriculture-theme",
+        "ethiopia",
+        "africa",
+        "camel",
+        "coffee-harvest",
+        "two-couples"
+      ],
+      "theme": [
+        "animal-theme",
+        "agriculture-theme"
+      ],
+      "image": "assets/images/currency/note_ethiopia_2020.jpg",
+      "images": [
+        "assets/images/currency/note_ethiopia_2020.jpg",
+        "assets/images/currency/note_ethiopia_2020_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_ethiopia_2020.jpg",
+      "tone": [
+        88,
+        24,
+        "#a4c57d",
+        2.121
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_ethiopia_2020_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Ethiopia 50 Birr 2020 P-W56",
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "50 Birr",
+      "material": "Paper",
+      "description": "Ethiopia (Federal Democratic Republic of Ethiopia) is a landlocked country in the Horn of Africa—and Africa's second-most populous nation—known for its ancient history, highland landscapes, and role as a hub for Pan-African diplomacy.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "road-theme",
+        "ethiopia",
+        "africa",
+        "factory",
+        "tractor"
+      ],
+      "theme": [
+        "building-theme",
+        "road-theme"
+      ],
+      "image": "assets/images/currency/note_ethiopia_2020_2.jpg",
+      "images": [
+        "assets/images/currency/note_ethiopia_2020_2.jpg",
+        "assets/images/currency/note_ethiopia_2020_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_ethiopia_2020_2.jpg",
+      "tone": [
+        2,
+        25,
+        "#d58d8a",
+        2.082
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_gambia_2023",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Gambia 50 Dalasis 2023",
+      "country": "Gambia",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "50 Dalasis",
+      "material": "Paper",
+      "description": "The Gambia is the smallest country on mainland Africa—a narrow strip hugging the Gambia River, surrounded on three sides by Senegal with about 80 km (50 mi) of Atlantic coastline. Its capital is Banjul (with Serekunda as the largest urban area), its official language is English, and its currency is the Gambian dalasi (GMD).",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "arms-theme",
+        "monument-theme",
+        "gambia",
+        "africa"
+      ],
+      "theme": [
+        "bird-theme",
+        "arms-theme",
+        "monument-theme"
+      ],
+      "image": "assets/images/currency/note_gambia_2023.jpg",
+      "images": [
+        "assets/images/currency/note_gambia_2023.jpg",
+        "assets/images/currency/note_gambia_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_gambia_2023.jpg",
+      "tone": [
+        294,
+        8,
+        "#a68aa9",
+        1.979
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_gambia_2014",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Gambia 20 Dalasis 2014",
+      "country": "Gambia",
+      "continent": "Africa",
+      "year": 2014,
+      "denomination": "20 Dalasis",
+      "material": "Polymer",
+      "description": "The Gambia is the smallest country on mainland Africa—a narrow strip hugging the Gambia River, surrounded on three sides by Senegal with about 80 km (50 mi) of Atlantic coastline. Its capital is Banjul (with Serekunda as the largest urban area), its official language is English, and its currency is the Gambian dalasi (GMD).",
+      "tags": [
+        "polymer-currency",
+        "bird-theme",
+        "person-theme",
+        "building-theme",
+        "gambia",
+        "africa",
+        "carmine-bee-eater",
+        "government-house",
+        "banjul"
+      ],
+      "theme": [
+        "bird-theme",
+        "person-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/polymer_gambia_2014.jpg",
+      "images": [
+        "assets/images/currency/polymer_gambia_2014.jpg",
+        "assets/images/currency/polymer_gambia_2014_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_gambia_2014.jpg",
+      "tone": [
+        81,
+        8,
+        "#a9b88e",
+        1.931
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_ghana_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Ghana 1 Cedi 2019 P-W45",
+      "country": "Ghana",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "1 Cedi",
+      "material": "Paper",
+      "description": "Ghana is a constitutional democracy on the Gulf of Guinea in West Africa—capital Accra, official language English, currency Ghanaian cedi (GHS), and roughly 35 million people across about 238,533 sq km. It's bordered by Côte d'Ivoire to the west, Burkina Faso to the north, Togo to the east, and the Atlantic Ocean to the south.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "history-theme",
+        "arms-theme",
+        "ghana",
+        "africa",
+        "akosombo-dam"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/currency/note_ghana_2019.jpg",
+      "images": [
+        "assets/images/currency/note_ghana_2019.jpg",
+        "assets/images/currency/note_ghana_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_ghana_2019.jpg",
+      "tone": [
+        354,
+        21,
+        "#ca747d",
+        2.113
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_ghana_2022",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Ghana 5 Cedis 2022 P-W46",
+      "country": "Ghana",
+      "continent": "Africa",
+      "year": 2022,
+      "denomination": "5 Cedis",
+      "material": "Paper",
+      "description": "Ghana is a constitutional democracy on the Gulf of Guinea in West Africa—capital Accra, official language English, currency Ghanaian cedi (GHS), and roughly 35 million people across about 238,533 sq km. It's bordered by Côte d'Ivoire to the west, Burkina Faso to the north, Togo to the east, and the Atlantic Ocean to the south.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "arms-theme",
+        "history-theme",
+        "building-theme",
+        "ghana",
+        "africa",
+        "university-of-ghana"
+      ],
+      "theme": [
+        "person-theme",
+        "arms-theme",
+        "history-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_ghana_2022.jpg",
+      "images": [
+        "assets/images/currency/note_ghana_2022.jpg",
+        "assets/images/currency/note_ghana_2022_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_ghana_2022.jpg",
+      "tone": [
+        208,
+        16,
+        "#86a6c2",
+        2.137
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_guinea_2015",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Guinea 100 Francs Guinéens 2015 P-A47",
+      "country": "Guinea",
+      "continent": "Africa",
+      "year": 2015,
+      "denomination": "100 Francs Guinéens",
+      "material": "Paper",
+      "description": "Guinea (the Republic of Guinea, often called Guinea-Conakry) is a West African nation of about 17.5 million people with its capital at Conakry, French as its primary official language, and the Guinean franc (GNF) as its currency.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "agriculture-theme",
+        "guinea",
+        "africa",
+        "banana-harvest"
+      ],
+      "theme": [
+        "person-theme",
+        "agriculture-theme"
+      ],
+      "image": "assets/images/currency/note_guinea_2015.jpg",
+      "images": [
+        "assets/images/currency/note_guinea_2015.jpg",
+        "assets/images/currency/note_guinea_2015_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_guinea_2015.jpg",
+      "tone": [
+        32,
+        11,
+        "#e7d2ba",
+        1.951
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_guinea_2017",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Guinea 500 Francs Guinéens 2017 P-47b",
+      "country": "Guinea",
+      "continent": "Africa",
+      "year": 2017,
+      "denomination": "500 Francs Guinéens",
+      "material": "Paper",
+      "description": "Guinea (the Republic of Guinea, often called Guinea-Conakry) is a West African nation of about 17.5 million people with its capital at Conakry, French as its primary official language, and the Guinean franc (GNF) as its currency.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "guinea",
+        "africa",
+        "mining-conveyor"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_guinea_2017.jpg",
+      "images": [
+        "assets/images/currency/note_guinea_2017.jpg",
+        "assets/images/currency/note_guinea_2017_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_guinea_2017.jpg",
+      "tone": [
+        79,
+        17,
+        "#a3ba70",
+        2.022
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_guinea-bissau_1990",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Guinea-Bissau 100 Pesos 1990 P-11",
+      "country": "Guinea-Bissau",
+      "continent": "Africa",
+      "year": 1990,
+      "denomination": "100 Pesos",
+      "material": "Paper",
+      "description": "Guinea-Bissau is a small West African country (36,125 sq km / 13,948 sq mi) with its capital at Bissau, an estimated population of around 1.9 million, and the West African CFA franc (XOF) as its official currency.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "guinea-bissau",
+        "africa",
+        "domingos-ramos",
+        "national-bank-building"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_guinea-bissau_1990.jpg",
+      "images": [
+        "assets/images/currency/note_guinea-bissau_1990.jpg",
+        "assets/images/currency/note_guinea-bissau_1990_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_guinea-bissau_1990.jpg",
+      "tone": [
+        23,
+        7,
+        "#ecd2c2",
+        2
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_kenya_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Kenya 100 Shillings 2019 P-W53",
+      "country": "Kenya",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "100 Shillings",
+      "material": "Paper",
+      "description": "Kenya is a republic in East Africa—with Nairobi as its capital—known for its Rift Valley highlands, Indian Ocean coastline, wildlife reserves, and the largest economy in East and Central Africa.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "agriculture-theme",
+        "kenya",
+        "africa",
+        "nairobi"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme",
+        "agriculture-theme"
+      ],
+      "image": "assets/images/currency/note_kenya_2019.jpg",
+      "images": [
+        "assets/images/currency/note_kenya_2019.jpg",
+        "assets/images/currency/note_kenya_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_kenya_2019.jpg",
+      "tone": [
+        31,
+        8,
+        "#e2cab0",
+        2.014
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_lesotho_1989",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Lesotho 5 Maloti 1989 P-10",
+      "country": "Lesotho",
+      "continent": "Africa",
+      "year": 1989,
+      "denomination": "5 Maloti",
+      "material": "Paper",
+      "description": "Lesotho is a landlocked constitutional monarchy in Southern Africa completely surrounded by South Africa, with its capital at Maseru and an estimated population of about 2.1 million people. Often called the \"Kingdom in the Sky,\" it is the only independent country whose entire territory sits above 1,000 meters in elevation (lowest point ~1,400 m; highest peak Thabana Ntlenyana at 3,482 m / 11,424 ft).",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "nature-theme",
+        "lesotho",
+        "africa",
+        "king-moshoeshoe-ii",
+        "maletsunyane-wasserfall"
+      ],
+      "theme": [
+        "person-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_lesotho_1989.jpg",
+      "images": [
+        "assets/images/currency/note_lesotho_1989.jpg",
+        "assets/images/currency/note_lesotho_1989_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_lesotho_1989.jpg",
+      "tone": [
+        40,
+        15,
+        "#e1cca2",
+        2.036
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_liberia_2016",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Liberia 5 Dollars 2016 P-31a",
+      "country": "Liberia",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "5 Dollars",
+      "material": "Paper",
+      "description": "Liberia, officially the Republic of Liberia, is a country on the West African coast bordered by Sierra Leone, Guinea, Ivory Coast, and the Atlantic Ocean. Founded in 1821 by the American Colonization Society as a home for free Black Americans, it is Africa's oldest republic, with Monrovia as its capital.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "agriculture-theme",
+        "nature-theme",
+        "liberia",
+        "africa",
+        "president-edward-james-roye",
+        "rice-harvest"
+      ],
+      "theme": [
+        "person-theme",
+        "agriculture-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_liberia_2016.jpg",
+      "images": [
+        "assets/images/currency/note_liberia_2016.jpg",
+        "assets/images/currency/note_liberia_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_liberia_2016.jpg",
+      "tone": [
+        347,
+        11,
+        "#af6978",
+        2.051
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_libya_2009",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Libya 10 Dinars 2009 P-73",
+      "country": "Libya",
+      "continent": "Africa",
+      "year": 2009,
+      "denomination": "10 Dinars",
+      "material": "Paper",
+      "description": "Libya is a North African country on the Mediterranean Sea—its capital is Tripoli, its official language is Arabic, and its currency is the Libyan dinar (LYD).",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "history-theme",
+        "libya",
+        "africa",
+        "omar-el-mukhtar",
+        "sabha-fortress"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/note_libya_2009.jpg",
+      "images": [
+        "assets/images/currency/note_libya_2009.jpg",
+        "assets/images/currency/note_libya_2009_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_libya_2009.jpg",
+      "tone": [
+        83,
+        11,
+        "#bdcf9f",
+        2.036
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_libya_2013",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Libya 1 Dinar 2013 P-76",
+      "country": "Libya",
+      "continent": "Africa",
+      "year": 2013,
+      "denomination": "1 Dinar",
+      "material": "Paper",
+      "description": "Libya is a North African country on the Mediterranean Sea—its capital is Tripoli, its official language is Arabic, and its currency is the Libyan dinar (LYD).",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "bird-theme",
+        "flag-theme",
+        "libya",
+        "africa",
+        "people-with-flags-of-libya",
+        "pigeons",
+        "flag-of-libya"
+      ],
+      "theme": [
+        "person-theme",
+        "bird-theme",
+        "flag-theme"
+      ],
+      "image": "assets/images/currency/note_libya_2013.jpg",
+      "images": [
+        "assets/images/currency/note_libya_2013.jpg",
+        "assets/images/currency/note_libya_2013_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_libya_2013.jpg",
+      "tone": [
+        331,
+        13,
+        "#d79eba",
+        1.993
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_libya_2019",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Libya 1 Dinar 2019 P-W85",
+      "country": "Libya",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "1 Dinar",
+      "material": "Polymer",
+      "description": "Libya is a North African country on the Mediterranean Sea—its capital is Tripoli, its official language is Arabic, and its currency is the Libyan dinar (LYD).",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "building-theme",
+        "history-theme",
+        "libya",
+        "africa",
+        "central-bank-of-libya-building",
+        "tripolis",
+        "refinery",
+        "marcus-aurelius-arch"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "history-theme"
+      ],
+      "image": "assets/images/currency/polymer_libya_2019.jpg",
+      "images": [
+        "assets/images/currency/polymer_libya_2019.jpg",
+        "assets/images/currency/polymer_libya_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_libya_2019.jpg",
+      "tone": [
+        229,
+        20,
+        "#818dc5",
+        1.986
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_madagascar_2017",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Madagascar 100 Ariary 2017 P-97(1)",
+      "country": "Madagascar",
+      "continent": "Africa",
+      "year": 2017,
+      "denomination": "100 Ariary",
+      "material": "Paper",
+      "description": "Madagascar is an island country in the southwestern Indian Ocean off southeastern Africa, with its capital at Antananarivo, an estimated 2026 population of about 32.7 million, and the Malagasy ariary (MGA) as its currency.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "history-theme",
+        "aquatic-theme",
+        "madagascar",
+        "africa",
+        "ambozontany-cathedral",
+        "frog"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme",
+        "history-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/currency/note_madagascar_2017.jpg",
+      "images": [
+        "assets/images/currency/note_madagascar_2017.jpg",
+        "assets/images/currency/note_madagascar_2017_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_madagascar_2017.jpg",
+      "tone": [
+        63,
+        16,
+        "#eef0c8",
+        1.898
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_madagascar_2004",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Madagascar 100 Ariary = 500 Francs 2004 P- 86c",
+      "country": "Madagascar",
+      "continent": "Africa",
+      "year": 2004,
+      "denomination": "100 Ariary = 500 Francs",
+      "material": "Paper",
+      "description": "Madagascar is an island country in the southwestern Indian Ocean off southeastern Africa, with its capital at Antananarivo, an estimated 2026 population of about 32.7 million, and the Malagasy ariary (MGA) as its currency.",
+      "tags": [
+        "paper-currency",
+        "building-theme",
+        "nature-theme",
+        "agriculture-theme",
+        "madagascar",
+        "africa",
+        "island-near-nosy-be",
+        "ravinala-plant",
+        "tsingy-stone-formation"
+      ],
+      "theme": [
+        "building-theme",
+        "nature-theme",
+        "agriculture-theme"
+      ],
+      "image": "assets/images/currency/note_madagascar_2004.jpg",
+      "images": [
+        "assets/images/currency/note_madagascar_2004.jpg",
+        "assets/images/currency/note_madagascar_2004_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_madagascar_2004.jpg",
+      "tone": [
+        215,
+        9,
+        "#7f8ea3",
+        2.066
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_madagascar_2008",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Madagascar 5000 Ariary 2008 P-084",
+      "country": "Madagascar",
+      "continent": "Africa",
+      "year": 2008,
+      "denomination": "5000 Ariary",
+      "material": "Paper",
+      "description": "Madagascar is an island country in the southwestern Indian Ocean off southeastern Africa, with its capital at Antananarivo, an estimated 2026 population of about 32.7 million, and the Malagasy ariary (MGA) as its currency.",
+      "tags": [
+        "paper-currency",
+        "aquatic-theme",
+        "nature-theme",
+        "madagascar",
+        "africa",
+        "sailing-boats",
+        "sisal-ft.-dauphin-bay"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_madagascar_2008.jpg",
+      "images": [
+        "assets/images/currency/note_madagascar_2008.jpg",
+        "assets/images/currency/note_madagascar_2008_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_madagascar_2008.jpg",
+      "tone": [
+        211,
+        12,
+        "#a3bcd7",
+        2.014
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_mauritania_2013",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Mauritania 500 Ouguiya 2013 P-18",
+      "country": "Mauritania",
+      "continent": "Africa",
+      "year": 2013,
+      "denomination": "500 Ouguiya",
+      "material": "Paper",
+      "description": "Mauritania, officially the Islamic Republic of Mauritania, is a country in the Maghreb region of West Africa. It is bordered by the Atlantic Ocean to the west, Western Sahara to the north and northwest, Algeria to the northeast, Mali to the east and southeast, and Senegal to the southwest.",
+      "tags": [
+        "paper-currency",
+        "agriculture-theme",
+        "mauritania",
+        "africa",
+        "fieldwork-mining-conveyors"
+      ],
+      "theme": [
+        "agriculture-theme"
+      ],
+      "image": "assets/images/currency/note_mauritania_2013.jpg",
+      "images": [
+        "assets/images/currency/note_mauritania_2013.jpg",
+        "assets/images/currency/note_mauritania_2013_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_mauritania_2013.jpg",
+      "tone": [
+        80,
+        11,
+        "#a1ae87",
+        2.162
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_mauritania_2014",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Mauritania 1000 Ouguiya 2014 P-19",
+      "country": "Mauritania",
+      "continent": "Africa",
+      "year": 2014,
+      "denomination": "1000 Ouguiya",
+      "material": "Polymer",
+      "description": "Mauritania, officially the Islamic Republic of Mauritania, is a country in the Maghreb region of West Africa. It is bordered by the Atlantic Ocean to the west, Western Sahara to the north and northwest, Algeria to the northeast, Mali to the east and southeast, and Senegal to the southwest.",
+      "tags": [
+        "polymer-currency",
+        "animal-theme",
+        "aquatic-theme",
+        "mauritania",
+        "africa",
+        "fish",
+        "camel",
+        "hut"
+      ],
+      "theme": [
+        "animal-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/currency/polymer_mauritania_2014.jpg",
+      "images": [
+        "assets/images/currency/polymer_mauritania_2014.jpg",
+        "assets/images/currency/polymer_mauritania_2014_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_mauritania_2014.jpg",
+      "tone": [
+        206,
+        17,
+        "#8ca7bb",
+        2.051
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_mauritius_2023",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Mauritius 25 Rupees 2023 P-64",
+      "country": "Mauritius",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "25 Rupees",
+      "material": "Polymer",
+      "description": "Mauritius is a volcanic island nation in the Indian Ocean—roughly 500 miles (800 km) east of Madagascar off southeastern Africa—with a capital at Port Louis and an estimated population of about 1.24 million.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "aquatic-theme",
+        "mauritius",
+        "africa",
+        "sir-moilin-jean-ah-chuen",
+        "fisherman",
+        "rodrigues-island"
+      ],
+      "theme": [
+        "person-theme",
+        "aquatic-theme"
+      ],
+      "image": "assets/images/currency/polymer_mauritius_2023.jpg",
+      "images": [
+        "assets/images/currency/polymer_mauritius_2023.jpg",
+        "assets/images/currency/polymer_mauritius_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_mauritius_2023.jpg",
+      "tone": [
+        34,
+        5,
+        "#c7b296",
+        2.007
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_mauritius_2013",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Mauritius 50 Rupees 2013 P-65",
+      "country": "Mauritius",
+      "continent": "Africa",
+      "year": 2013,
+      "denomination": "50 Rupees",
+      "material": "Polymer",
+      "description": "Mauritius is a volcanic island nation in the Indian Ocean—roughly 500 miles (800 km) east of Madagascar off southeastern Africa—with a capital at Port Louis and an estimated population of about 1.24 million.",
+      "tags": [
+        "polymer-currency",
+        "person-theme",
+        "mauritius",
+        "africa",
+        "joseph-maurice-paturau",
+        "shopping-mall-\"le-caudan-waterfront\"-port-louis"
+      ],
+      "theme": [
+        "person-theme"
+      ],
+      "image": "assets/images/currency/polymer_mauritius_2013.jpg",
+      "images": [
+        "assets/images/currency/polymer_mauritius_2013.jpg",
+        "assets/images/currency/polymer_mauritius_2013_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_mauritius_2013.jpg",
+      "tone": [
+        204,
+        7,
+        "#668091",
+        2.074
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_morocco_2012",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Morocco 50 Dirhams 2012 P-75",
+      "country": "Morocco",
+      "continent": "Africa",
+      "year": 2012,
+      "denomination": "50 Dirhams",
+      "material": "Paper",
+      "description": "Morocco is a vibrant North African country located at the crossroads of Europe, the Middle East, and Sub-Saharan Africa. Known for its rich blend of Arab, Berber, and French influences, it features a diverse landscape that spans from the Atlantic Ocean and Mediterranean Sea to the sweeping sands of the Sahara.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "tree-theme",
+        "bird-theme",
+        "nature-theme",
+        "morocco",
+        "africa",
+        "king-mohammed-vi-archway",
+        "ouzoud-falls",
+        "tree"
+      ],
+      "theme": [
+        "person-theme",
+        "tree-theme",
+        "bird-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_morocco_2012.jpg",
+      "images": [
+        "assets/images/currency/note_morocco_2012.jpg",
+        "assets/images/currency/note_morocco_2012_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_morocco_2012.jpg",
+      "tone": [
+        81,
+        8,
+        "#c6d3ae",
+        1.951
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_namibia_2025",
+      "type": "currency",
+      "subtype": "hybrid",
+      "title": "Namibia 10 Namibia Dollars 2025 P-W20",
+      "country": "Namibia",
+      "continent": "Africa",
+      "year": 2025,
+      "denomination": "10 Namibia Dollars",
+      "material": "Hybrid",
+      "description": "Namibia is a sparsely populated country in southwestern Africa—the driest in sub-Saharan Africa—best known for the ancient Namib Desert, vast wildlife conservancies, and a capital at Windhoek.",
+      "tags": [
+        "hybrid-currency",
+        "person-theme",
+        "animal-theme",
+        "namibia",
+        "africa",
+        "dr.-sam-nujoma-parliament-building",
+        "springbok"
+      ],
+      "theme": [
+        "person-theme",
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/note_namibia_2025.jpg",
+      "images": [
+        "assets/images/currency/note_namibia_2025.jpg",
+        "assets/images/currency/note_namibia_2025_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_namibia_2025.jpg",
+      "tone": [
+        199,
+        15,
+        "#8bb3c5",
+        1.879
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_sao-tome-and-principe_2016",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "São Tomé and Príncipe 10 Dobras 2016 P-71",
+      "country": "São Tomé and Príncipe",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "10 Dobras",
+      "material": "Polymer",
+      "description": "São Tomé and Príncipe, an African island nation close to the equator, is part of a volcano chain featuring striking rock and coral formations, rainforests and beaches. On the larger island, São Tomé, is the Lagoa Azul lagoon. Ôbo Natural Park, a biodiverse jungle preserve, covers much of São Tomé and is distinguished by Pico Cão Grande, a skyscraperlike volcanic rock.",
+      "tags": [
+        "polymer-currency",
+        "arms-theme",
+        "building-theme",
+        "bird-theme",
+        "insect-theme",
+        "sao-tome-and-principe",
+        "africa",
+        "map-of-são-tomé-and-príncipe",
+        "tluqui-sun-dêçu-(prinia-molleri)-bird",
+        "acraea-niobe-butterfly",
+        "banco-central-building"
+      ],
+      "theme": [
+        "arms-theme",
+        "building-theme",
+        "bird-theme",
+        "insect-theme"
+      ],
+      "image": "assets/images/currency/polymer_sao-tome-and-principe_2016.jpg",
+      "images": [
+        "assets/images/currency/polymer_sao-tome-and-principe_2016.jpg",
+        "assets/images/currency/polymer_sao-tome-and-principe_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_sao-tome-and-principe_2016.jpg",
+      "tone": [
+        349,
+        18,
+        "#d97587",
+        2.09
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_sao-tome-and-principe_2013",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "São Tomé and Príncipe 10000 Dobras 2013 P-66d",
+      "country": "São Tomé and Príncipe",
+      "continent": "Africa",
+      "year": 2013,
+      "denomination": "10000 Dobras",
+      "material": "Paper",
+      "description": "São Tomé and Príncipe, an African island nation close to the equator, is part of a volcano chain featuring striking rock and coral formations, rainforests and beaches. On the larger island, São Tomé, is the Lagoa Azul lagoon. Ôbo Natural Park, a biodiverse jungle preserve, covers much of São Tomé and is distinguished by Pico Cão Grande, a skyscraperlike volcanic rock.",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "person-theme",
+        "nature-theme",
+        "sao-tome-and-principe",
+        "africa",
+        "ossobo-bird",
+        "papagaio-bridge",
+        "rei-amador"
+      ],
+      "theme": [
+        "bird-theme",
+        "person-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_sao-tome-and-principe_2013.jpg",
+      "images": [
+        "assets/images/currency/note_sao-tome-and-principe_2013.jpg",
+        "assets/images/currency/note_sao-tome-and-principe_2013_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_sao-tome-and-principe_2013.jpg",
+      "tone": [
+        133,
+        11,
+        "#55805e",
+        2.044
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_seychelles_2016",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Seychelles 25 Rupees 2016 P-48",
+      "country": "Seychelles",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "25 Rupees",
+      "material": "Paper",
+      "description": "Seychelles is an island nation in the western Indian Ocean (grouped under East Africa by the African Union) made up of roughly 115 islands—the smallest country in Africa by land area. Its capital is Victoria on Mahé Island, and it has a population of around 122,700",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "aquatic-theme",
+        "nature-theme",
+        "flora-theme",
+        "seychelles",
+        "africa",
+        "seychelles-magpie-robin",
+        "seychelles-killifish",
+        "plant",
+        "seychelles-blue-pigeon"
+      ],
+      "theme": [
+        "bird-theme",
+        "aquatic-theme",
+        "nature-theme",
+        "flora-theme"
+      ],
+      "image": "assets/images/currency/note_seychelles_2016.jpg",
+      "images": [
+        "assets/images/currency/note_seychelles_2016.jpg",
+        "assets/images/currency/note_seychelles_2016_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_seychelles_2016.jpg",
+      "tone": [
+        320,
+        14,
+        "#c998b9",
+        2.051
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_seychelles_2016_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Seychelles 50 Rupees 2016 P-49",
+      "country": "Seychelles",
+      "continent": "Africa",
+      "year": 2016,
+      "denomination": "50 Rupees",
+      "material": "Paper",
+      "description": "Seychelles is an island nation in the western Indian Ocean (grouped under East Africa by the African Union) made up of roughly 115 islands—the smallest country in Africa by land area. Its capital is Victoria on Mahé Island, and it has a population of around 122,700",
+      "tags": [
+        "paper-currency",
+        "aquatic-theme",
+        "bird-theme",
+        "flora-theme",
+        "seychelles",
+        "africa",
+        "seychelles-block-parrot",
+        "seychells-tree-frog",
+        "seychelles-white-eye-bird"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "bird-theme",
+        "flora-theme"
+      ],
+      "image": "assets/images/currency/note_seychelles_2016_2.jpg",
+      "images": [
+        "assets/images/currency/note_seychelles_2016_2.jpg",
+        "assets/images/currency/note_seychelles_2016_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_seychelles_2016_2.jpg",
+      "tone": [
+        80,
+        21,
+        "#9db966",
+        1.979
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_sierra-leone_2022",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Sierra Leone 1 Leone 2022 P-W34",
+      "country": "Sierra Leone",
+      "continent": "Africa",
+      "year": 2022,
+      "denomination": "1 Leone",
+      "material": "Paper",
+      "description": "Sierra Leone is a unitary presidential republic on the Atlantic coast of West Africa—bordered by Guinea and Liberia—with its capital and largest city at Freetown. Independent from the United Kingdom since April 27, 1961, it is led by President Julius Maada Bio and uses the Sierra Leonean leone as its currency.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "technology-theme",
+        "sierra-leone",
+        "africa",
+        "satellite-dish",
+        "bai-bureh"
+      ],
+      "theme": [
+        "person-theme",
+        "technology-theme"
+      ],
+      "image": "assets/images/currency/note_sierra-leone_2022.jpg",
+      "images": [
+        "assets/images/currency/note_sierra-leone_2022.jpg",
+        "assets/images/currency/note_sierra-leone_2022_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_sierra-leone_2022.jpg",
+      "tone": [
+        4,
+        14,
+        "#cd9793",
+        1.944
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_sierra-leone_2020",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Sierra Leone 2000 Leones P31",
+      "country": "Sierra Leone",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "2000 Leones",
+      "material": "Paper",
+      "description": "Sierra Leone is a unitary presidential republic on the Atlantic coast of West Africa—bordered by Guinea and Liberia—with its capital and largest city at Freetown. Independent from the United Kingdom since April 27, 1961, it is led by President Julius Maada Bio and uses the Sierra Leonean leone as its currency.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "transport-theme",
+        "sierra-leone",
+        "africa",
+        "isaac-theophilus-akunna-wallace-johnson",
+        "cargo-ship",
+        "bank-of-sierra-leone-building"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "transport-theme"
+      ],
+      "image": "assets/images/currency/note_sierra-leone_2020.jpg",
+      "images": [
+        "assets/images/currency/note_sierra-leone_2020.jpg",
+        "assets/images/currency/note_sierra-leone_2020_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_sierra-leone_2020.jpg",
+      "tone": [
+        21,
+        15,
+        "#d6b29e",
+        2.029
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_somalia_1991",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Somalia 50 N-Shilin Soomaali 1991 P- R2(1)",
+      "country": "Somalia",
+      "continent": "Africa",
+      "year": 1991,
+      "denomination": "50 N-Shilin Soomaali",
+      "material": "Paper",
+      "description": "Somalia, officially the Federal Republic of Somalia, is a country in the Horn of Africa. Its capital and largest city is Mogadishu. The nation has an estimated population of over 19 million people, a coastline along the Indian Ocean and Gulf of Aden, and official languages of Somali and Arabic.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "animal-theme",
+        "nature-theme",
+        "somalia",
+        "africa",
+        "weaver",
+        "donkey"
+      ],
+      "theme": [
+        "person-theme",
+        "animal-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_somalia_1991.jpg",
+      "images": [
+        "assets/images/currency/note_somalia_1991.jpg",
+        "assets/images/currency/note_somalia_1991_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_somalia_1991.jpg",
+      "tone": [
+        24,
+        7,
+        "#c1a694",
+        2.022
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_south-africa_2023",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "South Africa 10 Rand 2023 P-W188",
+      "country": "South Africa",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "10 Rand",
+      "material": "Paper",
+      "description": "South Africa (officially the Republic of South Africa, and colloquially Mzansi) is the southernmost country on the African continent, known for its nine provinces, three capitals, over 63 million residents, and diverse landscapes spanning two oceans.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "person-theme",
+        "south-africa",
+        "africa",
+        "nelson-rolihlahla-mandela",
+        "rhinoceros"
+      ],
+      "theme": [
+        "animal-theme",
+        "person-theme"
+      ],
+      "image": "assets/images/currency/note_south-africa_2023.jpg",
+      "images": [
+        "assets/images/currency/note_south-africa_2023.jpg",
+        "assets/images/currency/note_south-africa_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_south-africa_2023.jpg",
+      "tone": [
+        133,
+        11,
+        "#55805e",
+        2.044
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_south-africa_2023_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "South Africa 20 Rand 2023 P-W149",
+      "country": "South Africa",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "20 Rand",
+      "material": "Paper",
+      "description": "South Africa (officially the Republic of South Africa, and colloquially Mzansi) is the southernmost country on the African continent, known for its nine provinces, three capitals, over 63 million residents, and diverse landscapes spanning two oceans.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "animal-theme",
+        "south-africa",
+        "africa",
+        "nelson-rolihlahla-mandela",
+        "elephant"
+      ],
+      "theme": [
+        "person-theme",
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/note_south-africa_2023_2.jpg",
+      "images": [
+        "assets/images/currency/note_south-africa_2023_2.jpg",
+        "assets/images/currency/note_south-africa_2023_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_south-africa_2023_2.jpg",
+      "tone": [
+        23,
+        11,
+        "#bfab9f",
+        1.924
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_south-sudan_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "South Sudan 50 South Sudanese Pounds 2019 P-14",
+      "country": "South Sudan",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "50 South Sudanese Pounds",
+      "material": "Paper",
+      "description": "South Sudan is a landlocked East African country that became independent from Sudan on July 9, 2011, with its capital in Juba",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "animal-theme",
+        "south-sudan",
+        "africa",
+        "dr.-john-garang-de-mabior",
+        "elephant"
+      ],
+      "theme": [
+        "person-theme",
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/note_south-sudan_2019.jpg",
+      "images": [
+        "assets/images/currency/note_south-sudan_2019.jpg",
+        "assets/images/currency/note_south-sudan_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_south-sudan_2019.jpg",
+      "tone": [
+        276,
+        8,
+        "#7d6a8a",
+        2.014
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_sudan_2006",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Sudan 50 Sudanese Pounds 2006 P-69",
+      "country": "Sudan",
+      "continent": "Africa",
+      "year": 2006,
+      "denomination": "50 Sudanese Pounds",
+      "material": "Paper",
+      "description": "Sudan (officially the Republic of the Sudan) is a country in Northeast Africa—Africa's third-largest by area, with a population of about 51.8 million (2025) and its capital at Khartoum.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "animal-theme",
+        "sudan",
+        "africa",
+        "wildlife",
+        "cow",
+        "sheep",
+        "goat",
+        "camel",
+        "elephant"
+      ],
+      "theme": [
+        "nature-theme",
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/note_sudan_2006.jpg",
+      "images": [
+        "assets/images/currency/note_sudan_2006.jpg",
+        "assets/images/currency/note_sudan_2006_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_sudan_2006.jpg",
+      "tone": [
+        54,
+        9,
+        "#ccc8a5",
+        2.276
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_sudan_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Sudan 200 Sudanese Pounds 2019 P-W79",
+      "country": "Sudan",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "200 Sudanese Pounds",
+      "material": "Paper",
+      "description": "Sudan (officially the Republic of the Sudan) is a country in Northeast Africa—Africa's third-largest by area, with a population of about 51.8 million (2025) and its capital at Khartoum.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "education-theme",
+        "sudan",
+        "africa",
+        "people-with-blackboard",
+        "modern-building",
+        "huts"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme",
+        "education-theme"
+      ],
+      "image": "assets/images/currency/note_sudan_2019.jpg",
+      "images": [
+        "assets/images/currency/note_sudan_2019.jpg",
+        "assets/images/currency/note_sudan_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_sudan_2019.jpg",
+      "tone": [
+        50,
+        15,
+        "#d9ce95",
+        2.231
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_tanzania_2019",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Tanzania 1000 Shillings 2019 P-41",
+      "country": "Tanzania",
+      "continent": "Africa",
+      "year": 2019,
+      "denomination": "1000 Shillings",
+      "material": "Paper",
+      "description": "The United Republic of Tanzania is the largest country in East Africa, known for its Indian Ocean coastline, offshore islands like Zanzibar, and flagship wildlife and mountain landmarks including Mount Kilimanjaro and the Serengeti.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "building-theme",
+        "tanzania",
+        "africa",
+        "president-julius-kambarage-nyerere",
+        "state-house",
+        "daressalam"
+      ],
+      "theme": [
+        "person-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_tanzania_2019.jpg",
+      "images": [
+        "assets/images/currency/note_tanzania_2019.jpg",
+        "assets/images/currency/note_tanzania_2019_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_tanzania_2019.jpg",
+      "tone": [
+        203,
+        29,
+        "#6fa8cb",
+        1.951
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_tanzania_2015",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Tanzania 2000 Shillings 2015 P-42b",
+      "country": "Tanzania",
+      "continent": "Africa",
+      "year": 2015,
+      "denomination": "2000 Shillings",
+      "material": "Paper",
+      "description": "The United Republic of Tanzania is the largest country in East Africa, known for its Indian Ocean coastline, offshore islands like Zanzibar, and flagship wildlife and mountain landmarks including Mount Kilimanjaro and the Serengeti.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "building-theme",
+        "tanzania",
+        "africa",
+        "lion's-head",
+        "zanzibar",
+        "ngome-kongwe-fortress"
+      ],
+      "theme": [
+        "animal-theme",
+        "building-theme"
+      ],
+      "image": "assets/images/currency/note_tanzania_2015.jpg",
+      "images": [
+        "assets/images/currency/note_tanzania_2015.jpg",
+        "assets/images/currency/note_tanzania_2015_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_tanzania_2015.jpg",
+      "tone": [
+        13,
+        12,
+        "#cb998b",
+        1.993
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_tunisia_2022",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Tunisia 5 Dinars 2022 P-W98",
+      "country": "Tunisia",
+      "continent": "Africa",
+      "year": 2022,
+      "denomination": "5 Dinars",
+      "material": "Paper",
+      "description": "Tunisia is the northernmost country in Africa, sitting along the Mediterranean coast between Algeria and Libya with Tunis as its capital and about 12.1 million residents.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "history-theme",
+        "monument-theme",
+        "tunisia",
+        "africa",
+        "slaheddine-el-amami",
+        "roman-aqueducts-of-zaghouan"
+      ],
+      "theme": [
+        "person-theme",
+        "history-theme",
+        "monument-theme"
+      ],
+      "image": "assets/images/currency/note_tunisia_2022.jpg",
+      "images": [
+        "assets/images/currency/note_tunisia_2022.jpg",
+        "assets/images/currency/note_tunisia_2022_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_tunisia_2022.jpg",
+      "tone": [
+        79,
+        16,
+        "#bcd091",
+        1.993
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_uganda_2024",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Uganda 1.000 Shillings 2024 P-49",
+      "country": "Uganda",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "1.000 Shillings",
+      "material": "Paper",
+      "description": "Uganda is a landlocked country in East Africa—often called the \"Pearl of Africa\"—with its capital and largest city at Kampala and an estimated population of roughly 46–50 million people.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "arms-theme",
+        "nature-theme",
+        "uganda",
+        "africa",
+        "antelopes",
+        "stone",
+        "forest"
+      ],
+      "theme": [
+        "animal-theme",
+        "arms-theme",
+        "nature-theme"
+      ],
+      "image": "assets/images/currency/note_uganda_2024.jpg",
+      "images": [
+        "assets/images/currency/note_uganda_2024.jpg",
+        "assets/images/currency/note_uganda_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_uganda_2024.jpg",
+      "tone": [
+        24,
+        22,
+        "#d6aa8d",
+        2.074
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_uganda_2024_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Uganda 2000 Shillings 2024 P-50",
+      "country": "Uganda",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "2000 Shillings",
+      "material": "Paper",
+      "description": "Uganda is a landlocked country in East Africa—often called the \"Pearl of Africa\"—with its capital and largest city at Kampala and an estimated population of roughly 46–50 million people.",
+      "tags": [
+        "paper-currency",
+        "aquatic-theme",
+        "building-theme",
+        "monument-theme",
+        "arms-theme",
+        "uganda",
+        "africa",
+        "john-hanning-speke-monument",
+        "fish",
+        "jinja-source-of-victoria-nile"
+      ],
+      "theme": [
+        "aquatic-theme",
+        "building-theme",
+        "monument-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/currency/note_uganda_2024_2.jpg",
+      "images": [
+        "assets/images/currency/note_uganda_2024_2.jpg",
+        "assets/images/currency/note_uganda_2024_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_uganda_2024_2.jpg",
+      "tone": [
+        214,
+        9,
+        "#7c8fa8",
+        2.082
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zambia_2024",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zambia 10 Kwacha 2024 P-W62",
+      "country": "Zambia",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "10 Kwacha",
+      "material": "Paper",
+      "description": "Zambia, in southern Africa, is a landlocked country of rugged terrain and diverse wildlife, with many parks and safari areas. On its border with Zimbabwe is famed Victoria Falls – indigenously called Mosi-oa-Tunya, or \"Smoke That Thunders” – plunging a misty 108m into narrow Batoka Gorge. Spanning the Zambezi River just below the falls is Victoria Falls Bridge, a spectacular viewpoint.",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "arms-theme",
+        "animal-theme",
+        "nature-theme",
+        "mountain-theme",
+        "zambia",
+        "africa",
+        "fish-eagle",
+        "kariba-dam",
+        "zambezi-teak-tree",
+        "temminck's-pangolin"
+      ],
+      "theme": [
+        "bird-theme",
+        "arms-theme",
+        "animal-theme",
+        "nature-theme",
+        "mountain-theme"
+      ],
+      "image": "assets/images/currency/note_zambia_2024.jpg",
+      "images": [
+        "assets/images/currency/note_zambia_2024.jpg",
+        "assets/images/currency/note_zambia_2024_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zambia_2024.jpg",
+      "tone": [
+        127,
+        16,
+        "#83af88",
+        1.723
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zambia_2024_2",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zambia 20 Kwacha 2024 P-W63",
+      "country": "Zambia",
+      "continent": "Africa",
+      "year": 2024,
+      "denomination": "20 Kwacha",
+      "material": "Paper",
+      "description": "Zambia, in southern Africa, is a landlocked country of rugged terrain and diverse wildlife, with many parks and safari areas. On its border with Zimbabwe is famed Victoria Falls – indigenously called Mosi-oa-Tunya, or \"Smoke That Thunders” – plunging a misty 108m into narrow Batoka Gorge. Spanning the Zambezi River just below the falls is Victoria Falls Bridge, a spectacular viewpoint.",
+      "tags": [
+        "paper-currency",
+        "bird-theme",
+        "arms-theme",
+        "nature-theme",
+        "tree-theme",
+        "zambia",
+        "africa",
+        "candelabra-tree",
+        "fish-eagle",
+        "chishimba-falls"
+      ],
+      "theme": [
+        "bird-theme",
+        "arms-theme",
+        "nature-theme",
+        "tree-theme"
+      ],
+      "image": "assets/images/currency/note_zambia_2024_2.jpg",
+      "images": [
+        "assets/images/currency/note_zambia_2024_2.jpg",
+        "assets/images/currency/note_zambia_2024_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zambia_2024_2.jpg",
+      "tone": [
+        348,
+        27,
+        "#cc6c7f",
+        1.801
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zambia_1998",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zambia 50 Kwacha 1998 P-28a",
+      "country": "Zambia",
+      "continent": "Africa",
+      "year": 1998,
+      "denomination": "50 Kwacha",
+      "material": "Paper",
+      "description": "Zambia, in southern Africa, is a landlocked country of rugged terrain and diverse wildlife, with many parks and safari areas. On its border with Zimbabwe is famed Victoria Falls – indigenously called Mosi-oa-Tunya, or \"Smoke That Thunders” – plunging a misty 108m into narrow Batoka Gorge. Spanning the Zambezi River just below the falls is Victoria Falls Bridge, a spectacular viewpoint.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "bird-theme",
+        "building-theme",
+        "monument-theme",
+        "zambia",
+        "africa",
+        "fish-eagle",
+        "president-kenneth-kaunda",
+        "liberty-monument",
+        "national-assembly",
+        "lusaka"
+      ],
+      "theme": [
+        "person-theme",
+        "bird-theme",
+        "building-theme",
+        "monument-theme"
+      ],
+      "image": "assets/images/currency/note_zambia_1998.jpg",
+      "images": [
+        "assets/images/currency/note_zambia_1998.jpg",
+        "assets/images/currency/note_zambia_1998_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zambia_1998.jpg",
+      "tone": [
+        340,
+        11,
+        "#be7d93",
+        2.09
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "polymer_zambia_2009_2",
+      "type": "currency",
+      "subtype": "polymer",
+      "title": "Zambia 500 Kwacha 2009 P-43g",
+      "country": "Zambia",
+      "continent": "Africa",
+      "year": 2009,
+      "denomination": "500 Kwacha",
+      "material": "Polymer",
+      "description": "Zambia, in southern Africa, is a landlocked country of rugged terrain and diverse wildlife, with many parks and safari areas. On its border with Zimbabwe is famed Victoria Falls – indigenously called Mosi-oa-Tunya, or \"Smoke That Thunders” – plunging a misty 108m into narrow Batoka Gorge. Spanning the Zambezi River just below the falls is Victoria Falls Bridge, a spectacular viewpoint.",
+      "tags": [
+        "polymer-currency",
+        "animal-theme",
+        "bird-theme",
+        "agriculture-theme",
+        "monument-theme",
+        "zambia",
+        "africa",
+        "fish-eagle",
+        "otton-harvest",
+        "liberty-monument",
+        "elephant"
+      ],
+      "theme": [
+        "animal-theme",
+        "bird-theme",
+        "agriculture-theme",
+        "monument-theme"
+      ],
+      "image": "assets/images/currency/polymer_zambia_2009_2.jpg",
+      "images": [
+        "assets/images/currency/polymer_zambia_2009_2.jpg",
+        "assets/images/currency/polymer_zambia_2009_2_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/polymer_zambia_2009_2.jpg",
+      "tone": [
+        39,
+        13,
+        "#ad976d",
+        2.036
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zimbabwe_2026",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zimbabwe 10 ZiG 2026 P-W115",
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 2026,
+      "denomination": "10 ZiG (Zimbabwe Gold)",
+      "material": "cotton-linen",
+      "description": "Zimbabwe (officially the Republic of Zimbabwe) is a landlocked country in southern Africa known for Victoria Falls, ancient stone ruins, and big-game wildlife. Its capital and largest city is Harare, with Bulawayo as the second largest.",
+      "tags": [
+        "paper-currency",
+        "animal-theme",
+        "nature-theme",
+        "mountain-theme",
+        "zimbabwe",
+        "africa",
+        "cape-buffalo",
+        "chiremba-balancing-rock-formation",
+        "matopo-hills-balancing-rock-formation",
+        "gold"
+      ],
+      "theme": [
+        "animal-theme",
+        "nature-theme",
+        "mountain-theme"
+      ],
+      "image": "assets/images/currency/note_zimbabwe_2026.jpg",
+      "images": [
+        "assets/images/currency/note_zimbabwe_2026.jpg",
+        "assets/images/currency/note_zimbabwe_2026_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zimbabwe_2026.jpg",
+      "tone": [
+        359,
+        26,
+        "#dd898a",
+        2
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zimbabwe_2023",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zimbabwe 100 Dollars 2023 P-W106",
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 2023,
+      "denomination": "100 Dollars",
+      "material": "Paper",
+      "description": "Zimbabwe (officially the Republic of Zimbabwe) is a landlocked country in southern Africa known for Victoria Falls, ancient stone ruins, and big-game wildlife. Its capital and largest city is Harare, with Bulawayo as the second largest.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "mountain-theme",
+        "tree-theme",
+        "zimbabwe",
+        "africa",
+        "chiremba-balancing-rock-formation",
+        "great-zimbabwe-ruins",
+        "trees"
+      ],
+      "theme": [
+        "nature-theme",
+        "mountain-theme",
+        "tree-theme"
+      ],
+      "image": "assets/images/currency/note_zimbabwe_2023.jpg",
+      "images": [
+        "assets/images/currency/note_zimbabwe_2023.jpg",
+        "assets/images/currency/note_zimbabwe_2023_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zimbabwe_2023.jpg",
+      "tone": [
+        35,
+        18,
+        "#d3b790",
+        2.403
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zimbabwe_2007",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zimbabwe 10 Dollars 2007 P-67",
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 2007,
+      "denomination": "10 Dollars",
+      "material": "Paper",
+      "description": "Zimbabwe (officially the Republic of Zimbabwe) is a landlocked country in southern Africa known for Victoria Falls, ancient stone ruins, and big-game wildlife. Its capital and largest city is Harare, with Bulawayo as the second largest.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "mountain-theme",
+        "agriculture-theme",
+        "zimbabwe",
+        "africa",
+        "chiremba-balancing-rock-formation",
+        "grain-silo",
+        "tractor"
+      ],
+      "theme": [
+        "nature-theme",
+        "mountain-theme",
+        "agriculture-theme"
+      ],
+      "image": "assets/images/currency/note_zimbabwe_2007.jpg",
+      "images": [
+        "assets/images/currency/note_zimbabwe_2007.jpg",
+        "assets/images/currency/note_zimbabwe_2007_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zimbabwe_2007.jpg",
+      "tone": [
+        89,
+        11,
+        "#c6dcaf",
+        2.036
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zimbabwe_2020",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zimbabwe 20 Dollars 2020 P-W104",
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 2020,
+      "denomination": "20 Dollars",
+      "material": "Paper",
+      "description": "Zimbabwe (officially the Republic of Zimbabwe) is a landlocked country in southern Africa known for Victoria Falls, ancient stone ruins, and big-game wildlife. Its capital and largest city is Harare, with Bulawayo as the second largest.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "mountain-theme",
+        "river-theme",
+        "animal-theme",
+        "zimbabwe",
+        "africa",
+        "chiremba-balancing-rock-formation",
+        "elephant",
+        "victoria-falls"
+      ],
+      "theme": [
+        "nature-theme",
+        "mountain-theme",
+        "river-theme",
+        "animal-theme"
+      ],
+      "image": "assets/images/currency/note_zimbabwe_2020.jpg",
+      "images": [
+        "assets/images/currency/note_zimbabwe_2020.jpg",
+        "assets/images/currency/note_zimbabwe_2020_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zimbabwe_2020.jpg",
+      "tone": [
+        174,
+        10,
+        "#7aa9a4",
+        2.373
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zimbabwe_2008",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zimbabwe 10 Billion Dollars 2008 P-85",
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "year": 2008,
+      "denomination": "10000000000 Dollars",
+      "material": "Paper",
+      "description": "Zimbabwe (officially the Republic of Zimbabwe) is a landlocked country in southern Africa known for Victoria Falls, ancient stone ruins, and big-game wildlife. Its capital and largest city is Harare, with Bulawayo as the second largest.",
+      "tags": [
+        "paper-currency",
+        "nature-theme",
+        "mountain-theme",
+        "industry-theme",
+        "zimbabwe",
+        "africa",
+        "chiremba-balancing-rock-formation",
+        "kariba-dam",
+        "minner"
+      ],
+      "theme": [
+        "nature-theme",
+        "mountain-theme",
+        "industry-theme"
+      ],
+      "image": "assets/images/currency/note_zimbabwe_2008.jpg",
+      "images": [
+        "assets/images/currency/note_zimbabwe_2008.jpg",
+        "assets/images/currency/note_zimbabwe_2008_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zimbabwe_2008.jpg",
+      "tone": [
+        265,
+        8,
+        "#9585ac",
+        2.036
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_mauritania_2002",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Mauritania 500 Ouguiya 2002 P-8c",
+      "country": "Mauritania",
+      "continent": "Africa",
+      "year": 2002,
+      "denomination": "500 Ouguiya",
+      "material": "Paper",
+      "description": "Mauritania, officially the Islamic Republic of Mauritania, is a country in the Maghreb region of West Africa. It is bordered by the Atlantic Ocean to the west, Western Sahara to the north and northwest, Algeria to the northeast, Mali to the east and southeast, and Senegal to the southwest.",
+      "tags": [
+        "paper-currency",
+        "mauritania",
+        "africa",
+        "fieldwork-mining-conveyors"
+      ],
+      "theme": [],
+      "image": "assets/images/currency/note_mauritania_2002.jpg",
+      "images": [
+        "assets/images/currency/note_mauritania_2002.jpg",
+        "assets/images/currency/note_mauritania_2002_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_mauritania_2002.jpg",
+      "tone": [
+        33,
+        12,
+        "#c4a580",
+        1.918
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "note_zaire_1977",
+      "type": "currency",
+      "subtype": "paper",
+      "title": "Zaire 10 Zaïres 1977 P-23b",
+      "country": "Zaire",
+      "continent": "Africa",
+      "year": 1977,
+      "material": "Paper",
+      "description": "Zaire (officially the Republic of Zaire from 1971 to 1997) is the former name of the Democratic Republic of the Congo during the rule of President Mobutu Sese Seko, and it also refers to the country's former currency and the Portuguese-derived name for the Congo River.",
+      "tags": [
+        "paper-currency",
+        "person-theme",
+        "arms-theme",
+        "zaire",
+        "africa",
+        "president-(joseph-désiré)-mobutu-sese-seko-nkuku-wa-za-banga"
+      ],
+      "theme": [
+        "person-theme",
+        "arms-theme"
+      ],
+      "image": "assets/images/currency/note_zaire_1977.jpg",
+      "images": [
+        "assets/images/currency/note_zaire_1977.jpg",
+        "assets/images/currency/note_zaire_1977_back.jpg"
+      ],
+      "thumbnail": "assets/images/thumbs/note_zaire_1977.jpg",
+      "tone": [
+        214,
+        8,
+        "#8499b5",
+        2.014
+      ],
+      "addedOn": "2027-01-02",
+      "countryAsTyped": true
     }
   ]
 }
